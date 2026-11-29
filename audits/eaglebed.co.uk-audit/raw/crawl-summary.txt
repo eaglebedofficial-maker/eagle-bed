@@ -1,0 +1,118 @@
+pages 228  sitemap 228
+by sitemap Counter({'products': 146, 'articles': 28, 'collections': 26, 'pages': 22, 'blogs': 5, 'agentic_discovery': 1})
+status Counter({200: 228}) errors []
+redirected []
+dup titles [('Beds in West Yorkshire | Handmade in Dewsbury | Eagle Bed', 2)]
+title len>60 6  <30 4
+no meta desc 4  dup desc 0  desc>160 8
+h1 count dist Counter({1: 218, 2: 9})
+no h1 urls []
+multi h1 [('https://www.eaglebed.co.uk/pages/contact', ['Contact', 'Contact Eagle Bed']), ('https://www.eaglebed.co.uk/pages/delivery-information', ['Delivery Information', 'Delivery Information']), ('https://www.eaglebed.co.uk/pages/share-your-bedroom', ['Share Your Bedroom — Customer Photos | Eagle Bed', 'Share Your Bedroom']), ('https://www.eaglebed.co.uk/pages/handmade-in-dewsbury', ['Handmade Beds in Dewsbury, West Yorkshire', 'Our Dewsbury Workshop: How an Eagle Bed Is Made']), ('https://www.eaglebed.co.uk/pages/ottoman-bed-frame-buying-guide', ['Ottoman Bed Frame & Gas Lift Bed Buying Guide UK | Eagle Bed', 'Ottoman Bed Frame & Gas Lift Bed Buying Guide']), ('https://www.eaglebed.co.uk/pages/returns-policy', ['Returns Policy', 'Returns Policy'])]
+canonical mismatch []
+noindex []
+thin <300 words 16 Counter({'pages': 7, 'articles': 5, 'blogs': 4})
+schema types Counter({'Country': 227, 'FurnitureStore': 227, 'OpeningHoursSpecification': 227, 'PostalAddress': 227, 'Organization': 174, 'BreadcrumbList': 171, 'ListItem': 171, 'Answer': 161, 'FAQPage': 161, 'Question': 161, 'Brand': 145, 'DefinedRegion': 145, 'MerchantReturnPolicy': 145, 'MonetaryAmount': 145, 'Offer': 145, 'OfferShippingDetails': 145, 'Product': 145, 'QuantitativeValue': 145, 'ShippingDeliveryTime': 145, 'PropertyValue': 135, 'Person': 30, 'Article': 28, 'WebPage': 28, 'AggregateRating': 2, 'Rating': 2, 'Review': 2, 'VideoObject': 1, 'ContactPoint': 1, 'EntryPoint': 1, 'ImageObject': 1, 'SearchAction': 1, 'WebSite': 1})
+products 146 schema sets [(('Answer', 'Brand', 'BreadcrumbList', 'Country', 'DefinedRegion', 'FAQPage', 'FurnitureStore', 'ListItem', 'MerchantReturnPolicy', 'MonetaryAmount', 'Offer', 'OfferShippingDetails', 'OpeningHoursSpecification', 'Organization', 'PostalAddress', 'Product', 'PropertyValue', 'QuantitativeValue', 'Question', 'ShippingDeliveryTime'), 132), (('Answer', 'Brand', 'BreadcrumbList', 'Country', 'DefinedRegion', 'FAQPage', 'FurnitureStore', 'ListItem', 'MerchantReturnPolicy', 'MonetaryAmount', 'Offer', 'OfferShippingDetails', 'OpeningHoursSpecification', 'Organization', 'PostalAddress', 'Product', 'QuantitativeValue', 'Question', 'ShippingDeliveryTime'), 10), (('AggregateRating', 'Answer', 'Brand', 'BreadcrumbList', 'Country', 'DefinedRegion', 'FAQPage', 'FurnitureStore', 'ListItem', 'MerchantReturnPolicy', 'MonetaryAmount', 'Offer', 'OfferShippingDetails', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'Product', 'PropertyValue', 'QuantitativeValue', 'Question', 'Rating', 'Review', 'ShippingDeliveryTime'), 2)]
+collections 26 schema sets [(('BreadcrumbList', 'Country', 'FurnitureStore', 'ListItem', 'OpeningHoursSpecification', 'PostalAddress'), 26)]
+pages 22 schema sets [(('Country', 'FurnitureStore', 'OpeningHoursSpecification', 'PostalAddress'), 13), (('Answer', 'Country', 'FAQPage', 'FurnitureStore', 'OpeningHoursSpecification', 'PostalAddress', 'Question'), 9)]
+blogs 5 schema sets [(('Country', 'FurnitureStore', 'OpeningHoursSpecification', 'PostalAddress'), 5)]
+articles 28 schema sets [(('Article', 'Country', 'FurnitureStore', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'WebPage'), 21), (('Answer', 'Article', 'Country', 'FAQPage', 'FurnitureStore', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'Question', 'WebPage'), 7)]
+imgs 8241 no alt 0 empty alt 5906 no dims 1
+no og image 0
+hreflang [((), 227)]
+orphans (not linked from crawled pages) 0 Counter()
+avg bytes 778135  max ms 5205
+pages list
+  articles 214 https://www.eaglebed.co.uk/blogs/news/beds-in-west-yorkshire-handmade-beds-in-dewsbury-wakefield-and-leeds | Beds in West Yorkshire | Handmade in Dewsbury | Eagle Bed
+  articles 250 https://www.eaglebed.co.uk/blogs/news/bespoke-beds-uk-what-does-bespoke-really-mean-for-your-bedroom | Bespoke Beds UK: What Does Bespoke Mean? | Eagle Bed
+  articles 1250 https://www.eaglebed.co.uk/blogs/news/best-beds-for-small-bedrooms | Beds for Small Bedrooms: Room Width Guide | Eagle Bed
+  articles 178 https://www.eaglebed.co.uk/blogs/news/best-beds-near-me-uk-luxury-handmade-beds-free-delivery | Beds Near Me UK | Handmade Beds, Free Delivery | Eagle Bed
+  articles 438 https://www.eaglebed.co.uk/blogs/news/best-ottoman-beds-uk-2025 | Ottoman Beds UK: Complete Buying Guide | Eagle Bed
+  articles 610 https://www.eaglebed.co.uk/blogs/news/best-velvet-bed-colours-2025 | Velvet Bed Colours UK: Bedroom Colour Guide | Eagle Bed
+  articles 637 https://www.eaglebed.co.uk/blogs/news/boucle-beds-trend | Teddy Bouclé Beds: Care, Style and FAQ | Eagle Bed
+  articles 859 https://www.eaglebed.co.uk/blogs/news/chesterfield-beds-uk-buying-guide | Chesterfield Beds UK: Buying Guide and FAQ | Eagle Bed
+  articles 228 https://www.eaglebed.co.uk/blogs/news/custom-made-beds-uk-bespoke-upholstered-beds-made-to-order | Custom Made Beds UK | Bespoke Upholstered Beds | Eagle Bed
+  articles 1280 https://www.eaglebed.co.uk/blogs/news/divan-base-buying-guide-uk | Divan Base Buying Guide UK: Drawers, Ottoman or Plain
+ – Eagle Bed
+  articles 914 https://www.eaglebed.co.uk/blogs/news/divan-bed-vs-bed-frame-uk | Divan Bed vs Bed Frame: Which Is Better? | Eagle Bed
+  articles 847 https://www.eaglebed.co.uk/blogs/news/guest-bedroom-bed-guide-uk | Guest Bedroom Ideas UK: Choosing the Right Bed
+ – Eagle Bed
+  articles 366 https://www.eaglebed.co.uk/blogs/news/handmade-beds-uk-quality-guide | Handmade Beds UK — Why Quality Matters | Eagle Bed
+  articles 816 https://www.eaglebed.co.uk/blogs/news/how-do-ottoman-beds-work | How Does an Ottoman Bed Work? Gas Lift Beds Explained
+ – Eagle Bed
+  articles 953 https://www.eaglebed.co.uk/blogs/news/how-to-care-for-an-upholstered-bed-and-mattress | How to Care for an Upholstered Bed and Mattress
+ – Eagle Bed
+  articles 645 https://www.eaglebed.co.uk/blogs/news/how-to-choose-the-best-bed-in-the-uk-2026-buying-guide | How to Choose the Best Bed in the UK (2026 Buying Guide)
+ – Eagle Bed
+  articles 494 https://www.eaglebed.co.uk/blogs/news/how-to-choose-upholstered-bed-uk | How to Choose an Upholstered Bed UK: 5 Steps | Eagle Bed
+  articles 393 https://www.eaglebed.co.uk/blogs/news/how-to-measure-bedroom-for-new-bed-uk | How to Measure Your Bedroom for a New Bed | Eagle Bed
+  articles 367 https://www.eaglebed.co.uk/blogs/news/how-to-style-king-size-upholstered-bed-uk | How to Style a King Size Upholstered Bed UK | Eagle Bed
+  articles 702 https://www.eaglebed.co.uk/blogs/news/kids-upholstered-beds-uk-guide | Kids Upholstered Beds UK: Sizes & Buying Guide | Eagle Bed
+  articles 796 https://www.eaglebed.co.uk/blogs/news/ottoman-bed-vs-divan-bed-uk | Ottoman vs Divan Bed: Which Is Better? | Eagle Bed
+  articles 284 https://www.eaglebed.co.uk/blogs/news/ottoman-storage-beds-uk-how-much-storage-does-a-gas-lift-bed-give-you | Ottoman Storage Beds UK | How Much Storage? | Eagle Bed
+  articles 546 https://www.eaglebed.co.uk/blogs/news/pocket-sprung-vs-memory-foam-mattress | Pocket Sprung vs Memory Foam Mattress Guide | Eagle Bed
+  articles 669 https://www.eaglebed.co.uk/blogs/news/small-double-beds-uk-the-complete-guide-for-spare-rooms | 4ft Small Double Bed for a Spare Room: Guide | Eagle Bed
+  articles 828 https://www.eaglebed.co.uk/blogs/news/storage-bed-small-uk-bedroom-guide | How to Choose a Storage Bed for a Small UK Bedroom
+ – Eagle Bed
+  articles 736 https://www.eaglebed.co.uk/blogs/news/velvet-bed-frames-uk-style-guide | Velvet Bed Frames UK: Style Guide & Fabrics | Eagle Bed
+  articles 1143 https://www.eaglebed.co.uk/blogs/news/velvet-vs-boucle-bed | Velvet vs Bouclé Bed: Look, Feel and Care Compared
+ – Eagle Bed
+  articles 728 https://www.eaglebed.co.uk/blogs/news/wingback-bed-buying-guide-uk | Wingback Beds UK: Complete Buying Guide | Eagle Bed
+  blogs 1 https://www.eaglebed.co.uk/blogs/contact | CONTACT
+ – Eagle Bed
+  blogs 2 https://www.eaglebed.co.uk/blogs/delivery-informaction | Delivery Information
+ – Eagle Bed
+  blogs 3 https://www.eaglebed.co.uk/blogs/delivery-returns | Delivery & Returns
+ – Eagle Bed
+  blogs 461 https://www.eaglebed.co.uk/blogs/news | News
+ – Eagle Bed
+  blogs 1 https://www.eaglebed.co.uk/blogs/warranty | WARRANTY
+ – Eagle Bed
+  collections 877 https://www.eaglebed.co.uk/collections/best-sellers | Signature Upholstered Beds UK | Handmade | Eagle Bed
+  collections 942 https://www.eaglebed.co.uk/collections/chesterfield-beds | Chesterfield Beds UK | Chesterfield Bed Frames | Eagle Bed
+  collections 1326 https://www.eaglebed.co.uk/collections/divan-beds | Divan Beds UK | Upholstered Divans with Storage | Eagle Bed
+  collections 970 https://www.eaglebed.co.uk/collections/divan-ottoman-beds | Ottoman Divan Beds UK | Gas Lift Divan Storage | Eagle Bed
+  collections 745 https://www.eaglebed.co.uk/collections/double-beds | Double Bed Frames & Ottoman Beds UK | Eagle Bed
+  collections 614 https://www.eaglebed.co.uk/collections/double-divan-beds | Double Divan Beds 4ft6 | Upholstered Divans | Eagle Bed
+  collections 535 https://www.eaglebed.co.uk/collections/double-ottoman-beds | Double Ottoman Beds 4ft6 | Gas Lift Storage | Eagle Bed
+  collections 695 https://www.eaglebed.co.uk/collections/double-storage-beds | Double Storage Beds 4ft6 | Ottoman & Drawer Beds | Eagle Bed
+  collections 840 https://www.eaglebed.co.uk/collections/headboards | Upholstered Headboards UK | Handmade | Eagle Bed
+  collections 665 https://www.eaglebed.co.uk/collections/kids-beds | Kids Beds UK | Soft Upholstered Children's Beds | Eagle Bed
+  collections 429 https://www.eaglebed.co.uk/collections/kids-single-beds | Kids Single Beds 3ft | Upholstered Kids Beds | Eagle Bed
+  collections 759 https://www.eaglebed.co.uk/collections/king-size-beds | King Size Bed Frames & Ottoman Beds UK | Eagle Bed
+  collections 605 https://www.eaglebed.co.uk/collections/king-size-ottoman-beds | King Size Ottoman Beds (5ft) | Gas Lift | Eagle Bed
+  collections 603 https://www.eaglebed.co.uk/collections/mattresses | Mattresses UK | Pocket Sprung & Memory Foam | Eagle Bed
+  collections 1542 https://www.eaglebed.co.uk/collections/ottoman-beds | Ottoman Beds UK | Gas Lift Storage Beds | Eagle Bed
+  collections 1056 https://www.eaglebed.co.uk/collections/panel-beds | Panel Beds UK | Upholstered Panel Bed Frames | Eagle Bed
+  collections 520 https://www.eaglebed.co.uk/collections/single-ottoman-beds | Single Ottoman Beds 3ft | Gas Lift Storage | Eagle Bed
+  collections 718 https://www.eaglebed.co.uk/collections/single-storage-beds | Single Storage Beds 3ft | Ottoman & Drawer Beds | Eagle Bed
+  collections 825 https://www.eaglebed.co.uk/collections/small-double-beds | Small Double Beds (4ft) | Handmade in UK | Eagle Bed
+  collections 559 https://www.eaglebed.co.uk/collections/small-double-ottoman-beds | Small Double Ottoman Beds 4ft | Gas Lift | Eagle Bed
+  collections 741 https://www.eaglebed.co.uk/collections/small-double-storage-beds | Small Double Storage Beds 4ft | Handmade | Eagle Bed
+  collections 1248 https://www.eaglebed.co.uk/collections/storage-beds | Storage Beds UK | Drawer & Lift-Up Storage Beds | Eagle Bed
+  collections 617 https://www.eaglebed.co.uk/collections/storage-beds-with-drawers | Storage Beds with Drawers UK | Divan Drawers | Eagle Bed
+  collections 784 https://www.eaglebed.co.uk/collections/super-king-beds | Super King Bed Frames & Ottoman Beds UK | Eagle Bed
+  collections 1109 https://www.eaglebed.co.uk/collections/upholstered-beds | Upholstered Beds UK | Handmade Bed Frames | Eagle Bed
+  collections 1149 https://www.eaglebed.co.uk/collections/wingback-beds | Wingback Beds UK | Upholstered Wingback Frames | Eagle Bed
+  pages 814 https://www.eaglebed.co.uk/pages/about-us | About Eagle Bed | Handmade Beds, Dewsbury
+  pages 672 https://www.eaglebed.co.uk/pages/aftercare-and-feedback | Aftercare, Guarantee & Customer Feedback | Eagle Bed
+  pages 1351 https://www.eaglebed.co.uk/pages/bed-sizes-guide | UK Bed Sizes Guide: Dimensions in cm and Feet | Eagle Bed
+  pages 1127 https://www.eaglebed.co.uk/pages/beds-west-yorkshire | Beds in West Yorkshire | Handmade in Dewsbury | Eagle Bed
+  pages 256 https://www.eaglebed.co.uk/pages/bespoke-beds-uk | Free Great Britain Bed Delivery | Eagle Bed
+  pages 217 https://www.eaglebed.co.uk/pages/contact | Contact Eagle Bed | Get in Touch | Handmade Beds UK
+  pages 413 https://www.eaglebed.co.uk/pages/delivery-information | Free Delivery Across Great Britain | Eagle Bed UK
+  pages 599 https://www.eaglebed.co.uk/pages/faq | FAQ | Frequently Asked Questions | Eagle Bed UK
+  pages 260 https://www.eaglebed.co.uk/pages/finance-options | Finance Options | Klarna and Clearpay | Eagle Bed
+  pages 19 https://www.eaglebed.co.uk/pages/get-in-touch | Get In Touch | Eagle Bed UK
+  pages 983 https://www.eaglebed.co.uk/pages/handmade-in-dewsbury | Handmade Beds in Dewsbury, West Yorkshire | Eagle Bed
+  pages 290 https://www.eaglebed.co.uk/pages/ottoman-bed-frame-buying-guide | Ottoman Bed Frame & Gas Lift Bed Buying Guide UK | Eagle Bed
+  pages 570 https://www.eaglebed.co.uk/pages/press-and-media | Press & Media | Eagle Bed, Dewsbury Bed Makers
+  pages 445 https://www.eaglebed.co.uk/pages/request-a-swatch | Request a Free Fabric Swatch | Eagle Bed UK
+  pages 255 https://www.eaglebed.co.uk/pages/returns-policy | Returns Policy | Eagle Bed UK | Hassle-Free Returns
+  pages 571 https://www.eaglebed.co.uk/pages/reviews | Eagle Bed Reviews & Our Review Policy
+  pages 427 https://www.eaglebed.co.uk/pages/share-your-bedroom | Share Your Bedroom — Customer Photos | Eagle Bed
+  pages 802 https://www.eaglebed.co.uk/pages/single-beds-3ft-uk | Single Beds 3FT UK - Handmade Single Beds | Eagle Bed
+  pages 868 https://www.eaglebed.co.uk/pages/trade | Trade Beds for Landlords, Agents & Designers | Eagle Bed
+  pages 1428 https://www.eaglebed.co.uk/pages/uk-bed-buying-guide | UK Upholstered Bed Buying Guide | Eagle Bed
+  pages 177 https://www.eaglebed.co.uk/pages/warranty | 5 Year Warranty | Eagle Bed UK | Handmade Beds Guarantee
+  pages 746 https://www.eaglebed.co.uk/pages/why-buy-from-eagle-bed | Why Buy From Eagle Bed | Handmade Beds UK
