@@ -46,3 +46,4 @@
 - Owner confirmed: customers can visit the workshop; Monarch offers ottoman storage; Regency is offered in all six fabrics (no copy change needed).
 - 21 published News articles: descriptive collection anchors and 3 related-guide links each (backups in ops/backups/2026-11-29_articles/).
 - how-to-choose-upholstered-bed-uk now links /pages/uk-bed-buying-guide (it previously linked the redirected 2026 guide).
+- Anchor fix: 'upholstered velvet beds' changed to 'upholstered beds' (3 articles); 'children's mattresses' changed to 'mattresses' (kids guide).
