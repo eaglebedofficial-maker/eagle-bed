@@ -41,3 +41,6 @@
 - Fabric wording standardised to "Linen and Crushed Velvet are also options".
 - Pre-fix copies are in ops/backups/2026-11-29_products_prefix/.
 - Second batch of 15 descriptions rewritten (cloud-teddy, grand, elegant, cambridge, savoy, aurora-sunrise, regal-gold-trim, line-ambassador, luxury-fluted, aurora-line-tufted, luxury-geometric, amber-sunrise, regal-haven, aurora-vertical-panel, hampton). Originals are in ops/backups/2026-11-29_products/.
+- New page /pages/visit-our-workshop (Page 724846149963): address, map link, Mon-Fri 9am-6pm, what you can do on a visit, FAQ. Added to the Useful Links menu.
+- /pages/contact: added a "Visit Our Workshop" section (backup in ops/backups/2026-11-29_page_contact.html).
+- Owner confirmed: customers can visit the workshop; Monarch offers ottoman storage; Regency is offered in all six fabrics (no copy change needed).
