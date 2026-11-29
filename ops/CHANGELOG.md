@@ -34,3 +34,4 @@
   - assets/eb-cro-fixes-19nov.css: mobile first-screen fixes (product price y=915>765, home CTA y=866>695, first collection card y=1061>541).
 - Scheduled: 1 Dec 08:35 London check-in for compare-at prices + Black Friday intro lines.
 - Drift baselines for 5 key pages saved in audits/eaglebed.co.uk-audit/drift/baselines.db.
+- 12 new articles scheduled in the News blog (isPublished false + future publishDate, 09:00Z each Wednesday, 2 Dec 2026 to 17 Feb 2027): ottoman-vs-drawer-storage-bed, best-mattress-for-ottoman-bed, king-vs-super-king-bed, small-double-vs-double-bed, wingback-vs-chesterfield-bed, mattress-firmness-guide-uk, how-to-attach-headboard-to-divan-bed, headboard-size-guide-uk, best-bed-for-box-room-uk, toddler-bed-to-single-bed, best-bed-fabric-for-pets, beds-for-sloping-ceilings-loft-conversions. Source: content/articles/.
