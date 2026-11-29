@@ -1,0 +1,3132 @@
+{
+  "createdAt": "2026-11-29",
+  "purpose": "Add SKUs to active-product variants that had none (inventoryItem.sku via productVariantsBulkUpdate). previousSku is the value before the change.",
+  "productsCount": 47,
+  "variantsCount": 229,
+  "products": [
+    {
+      "productId": "gid://shopify/Product/15524052631883",
+      "handle": "sara-grand-upholstered-bed-frame",
+      "title": "Sara Grand Luxury Bed \u2013 Upholstered Bed Frame",
+      "code": "SARGRA",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/56499377275211",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SARGRA-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499377307979",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SARGRA-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499377340747",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SARGRA-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499377373515",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SARGRA-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499377406283",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SARGRA-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15524052664651",
+      "handle": "roman-sleigh-upholstered-bed-frame",
+      "title": "Roman Sleigh Bed \u2013 Upholstered Sleigh Bed Frame",
+      "code": "ROMSLE",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/56499377439051",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ROMSLE-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499377471819",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ROMSLE-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499377504587",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ROMSLE-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499377537355",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ROMSLE-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499377570123",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ROMSLE-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15524053123403",
+      "handle": "grand-luxury-upholstered-bed-frame",
+      "title": "Grand Luxury Bed \u2013 Oversized Upholstered Bed Frame",
+      "code": "GRALUX",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/56499379306827",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-GRALUX-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499379339595",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-GRALUX-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499379372363",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-GRALUX-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499379405131",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-GRALUX-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15524053221707",
+      "handle": "mayfair-wingback-2-line-upholstered-bed",
+      "title": "Mayfair Wingback 2 Line Bed \u2013 Upholstered Wingback Bed",
+      "code": "MAYW2L",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/56499379634507",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MAYW2L-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499379667275",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MAYW2L-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499379732811",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MAYW2L-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499379765579",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MAYW2L-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15524053320011",
+      "handle": "side-lift-open-ottoman-bed",
+      "title": "Side Lift Open Ottoman Bed \u2013 Gas Lift Storage Bed",
+      "code": "SIDLIF",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/56499379994955",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SIDLIF-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380027723",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SIDLIF-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380060491",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SIDLIF-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380093259",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SIDLIF-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380126027",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SIDLIF-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15524053352779",
+      "handle": "curved-wingback-upholstered-bed-frame",
+      "title": "Curved Wingback Bed \u2013 Upholstered Fabric Bed Frame",
+      "code": "CURWIN",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380158795",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CURWIN-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380191563",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CURWIN-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380224331",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CURWIN-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380257099",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CURWIN-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380289867",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CURWIN-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15524053385547",
+      "handle": "arizona-luxury-upholstered-bed-frame",
+      "title": "Arizona Luxury Bed \u2013 Upholstered Bed Frame, Statement Headboard",
+      "code": "ARILUX",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380322635",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ARILUX-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380355403",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ARILUX-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380388171",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ARILUX-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380420939",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ARILUX-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380453707",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ARILUX-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15524053549387",
+      "handle": "hilton-wingback-upholstered-bed-frame",
+      "title": "Hilton Wingback Bed \u2013 Traditional Upholstered Bed Frame",
+      "code": "HILWIN",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380879691",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HILWIN-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380912459",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HILWIN-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380945227",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HILWIN-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499380977995",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HILWIN-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381010763",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HILWIN-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15524053614923",
+      "handle": "florida-wingback-upholstered-bed-frame",
+      "title": "Florida Wingback Bed \u2013 Classic Upholstered Bed Frame",
+      "code": "FLOWIN",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381076299",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-FLOWIN-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381109067",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-FLOWIN-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381141835",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-FLOWIN-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381174603",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-FLOWIN-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381207371",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-FLOWIN-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15524053680459",
+      "handle": "eric-wingback-upholstered-bed-frame",
+      "title": "Eric Wingback Bed \u2013 Contemporary Upholstered Bed Frame",
+      "code": "ERIWIN",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381240139",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ERIWIN-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381272907",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ERIWIN-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381305675",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ERIWIN-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381338443",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ERIWIN-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381371211",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ERIWIN-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15524053778763",
+      "handle": "black-bumper-upholstered-bed-frame",
+      "title": "Black Bumper Bed \u2013 Modern Upholstered Bed Frame",
+      "code": "BLABUM",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381436747",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-BLABUM-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381469515",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-BLABUM-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381502283",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-BLABUM-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381535051",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-BLABUM-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381567819",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-BLABUM-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15524053811531",
+      "handle": "florida-ottoman-gas-lift-divan-bed",
+      "title": "Florida Ottoman Bed \u2013 Gas Lift Storage Bed with Headboard",
+      "code": "FLOOTT",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381633355",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-FLOOTT-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381666123",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-FLOOTT-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381698891",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-FLOOTT-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381731659",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-FLOOTT-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381764427",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-FLOOTT-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15524053844299",
+      "handle": "charlie-upholstered-bed-frame",
+      "title": "Charlie Elegant Bed \u2013 Panel Headboard Upholstered Bed Frame",
+      "code": "CHAELE",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381797195",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CHAELE-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381829963",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CHAELE-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381862731",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CHAELE-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381895499",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CHAELE-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381928267",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CHAELE-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15524053909835",
+      "handle": "black-piping-upholstered-bed-frame",
+      "title": "Black Piping Art Deco Bed \u2013 Upholstered Bed Frame",
+      "code": "BLAPIP",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/56499381993803",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-BLAPIP-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499382026571",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-BLAPIP-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499382059339",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-BLAPIP-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499382092107",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-BLAPIP-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/56499382124875",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-BLAPIP-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15903018254667",
+      "handle": "linear-panel-upholstered-headboard",
+      "title": "Linear Panel Upholstered Headboard \u2013 Handmade UK Headboard",
+      "code": "LINPAN",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58023811940683",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-LINPAN-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023811973451",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-LINPAN-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023812006219",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-LINPAN-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023812038987",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-LINPAN-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023812071755",
+          "variantTitle": "Super King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-LINPAN-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15903018287435",
+      "handle": "elite-horizontal-panel-headboard",
+      "title": "Elite Horizontal Panel Headboard \u2013 Handmade Upholstered Headboard",
+      "code": "ELIHORP",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58023814234443",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ELIHORP-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023814267211",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ELIHORP-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023814299979",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ELIHORP-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023814332747",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ELIHORP-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023814365515",
+          "variantTitle": "Super King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ELIHORP-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15903018352971",
+      "handle": "box-panel-upholstered",
+      "title": "Box Panel Upholstered Headboard \u2013 Handmade Fabric Headboard",
+      "code": "BOXPAN",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58023814955339",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-BOXPAN-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023814988107",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-BOXPAN-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023815020875",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-BOXPAN-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023815053643",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-BOXPAN-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023815086411",
+          "variantTitle": "Super King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-BOXPAN-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15903018385739",
+      "handle": "slim-horizontal-panel-headboard",
+      "title": "Slim Horizontal Panel Headboard \u2013 Low-Profile Upholstered Headboard",
+      "code": "SLIHOR",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58023815315787",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SLIHOR-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023815348555",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SLIHOR-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023815381323",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SLIHOR-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023815414091",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SLIHOR-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023815446859",
+          "variantTitle": "Super King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SLIHOR-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15903018418507",
+      "handle": "elegant-framed-upholstered-headboard",
+      "title": "Elegant Framed Upholstered Headboard \u2013 Handmade Fabric Headboard",
+      "code": "ELEFRA",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58023817019723",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ELEFRA-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023817052491",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ELEFRA-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023817085259",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ELEFRA-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023817118027",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ELEFRA-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023817150795",
+          "variantTitle": "Super King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ELEFRA-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15903018451275",
+      "handle": "modern-upholstered-wingback-bed-headboard",
+      "title": "Modern Wingback Upholstered Headboard \u2013 Winged Fabric Headboard",
+      "code": "MODWIN",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58023817904459",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MODWIN-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023817937227",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MODWIN-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023817969995",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MODWIN-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023818002763",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MODWIN-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023818035531",
+          "variantTitle": "Super King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MODWIN-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15903018484043",
+      "handle": "modern-padded-horizontal-channel-headboard",
+      "title": "Modern Padded Horizontal Channel Headboard \u2013 Fabric Headboard UK",
+      "code": "MODPAD",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58023818690891",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MODPAD-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023818723659",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MODPAD-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023818756427",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MODPAD-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023818789195",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MODPAD-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023818821963",
+          "variantTitle": "Super King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MODPAD-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15903018516811",
+      "handle": "camden-vertical-panel-upholstered-headboard-54-luxury-headboard",
+      "title": "Camden Vertical Panel Upholstered Headboard \u2013 54\" Tall Headboard",
+      "code": "CAMVER",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58023818887499",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CAMVER-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023818920267",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CAMVER-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023818953035",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CAMVER-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023818985803",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CAMVER-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023819018571",
+          "variantTitle": "Super King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CAMVER-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15903018549579",
+      "handle": "cambridge-curved-headboard",
+      "title": "Cambridge Curved Headboard \u2013 Handmade Upholstered Headboard",
+      "code": "CAMCUR",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58023819084107",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CAMCUR-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023819116875",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CAMCUR-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023819149643",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CAMCUR-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023819182411",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CAMCUR-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023819215179",
+          "variantTitle": "Super King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CAMCUR-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15903018582347",
+      "handle": "elite-horizontal-detail-headboard",
+      "title": "Elite Horizontal Detail Headboard \u2013 Handmade Upholstered Headboard",
+      "code": "ELIHORD",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58023820067147",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ELIHORD-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023820099915",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ELIHORD-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023820132683",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ELIHORD-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023820165451",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ELIHORD-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023820198219",
+          "variantTitle": "Super King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ELIHORD-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15903018647883",
+      "handle": "trinity-panel-upholstered-headboard",
+      "title": "Trinity Panel Upholstered Headboard \u2013 Handmade Fabric Headboard",
+      "code": "TRIPAN",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58023820722507",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-TRIPAN-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023820755275",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-TRIPAN-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023820788043",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-TRIPAN-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023820820811",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-TRIPAN-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023820853579",
+          "variantTitle": "Super King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-TRIPAN-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15903018713419",
+      "handle": "harrow-button-panel-headboard",
+      "title": "Harrow Button Panel Headboard \u2013 Buttoned Upholstered Headboard",
+      "code": "HARBUT",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58023821246795",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HARBUT-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023821279563",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HARBUT-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023821312331",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HARBUT-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023821345099",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HARBUT-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023821377867",
+          "variantTitle": "Super King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HARBUT-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15903018778955",
+      "handle": "kensington-framed-panel-headboard",
+      "title": "Kensington Framed Panel Headboard \u2013 Handmade Upholstered Headboard",
+      "code": "KENFRA",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58023821574475",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-KENFRA-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023821607243",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-KENFRA-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023821640011",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-KENFRA-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023821672779",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-KENFRA-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023821705547",
+          "variantTitle": "Super King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-KENFRA-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15903018811723",
+      "handle": "haven-upholstered-headboard",
+      "title": "Haven Upholstered Headboard \u2013 Handmade Fabric Headboard",
+      "code": "HAVUPH",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58023821967691",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HAVUPH-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023822000459",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HAVUPH-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023822033227",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HAVUPH-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023822065995",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HAVUPH-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58023822098763",
+          "variantTitle": "Super King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HAVUPH-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15948308873547",
+      "handle": "monarch-contrast-frame-bed-frame",
+      "title": "Eagle Monarch Two-Tone Frame Bed \u2013 Upholstered Contrast Bed Frame",
+      "code": "MONTWO",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58237935976779",
+          "variantTitle": "Single",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MONTWO-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237936009547",
+          "variantTitle": "Small Double",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MONTWO-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237936042315",
+          "variantTitle": "Standard Double",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MONTWO-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237936075083",
+          "variantTitle": "King",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MONTWO-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237936107851",
+          "variantTitle": "Super King",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MONTWO-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15948309135691",
+      "handle": "mayfair-vertical-panel-bed-frame",
+      "title": "Eagle Mayfair Panel Bed \u2013 Vertical Panel Upholstered Bed Frame",
+      "code": "MAYPAN",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58237936828747",
+          "variantTitle": "Single",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MAYPAN-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237936861515",
+          "variantTitle": "Small Double",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MAYPAN-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237936894283",
+          "variantTitle": "Standard Double",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MAYPAN-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237936927051",
+          "variantTitle": "King",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MAYPAN-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237936959819",
+          "variantTitle": "Super King",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-MAYPAN-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15948309365067",
+      "handle": "regency-vertical-panel-bed-frame",
+      "title": "Eagle Regency Wingback Panel Bed \u2013 Upholstered Wingback Bed Frame",
+      "code": "REGWIN",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58237937844555",
+          "variantTitle": "Single",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-REGWIN-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237937877323",
+          "variantTitle": "Small Double",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-REGWIN-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237937910091",
+          "variantTitle": "Standard Double",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-REGWIN-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237937942859",
+          "variantTitle": "King",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-REGWIN-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237937975627",
+          "variantTitle": "Super King",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-REGWIN-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15948309987659",
+      "handle": "regal-gold-trim-vertical-panel-bed-frame",
+      "title": "Eagle Regal Gold-Trim Bed \u2013 Vertical Panel Upholstered Bed Frame",
+      "code": "REGGOLT",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58237941186891",
+          "variantTitle": "Single",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-REGGOLT-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237941219659",
+          "variantTitle": "Small Double",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-REGGOLT-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237941252427",
+          "variantTitle": "Standard Double",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-REGGOLT-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237941285195",
+          "variantTitle": "King",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-REGGOLT-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237941317963",
+          "variantTitle": "Super King",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-REGGOLT-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15948310348107",
+      "handle": "valentina-double-arch-upholstered-bed-frame",
+      "title": "Eagle Valentina Arch Bed \u2013 Double Arch Upholstered Bed Frame",
+      "code": "VALARC",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58237943447883",
+          "variantTitle": "Single",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-VALARC-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237943480651",
+          "variantTitle": "Small Double",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-VALARC-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237943513419",
+          "variantTitle": "Standard Double",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-VALARC-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237943546187",
+          "variantTitle": "King",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-VALARC-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58237943578955",
+          "variantTitle": "Super King",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-VALARC-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15948311069003",
+      "handle": "royal-chesterfield-wingback-bed-frame",
+      "title": "Eagle Royal Chesterfield Wingback Bed \u2013 Tufted Upholstered Bed Frame",
+      "code": "ROYCHEW",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58247048888651",
+          "variantTitle": "Single 3FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single 3FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ROYCHEW-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58247048921419",
+          "variantTitle": "Small Double 4FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double 4FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ROYCHEW-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58247048954187",
+          "variantTitle": "Standard Double 4FT6",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double 4FT6"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ROYCHEW-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58247048986955",
+          "variantTitle": "King 5FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King 5FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ROYCHEW-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58247049019723",
+          "variantTitle": "Super King 6FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King 6FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ROYCHEW-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15948312412491",
+      "handle": "kensington-chesterfield-bed-frame",
+      "title": "Eagle Kensington Chesterfield Bed \u2013 Diamond Tufted Bed Frame",
+      "code": "KENCHE",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58247111442763",
+          "variantTitle": "Single 3FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single 3FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-KENCHE-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58247111475531",
+          "variantTitle": "Small Double 4FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double 4FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-KENCHE-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58247111508299",
+          "variantTitle": "Standard Double 4FT6",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double 4FT6"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-KENCHE-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58247111541067",
+          "variantTitle": "King 5FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King 5FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-KENCHE-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58247111573835",
+          "variantTitle": "Super King 6FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King 6FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-KENCHE-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15948312936779",
+      "handle": "imperial-chesterfield-panel-bed-frame",
+      "title": "Eagle Imperial Chesterfield Bed \u2013 Button Tufted Upholstered Bed Frame",
+      "code": "IMPCHE",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58247397146955",
+          "variantTitle": "Single 3FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single 3FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-IMPCHE-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58247397179723",
+          "variantTitle": "Small Double 4FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double 4FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-IMPCHE-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58247397212491",
+          "variantTitle": "Standard Double 4FT6",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double 4FT6"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-IMPCHE-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58247397245259",
+          "variantTitle": "King 5FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King 5FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-IMPCHE-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58247397278027",
+          "variantTitle": "Super King 6FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King 6FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-IMPCHE-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15948331942219",
+      "handle": "luxury-chesterfield-upholstered-bed",
+      "title": "Essential Chesterfield Bed \u2013 Simple Button-Tufted Bed Frame",
+      "code": "ESSCHE",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58238015078731",
+          "variantTitle": "Default Title",
+          "selectedOptions": [
+            {
+              "name": "Title",
+              "value": "Default Title"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ESSCHE-STD"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/15948341281099",
+      "handle": "grand-extra-high-vertical-panel-upholstered-bed-frame",
+      "title": "Grand Extra-Tall Panel Bed \u2013 Tall Headboard Upholstered Frame",
+      "code": "GRAEXT",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58250757767499",
+          "variantTitle": "Single 3FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single 3FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-GRAEXT-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58250757800267",
+          "variantTitle": "Small Double 4FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double 4FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-GRAEXT-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58250757833035",
+          "variantTitle": "Standard Double 4FT6",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double 4FT6"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-GRAEXT-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58250757865803",
+          "variantTitle": "King 5FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King 5FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-GRAEXT-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58250757898571",
+          "variantTitle": "Super King 6FT",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super King 6FT"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-GRAEXT-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/16056684773707",
+      "handle": "seraphina-scalloped-velvet-bed-frame",
+      "title": "Seraphina Scalloped Velvet Bed Frame",
+      "code": "SERSCA",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58723413098827",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SERSCA-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723413131595",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SERSCA-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723413164363",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SERSCA-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723413197131",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SERSCA-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723413229899",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SERSCA-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/16056687067467",
+      "handle": "hybrid-pocket-sprung-mattress-medium-firm",
+      "title": "Hybrid Pocket Sprung Mattress \u2013 Medium Firm",
+      "code": "HYBPOC",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58723417719115",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HYBPOC-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723417751883",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HYBPOC-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723417784651",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HYBPOC-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723417817419",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HYBPOC-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723417850187",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-HYBPOC-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/16056817779019",
+      "handle": "aria-pleated-velvet-bed",
+      "title": "Aria Pleated Velvet Bed",
+      "code": "ARIPLE",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58723567403339",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ARIPLE-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723567436107",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ARIPLE-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723567468875",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ARIPLE-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723567501643",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ARIPLE-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723567534411",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-ARIPLE-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/16056817975627",
+      "handle": "soho-smart-ottoman-bed-with-bluetooth-speakers-usb-charging",
+      "title": "Soho Smart Ottoman Bed",
+      "code": "SOHSMA",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58723567993163",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SOHSMA-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723568025931",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SOHSMA-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723568058699",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SOHSMA-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723568091467",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SOHSMA-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723568124235",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-SOHSMA-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/16056820564299",
+      "handle": "duchess-crystal-button-crushed-velvet-ottoman-bed",
+      "title": "Duchess Crystal Button Crushed Velvet Ottoman Bed",
+      "code": "DUCCRY",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571171659",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-DUCCRY-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571204427",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-DUCCRY-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571237195",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-DUCCRY-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571269963",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-DUCCRY-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571302731",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-DUCCRY-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/16056820629835",
+      "handle": "rainbow-upholstered-kids-bed",
+      "title": "Rainbow Upholstered Kids Bed",
+      "code": "RAIUPH",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571335499",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-RAIUPH-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571368267",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-RAIUPH-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571401035",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-RAIUPH-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571433803",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-RAIUPH-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571466571",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-RAIUPH-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/16056820695371",
+      "handle": "cloud-upholstered-kids-bed",
+      "title": "Cloud Upholstered Kids Bed",
+      "code": "CLOUPH",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571564875",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CLOUPH-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571597643",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CLOUPH-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571630411",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CLOUPH-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571663179",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CLOUPH-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571695947",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-CLOUPH-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/16056820793675",
+      "handle": "windermere-velvet-sleigh-ottoman-bed",
+      "title": "Windermere Velvet Sleigh Ottoman Bed",
+      "code": "WINVEL",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571761483",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-WINVEL-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571794251",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-WINVEL-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571827019",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-WINVEL-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571859787",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-WINVEL-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723571892555",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-WINVEL-6FT"
+        }
+      ]
+    },
+    {
+      "productId": "gid://shopify/Product/16056822530379",
+      "handle": "nimbus-puffer-headboard-bed",
+      "title": "Nimbus Puffer Headboard Bed",
+      "code": "NIMPUF",
+      "variants": [
+        {
+          "variantId": "gid://shopify/ProductVariant/58723574579531",
+          "variantTitle": "Single (3FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Single (3FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-NIMPUF-3FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723574612299",
+          "variantTitle": "Small Double (4FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Small Double (4FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-NIMPUF-4FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723574645067",
+          "variantTitle": "Standard Double (4FT6)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Standard Double (4FT6)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-NIMPUF-4FT6"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723574677835",
+          "variantTitle": "King (5FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "King (5FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-NIMPUF-5FT"
+        },
+        {
+          "variantId": "gid://shopify/ProductVariant/58723574710603",
+          "variantTitle": "Super-King (6FT)",
+          "selectedOptions": [
+            {
+              "name": "Size",
+              "value": "Super-King (6FT)"
+            }
+          ],
+          "previousSku": null,
+          "plannedSku": "EB-NIMPUF-6FT"
+        }
+      ]
+    }
+  ]
+}
