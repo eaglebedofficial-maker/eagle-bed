@@ -1,0 +1,210 @@
+<title>Eagle Bed SEO Plan</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: a workshop job sheet. Score card + category gauges on top, then the task board grouped by phase. */
+:root{
+  --bg:#f3f4f7; --surface:#ffffff; --ink:#18213a; --muted:#5b6478; --line:#dde1ea;
+  --accent:#a77a2c; --accent-soft:#f3e9d6; --navy:#1f2d52;
+  --crit:#b3261e; --high:#c4620f; --med:#2f6db3; --low:#5f6b7e; --ok:#1d7a4c;
+  --crit-bg:#fbe9e7; --high-bg:#fdf0e3; --med-bg:#e8f0fa; --low-bg:#eef0f3; --ok-bg:#e4f4ec;
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#10141f; --surface:#171d2c; --ink:#e7eaf2; --muted:#9aa3b8; --line:#2a3246;
+  --accent:#d8ab5c; --accent-soft:#3a2f1c; --navy:#b9c6ea;
+  --crit:#f2867e; --high:#f0a35e; --med:#7fb0ee; --low:#a3adbf; --ok:#6fd0a0;
+  --crit-bg:#3b1f1e; --high-bg:#3a2a1a; --med-bg:#1c2a40; --low-bg:#232a38; --ok-bg:#173326; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#10141f; --surface:#171d2c; --ink:#e7eaf2; --muted:#9aa3b8; --line:#2a3246;
+  --accent:#d8ab5c; --accent-soft:#3a2f1c; --navy:#b9c6ea;
+  --crit:#f2867e; --high:#f0a35e; --med:#7fb0ee; --low:#a3adbf; --ok:#6fd0a0;
+  --crit-bg:#3b1f1e; --high-bg:#3a2a1a; --med-bg:#1c2a40; --low-bg:#232a38; --ok-bg:#173326; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:28px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(28px,4.5vw,40px);font-weight:700}
+h2{font-size:22px;font-weight:700}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.lede{color:var(--muted);max-width:68ch;margin:6px 0 0}
+.top{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+.score{display:grid;gap:10px;align-content:start}
+.score .num{font-family:var(--display);font-size:72px;font-weight:700;line-height:1;color:var(--navy)}
+.score .num small{font-size:22px;color:var(--muted);font-weight:500}
+.meter{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.cats{display:grid;gap:10px}
+.cat{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 44px;gap:12px;align-items:center;font-size:14px}
+@media(max-width:520px){.cat{grid-template-columns:minmax(0,1fr) 44px}.cat .meter{grid-column:1/-1;order:3}}
+.cat b{font-family:var(--mono);font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.cat .w{color:var(--muted);font-size:12px}
+.sub{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chip{font-size:12px;padding:3px 9px;border-radius:99px;background:var(--low-bg);color:var(--muted);font-family:var(--mono)}
+.issues{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.issue{display:grid;gap:4px;padding:14px 16px;border-radius:10px;background:var(--surface);border:1px solid var(--line)}
+.issue h3{font-size:16px;font-weight:600;font-family:var(--body)}
+.issue p{margin:0;color:var(--muted);font-size:14px}
+.sev{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:99px;justify-self:start}
+.sev.Critical{background:var(--crit-bg);color:var(--crit)}.sev.High{background:var(--high-bg);color:var(--high)}
+.sev.Medium{background:var(--med-bg);color:var(--med)}.sev.Low{background:var(--low-bg);color:var(--low)}
+.board-head{display:flex;flex-wrap:wrap;gap:14px;align-items:end;justify-content:space-between}
+.progress{display:grid;gap:6px;min-width:min(100%,280px)}
+.progress span{font-size:13px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:10px}
+.filters label{display:grid;gap:3px;font-size:12px;color:var(--muted)}
+select{font:inherit;font-size:14px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.phase{display:grid;gap:10px}
+.phase h3{font-size:17px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.phase h3 small{font-family:var(--body);font-weight:400;color:var(--muted);font-size:13px}
+.task{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:10px;border-left:4px solid var(--line)}
+.task[data-p="Critical"]{border-left-color:var(--crit)}.task[data-p="High"]{border-left-color:var(--high)}
+.task[data-p="Medium"]{border-left-color:var(--med)}.task[data-p="Low"]{border-left-color:var(--low)}
+.task.done{opacity:.62}.task.done .t-title{text-decoration:line-through}
+.status{font:inherit;font-size:12px;font-weight:600;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--low-bg);color:var(--muted);cursor:pointer;min-width:92px;min-height:36px}
+.status[data-s="doing"]{background:var(--med-bg);color:var(--med);border-color:transparent}
+.status[data-s="done"]{background:var(--ok-bg);color:var(--ok);border-color:transparent}
+.status:disabled{cursor:default}
+.status:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.t-title{font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:12px;color:var(--muted);margin-top:4px;align-items:center}
+.meta .due{font-family:var(--mono)}
+.meta .overdue{color:var(--crit);font-weight:600}
+details{margin-top:6px}
+summary{cursor:pointer;font-size:13px;color:var(--accent);font-weight:500}
+details p{margin:6px 0 0;font-size:14px;color:var(--muted);overflow-wrap:anywhere}
+.note{font-size:13px;color:var(--muted)}
+.empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px}
+footer{font-size:13px;color:var(--muted);display:grid;gap:4px}
+code{font-family:var(--mono);font-size:12.5px;background:var(--low-bg);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+@media (prefers-reduced-motion:no-preference){.meter i{transition:width .5s ease}}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">www.eaglebed.co.uk · Audit 29 Nov 2026</div>
+    <h1>Eagle Bed SEO Plan</h1>
+    <p class="lede">Full SEO audit of the Shopify store (228 pages, 12 specialist checks) and the job list to fix it. Tick tasks off as they're done; the list is shared, so Claude sees progress in later sessions.</p>
+  </header>
+
+  <section class="top">
+    <div class="card score">
+      <div class="eyebrow">SEO health score</div>
+      <div class="num">67<small>/100</small></div>
+      <div class="meter"><i style="width:67%"></i></div>
+      <p class="note">Sound foundations. Held back by trust signals, a few pages doing the wrong job, duplicates and heavy app scripts.</p>
+    </div>
+    <div class="card">
+      <div class="cats" id="cats"></div>
+      <div class="sub" aria-label="Supporting scores">
+        <span class="chip">E-commerce 68</span><span class="chip">Mobile 62</span><span class="chip">Topics 58</span>
+        <span class="chip">Local 52</span><span class="chip">Search experience 49</span><span class="chip">Link readiness 45</span>
+      </div>
+    </div>
+  </section>
+
+  <section style="display:grid;gap:14px">
+    <h2>Fix first</h2>
+    <div class="issues">
+      <div class="issue"><span class="sev Critical">Critical · 1 Dec</span><h3>Clear Black Friday "was" prices</h3><p>All 763 variants have a 10% compare-at price. Clear it on 1 December or it becomes a permanent reference price.</p></div>
+      <div class="issue"><span class="sev Critical">Critical</span><h3>Bespoke page shows delivery</h3><p><code>/pages/bespoke-beds-uk</code> is titled "Free Great Britain Bed Delivery" and never mentions bespoke.</p></div>
+      <div class="issue"><span class="sev High">High</span><h3>Reviews on 2 of 145 products</h3><p>No star snippets in Google and no social proof on any first screen. Turn on Judge.me review requests.</p></div>
+      <div class="issue"><span class="sev High">High</span><h3>AI images shown as real photos</h3><p>578 of 1,493 product images are AI-generated, with alt text describing them as real shots.</p></div>
+      <div class="issue"><span class="sev High">High</span><h3>Phones wait 4.3–4.6 s</h3><p>Product HTML is about 1 MB; one options-app script is 705 KB. Target is under 2.5 s.</p></div>
+      <div class="issue"><span class="sev High">High</span><h3>Price below the fold on mobile</h3><p>On a phone the price sits off the first screen and Add to basket is 2,900 px down. 2,679 mobile sessions gave 2 orders.</p></div>
+    </div>
+  </section>
+
+  <section style="display:grid;gap:16px">
+    <div class="board-head">
+      <div style="display:grid;gap:4px"><h2>Task board</h2><span class="note" id="saveNote">Tap a status to move it: To do → Doing → Done.</span></div>
+      <div class="progress"><span id="progText">Loading tasks…</span><div class="meter"><i id="progBar" style="width:0%"></i></div></div>
+    </div>
+    <div class="filters">
+      <label for="fOwner">Who<select id="fOwner"><option value="">Everyone</option><option>You</option><option>Claude</option><option>You + Claude</option></select></label>
+      <label for="fPrio">Priority<select id="fPrio"><option value="">All</option><option>Critical</option><option>High</option><option>Medium</option><option>Low</option></select></label>
+      <label for="fStatus">Status<select id="fStatus"><option value="">All</option><option value="open">Not done</option><option value="todo">To do</option><option value="doing">Doing</option><option value="done">Done</option></select></label>
+    </div>
+    <div id="board"><div class="empty">The task list loads from the shared store. If it doesn't appear, sign in to claude.ai and reopen this page.</div></div>
+  </section>
+
+  <footer>
+    <span>Full evidence: <code>audits/eaglebed.co.uk-audit/</code> in the eagle-bed repo (FULL-AUDIT-REPORT.md, ACTION-PLAN.md, findings/, screenshots/, PDF report).</span>
+    <span>Not measured here: Search Console, GA4, Merchant Center and field Core Web Vitals (no credentials in the audit environment).</span>
+  </footer>
+</div>
+
+<script>
+const CATS=[["Technical SEO","22%",72],["Content quality","23%",64],["On-page SEO","20%",66],["Schema","10%",66],["Performance","10%",58],["AI search readiness","10%",74],["Images","5%",60]];
+document.getElementById("cats").innerHTML=CATS.map(([n,w,s])=>`<div class="cat"><span>${n} <span class="w">${w}</span></span><div class="meter"><i style="width:${s}%"></i></div><b>${s}</b></div>`).join("");
+
+const PHASES={1:["Phase 1 · Critical fixes","by 12 Dec"],2:["Phase 2 · High-impact improvements","by 19 Dec"],3:["Phase 3 · Content & authority","Jan–Feb 2027"],4:["Phase 4 · Monitoring & tooling","ongoing"]};
+const PR={Critical:0,High:1,Medium:2,Low:3};
+const LABEL={todo:"To do",doing:"Doing",done:"Done"};
+const NEXT={todo:"doing",doing:"done",done:"todo"};
+let tasks=[], db=null, canWrite=true, busy=new Set();
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const today=new Date().toISOString().slice(0,10);
+const fmt=d=>{try{return new Date(d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short"})}catch(e){return d}};
+
+function render(){
+  const fo=$("fOwner").value,fp=$("fPrio").value,fs=$("fStatus").value;
+  const done=tasks.filter(t=>t.status==="done").length;
+  $("progText").textContent=tasks.length?`${done} of ${tasks.length} tasks done`:"No tasks yet";
+  $("progBar").style.width=tasks.length?(done/tasks.length*100)+"%":"0%";
+  const vis=tasks.filter(t=>(!fo||t.owner===fo)&&(!fp||t.priority===fp)&&(!fs||(fs==="open"?t.status!=="done":t.status===fs)));
+  if(!tasks.length){$("board").innerHTML='<div class="empty">No tasks in the shared list yet. Ask Claude to load the action plan.</div>';return}
+  if(!vis.length){$("board").innerHTML='<div class="empty">No tasks match these filters.</div>';return}
+  let html="";
+  for(const p of [1,2,3,4]){
+    const list=vis.filter(t=>t.phase===p).sort((a,b)=>(PR[a.priority]-PR[b.priority])||String(a.due).localeCompare(String(b.due)));
+    if(!list.length)continue;
+    html+=`<div class="phase"><h3>${PHASES[p][0]} <small>${PHASES[p][1]}</small></h3>`;
+    for(const t of list){
+      const s=LABEL[t.status]?t.status:"todo";
+      const over=t.due&&t.due<today&&s!=="done";
+      html+=`<article class="task ${s==="done"?"done":""}" data-p="${esc(t.priority)}">
+        <button class="status" data-id="${esc(t.id)}" data-s="${s}" ${canWrite?"":"disabled"} aria-label="Status: ${LABEL[s]}. Change status">${LABEL[s]}</button>
+        <div style="min-width:0"><div class="t-title">${esc(t.title)}</div>
+        <div class="meta"><span class="sev ${esc(t.priority)}">${esc(t.priority)}</span><span>${esc(t.area)}</span><span>· ${esc(t.owner)}</span><span>· effort ${esc(t.effort)}</span>${t.due?`<span class="due ${over?"overdue":""}">· due ${fmt(t.due)}${over?" (overdue)":""}</span>`:""}</div>
+        <details><summary>How to fix</summary><p>${esc(t.detail)}</p><p>Evidence: <code>findings/${esc(t.source)}</code></p></details></div>
+      </article>`;
+    }
+    html+="</div>";
+  }
+  $("board").innerHTML=html;
+}
+["fOwner","fPrio","fStatus"].forEach(id=>$(id).addEventListener("change",render));
+
+$("board").addEventListener("click",async e=>{
+  const b=e.target.closest("button.status"); if(!b||!db||!canWrite)return;
+  const id=b.dataset.id; if(busy.has(id))return;
+  const t=tasks.find(x=>x.id===id); if(!t)return;
+  const next=NEXT[t.status]||"doing"; busy.add(id);
+  t.status=next; render();
+  try{await db.doc("tasks/"+id).update({status:next,updated_at:new Date().toISOString()});$("saveNote").textContent="Saved."}
+  catch(err){
+    if(err&&err.code==="invalid_argument"){canWrite=false;$("saveNote").textContent="You can view this list but not change it."}
+    else $("saveNote").textContent="Couldn't save that change. Try again in a moment.";
+  } finally{busy.delete(id)}
+});
+
+(async()=>{
+  try{
+    db=await window.claude?.use?.("db");
+    if(!db){$("progText").textContent="Task list unavailable in this view";return}
+    const user=await window.claude.use("user");
+    if(user){const c=await user.can("data.write");if(c===false){canWrite=false;$("saveNote").textContent="View only: you can't change task status."}}
+    const timer=setTimeout(()=>{if(!tasks.length)$("progText").textContent="Still loading the task list…"},10000);
+    db.collection("tasks").onSnapshot(snap=>{
+      if(!snap.metadata.fromCache)clearTimeout(timer);
+      tasks=snap.docs.map(d=>({id:d.id,...d.data()}));
+      render();
+    },err=>{clearTimeout(timer);$("progText").textContent="Couldn't load the task list."});
+  }catch(e){$("progText").textContent="Task list unavailable in this view"}
+})();
+</script>

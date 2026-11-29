@@ -1,0 +1,285 @@
+{
+ "summary": {
+  "health_score": 67,
+  "business_type": "E-commerce (Shopify) with local workshop, Dewsbury",
+  "top_findings": [
+   "Black Friday compare-at on all 763 variants",
+   "/pages/bespoke-beds-uk is a delivery page",
+   "Reviews on 2 of 145 products",
+   "578 AI-generated product images labelled as real",
+   "Product HTML ~1.07 MB, mobile LCP 4.3-4.6 s"
+  ],
+  "quick_wins": [
+   "Delete 4 empty blogs + get-in-touch with 301s",
+   "Judge.me automatic review requests",
+   "Fix duplicate H1s and title suffix",
+   "Remove one chat widget; Judge.me lightweight widget",
+   "Add size/fabric/storage filters"
+  ]
+ },
+ "categories": [
+  {
+   "name": "Technical SEO",
+   "score": 72,
+   "what_works": [],
+   "findings": [
+    {
+     "title": "Delete the 4 empty blogs and /pages/get-in-touch, then redirect",
+     "severity": "High",
+     "description": "/blogs/contact > /pages/contact; /blogs/warranty > /pages/warranty; /blogs/delivery-informaction > /pages/delivery-information; /blogs/delivery-returns > /pages/returns-policy; /pages/get-in-touch (19 words) > /pages/contact. Fix the main menu links that point at the blogs first (Navigation). Add 301s in Navigation > URL redirects.",
+     "recommendation": "/blogs/contact > /pages/contact; /blogs/warranty > /pages/warranty; /blogs/delivery-informaction > /pages/delivery-information; /blogs/delivery-returns > /pages/returns-policy; /pages/get-in-touch (19 words) > /pages/contact. Fix the main menu links that point at the blogs first (Navigation). Add 301s in Navigation > URL redirects."
+    },
+    {
+     "title": "Patch theme/snippets/sr-schema.liquid before publishing ABBAS 3D",
+     "severity": "High",
+     "description": "The staged snippet would drop live fields: hasMerchantReturnPolicy, the \u00a390 Northern Ireland shipping rate, Organization contactPoint, alternateName and logo. Add them back, use one Facebook sameAs URL (live 1GQsNDz1cV vs repo 1CRno6bbgH), emit AggregateOffer instead of 60 Offers. Exact Liquid is in findings/schema.md.",
+     "recommendation": "The staged snippet would drop live fields: hasMerchantReturnPolicy, the \u00a390 Northern Ireland shipping rate, Organization contactPoint, alternateName and logo. Add them back, use one Facebook sameAs URL (live 1GQsNDz1cV vs repo 1CRno6bbgH), emit AggregateOffer instead of 60 Offers. Exact Liquid is in findings/schema.md."
+    },
+    {
+     "title": "Publish the patched theme and confirm live = repo",
+     "severity": "High",
+     "description": "Live HTML serves lang=\"en\" and lacks the sr-nojs class; the repo's theme.liquid has en-GB. Confirm which theme is published (id 213270004043), preview ABBAS 3D, then publish after t09 and t21.",
+     "recommendation": "Live HTML serves lang=\"en\" and lacks the sr-nojs class; the repo's theme.liquid has en-GB. Confirm which theme is published (id 213270004043), preview ABBAS 3D, then publish after t09 and t21."
+    },
+    {
+     "title": "Fix broken guide links in the repo theme before publishing",
+     "severity": "Medium",
+     "description": "theme/templates/collection.json and page.faq.json link to /pages/mattress-guide (404); product.json links to the draft /pages/bed-size-guide (404; would duplicate /pages/bed-sizes-guide). Links to uk-bed-size-guide and how-to-choose-a-chesterfield-bed go through redirects.",
+     "recommendation": "theme/templates/collection.json and page.faq.json link to /pages/mattress-guide (404); product.json links to the draft /pages/bed-size-guide (404; would duplicate /pages/bed-sizes-guide). Links to uk-bed-size-guide and how-to-choose-a-chesterfield-bed go through redirects."
+    }
+   ]
+  },
+  {
+   "name": "Content Quality",
+   "score": 64,
+   "what_works": [],
+   "findings": [
+    {
+     "title": "Remove the Black Friday intro line from 2 collections",
+     "severity": "High",
+     "description": "Delete the <p class=\"eb-seasonal\"> paragraph from /collections/ottoman-beds and /collections/small-double-beds (logged in ops/CHANGELOG.md, 13 Nov). Backups are in ops/backups/.",
+     "recommendation": "Delete the <p class=\"eb-seasonal\"> paragraph from /collections/ottoman-beds and /collections/small-double-beds (logged in ops/CHANGELOG.md, 13 Nov). Backups are in ops/backups/."
+    },
+    {
+     "title": "Turn /pages/bespoke-beds-uk back into a bespoke page",
+     "severity": "Critical",
+     "description": "It is titled \"Free Great Britain Bed Delivery\", has 238 words about delivery and never says bespoke, custom or quote. Admin > Online Store > Pages > Bespoke: assign template page.bespoke (quote form), title \"Bespoke Beds UK | Made-to-Measure Upholstered Beds | Eagle Bed\", write process, lead times, price guide and FAQ. It is the page meant to rank for \"bespoke beds\" and \"custom made beds uk\".",
+     "recommendation": "It is titled \"Free Great Britain Bed Delivery\", has 238 words about delivery and never says bespoke, custom or quote. Admin > Online Store > Pages > Bespoke: assign template page.bespoke (quote form), title \"Bespoke Beds UK | Made-to-Measure Upholstered Beds | Eagle Bed\", write process, lead times, price guide and FAQ. It is the page meant to rank for \"bespoke beds\" and \"custom made beds uk\"."
+    },
+    {
+     "title": "Merge 8 duplicate articles/pages with 301 redirects",
+     "severity": "High",
+     "description": "Check Search Console clicks first. West Yorkshire article > /pages/beds-west-yorkshire (same title); bespoke-beds-uk-what-does-bespoke... and custom-made-beds-uk... > /pages/bespoke-beds-uk; handmade-beds-uk-quality-guide > /pages/handmade-in-dewsbury; best-beds-near-me-uk... > /pages/beds-west-yorkshire; how-to-choose-the-best-bed-in-the-uk-2026 and how-to-choose-upholstered-bed-uk > /pages/uk-bed-buying-guide; /pages/ottoman-bed-frame-buying-guide > /blogs/news/best-ottoman-beds-uk-2025 (then expand it).",
+     "recommendation": "Check Search Console clicks first. West Yorkshire article > /pages/beds-west-yorkshire (same title); bespoke-beds-uk-what-does-bespoke... and custom-made-beds-uk... > /pages/bespoke-beds-uk; handmade-beds-uk-quality-guide > /pages/handmade-in-dewsbury; best-beds-near-me-uk... > /pages/beds-west-yorkshire; how-to-choose-the-best-bed-in-the-uk-2026 and how-to-choose-upholstered-bed-uk > /pages/uk-bed-buying-guide; /pages/ottoman-bed-frame-buying-guide > /blogs/news/best-ottoman-beds-uk-2025 (then expand it)."
+    },
+    {
+     "title": "Create a Velvet Beds collection",
+     "severity": "Medium",
+     "description": "Four velvet articles have no collection to link to, and Google ranks velvet category pages for \"velvet bed frames\". Create /collections/velvet-beds (automated: fabric = velvet) with an intro and buying guide, if it has 6+ products. No boucl\u00e9 collection yet (only 1 product).",
+     "recommendation": "Four velvet articles have no collection to link to, and Google ranks velvet category pages for \"velvet bed frames\". Create /collections/velvet-beds (automated: fabric = velvet) with an intro and buying guide, if it has 6+ products. No boucl\u00e9 collection yet (only 1 product)."
+    },
+    {
+     "title": "Retarget Kids Beds to \"kids upholstered beds\"",
+     "severity": "Medium",
+     "description": "Google shows cabin, bunk and mid-sleeper beds for \"kids beds\"; the collection has 6 upholstered beds. Change title, H1 and intro to \"Kids Upholstered Beds\" and link the kids guide.",
+     "recommendation": "Google shows cabin, bunk and mid-sleeper beds for \"kids beds\"; the collection has 6 upholstered beds. Change title, H1 and intro to \"Kids Upholstered Beds\" and link the kids guide."
+    },
+    {
+     "title": "Write the 12 planned articles (Dec-Feb)",
+     "severity": "Medium",
+     "description": "Start with \"Ottoman vs Drawer Storage Bed\". Full list with target query, intent and collection hub in findings/cluster.md. Each links to its collection with a descriptive anchor.",
+     "recommendation": "Start with \"Ottoman vs Drawer Storage Bed\". Full list with target query, intent and collection hub in findings/cluster.md. Each links to its collection with a descriptive anchor."
+    },
+    {
+     "title": "Internal links: descriptive anchors and related guides",
+     "severity": "Medium",
+     "description": "Current anchors are generic (\"Ottoman Beds collection\"). Apply the article > collection anchor matrix in findings/cluster.md and add a related-guides block to articles. Fix competing collection titles (best-sellers vs upholstered-beds; double/king vs their ottoman sub-collections).",
+     "recommendation": "Current anchors are generic (\"Ottoman Beds collection\"). Apply the article > collection anchor matrix in findings/cluster.md and add a related-guides block to articles. Fix competing collection titles (best-sellers vs upholstered-beds; double/king vs their ottoman sub-collections)."
+    },
+    {
+     "title": "Rewrite product copy for the top 30 products",
+     "severity": "Medium",
+     "description": "56% of description sentences repeat on 10+ products; 101 of 145 are 50%+ similar to a sibling; the 17 headboards are near-identical; delivery and returns text appears twice per page. Write unique copy (frame build, fabric, dimensions, who it suits) for the 30 best sellers, headboards first.",
+     "recommendation": "56% of description sentences repeat on 10+ products; 101 of 145 are 50%+ similar to a sibling; the 17 headboards are near-identical; delivery and returns text appears twice per page. Write unique copy (frame build, fabric, dimensions, who it suits) for the 30 best sellers, headboards first."
+    }
+   ]
+  },
+  {
+   "name": "On-Page SEO",
+   "score": 66,
+   "what_works": [],
+   "findings": [
+    {
+     "title": "Fix the 9 pages with two H1s",
+     "severity": "Medium",
+     "description": "sr-page-hero.liquid prints the page title as H1 and the page body adds a second one: contact, delivery-information, share-your-bedroom, handmade-in-dewsbury, ottoman-bed-frame-buying-guide, returns-policy and 3 more. Change the body heading to H2.",
+     "recommendation": "sr-page-hero.liquid prints the page title as H1 and the page body adds a second one: contact, delivery-information, share-your-bedroom, handmade-in-dewsbury, ottoman-bed-frame-buying-guide, returns-policy and 3 more. Change the body heading to H2."
+    },
+    {
+     "title": "Fix titles and meta descriptions",
+     "severity": "Medium",
+     "description": "theme.liquid appends \" \u2013 Eagle Bed\" to 8 articles and 5 blogs that already end in the brand, pushing 4 titles over 60 characters. 4 pages have no meta description, 4 are 320-character body scrapes and 4 are over 160 characters. Rewrite each to 140-155 characters with the main query and a reason to click.",
+     "recommendation": "theme.liquid appends \" \u2013 Eagle Bed\" to 8 articles and 5 blogs that already end in the brand, pushing 4 titles over 60 characters. 4 pages have no meta description, 4 are 320-character body scrapes and 4 are over 160 characters. Rewrite each to 140-155 characters with the main query and a reason to click."
+    }
+   ]
+  },
+  {
+   "name": "Schema / Structured Data",
+   "score": 66,
+   "what_works": [],
+   "findings": [
+    {
+     "title": "Fix Article markup on all 28 posts",
+     "severity": "High",
+     "description": "Live: http://schema.org context, relative @id, author is a Person named \"Eagle Bed\", no image, dateModified earlier than datePublished (velvet guide, ottoman guide). Use BlogPosting with absolute @id, an image, real dates, and author = a named maker Person with url (or Organization).",
+     "recommendation": "Live: http://schema.org context, relative @id, author is a Person named \"Eagle Bed\", no image, dateModified earlier than datePublished (velvet guide, ottoman guide). Use BlogPosting with absolute @id, an image, real dates, and author = a named maker Person with url (or Organization)."
+    },
+    {
+     "title": "Merge the split Product schema nodes",
+     "severity": "Medium",
+     "description": "Product pages carry 3-4 Product nodes: theme Product with offers, a Judge.me Product (relative @id, no offers), and a nameless v2-ai-data Product repeating \"Fabric Type ...and N more\". Turn off Judge.me JSON-LD (let the theme own aggregateRating) and disable or fix the v2-ai-data app block.",
+     "recommendation": "Product pages carry 3-4 Product nodes: theme Product with offers, a Judge.me Product (relative @id, no offers), and a nameless v2-ai-data Product repeating \"Fabric Type ...and N more\". Turn off Judge.me JSON-LD (let the theme own aggregateRating) and disable or fix the v2-ai-data app block."
+    }
+   ]
+  },
+  {
+   "name": "Performance (CWV)",
+   "score": 58,
+   "what_works": [],
+   "findings": [
+    {
+     "title": "Cut the Easify product-options payload",
+     "severity": "High",
+     "description": "One inline Easify script is 705-785 KB of the ~1.1 MB product HTML, plus 340 KB of Easify JS: 18 long tasks, 695 ms blocking on mobile. Trim option sets to what each product uses, or move options to theme/sections/sr-configurator.liquid and remove Easify.",
+     "recommendation": "One inline Easify script is 705-785 KB of the ~1.1 MB product HTML, plus 340 KB of Easify JS: 18 long tasks, 695 ms blocking on mobile. Trim option sets to what each product uses, or move options to theme/sections/sr-configurator.liquid and remove Easify."
+    },
+    {
+     "title": "Slim down Judge.me",
+     "severity": "High",
+     "description": "About 28 render-blocking Judge.me CSS files on product pages plus a 34 KB inline jdgmSettings script on every page. Judge.me > Settings: lightweight widget, disable unused features.",
+     "recommendation": "About 28 render-blocking Judge.me CSS files on product pages plus a 34 KB inline jdgmSettings script on every page. Judge.me > Settings: lightweight widget, disable unused features."
+    },
+    {
+     "title": "Bring mobile LCP under 2.5 s and fix home CLS",
+     "severity": "High",
+     "description": "Lab LCP 4.3-4.6 s on home, collection and product. The home hero downloads twice (1000w and 1200w): add imagesrcset to the preload in theme/layout/theme.liquid, cut render-blocking CSS (lines 267-276). Reserve a fixed height for section.eb3d-cine (CLS 0.20 after scroll).",
+     "recommendation": "Lab LCP 4.3-4.6 s on home, collection and product. The home hero downloads twice (1000w and 1200w): add imagesrcset to the preload in theme/layout/theme.liquid, cut render-blocking CSS (lines 267-276). Reserve a fixed height for section.eb3d-cine (CLS 0.20 after scroll)."
+    },
+    {
+     "title": "Remove one chat widget and tidy app scripts",
+     "severity": "Medium",
+     "description": "Dondy WhatsApp (70 KB) and Shopify chat (48 KB) both load on every page, and the chat bubble covers content on mobile. Keep one. Review Omnisend and Shoplift (loads fonts and test images on product pages). eb3d.js is included twice on product pages; Assistant font preloaded twice.",
+     "recommendation": "Dondy WhatsApp (70 KB) and Shopify chat (48 KB) both load on every page, and the chat bubble covers content on mobile. Keep one. Review Omnisend and Shoplift (loads fonts and test images on product pages). eb3d.js is included twice on product pages; Assistant font preloaded twice."
+    }
+   ]
+  },
+  {
+   "name": "AI Search Readiness",
+   "score": 74,
+   "what_works": [],
+   "findings": [
+    {
+     "title": "Add hard numbers to the guides",
+     "severity": "Medium",
+     "description": "How-to and comparison articles have about one number each. Add storage depth and volume (litres) per bed size, bed heights, max mattress depth, lift-mechanism weights, fire-safety standard (BS 7177 / FR regulations) with sources. Expand best-ottoman-beds-uk-2025 (431 words) and the ottoman-storage post, which never says how much storage there is.",
+     "recommendation": "How-to and comparison articles have about one number each. Add storage depth and volume (litres) per bed size, bed heights, max mattress depth, lift-mechanism weights, fire-safety standard (BS 7177 / FR regulations) with sources. Expand best-ottoman-beds-uk-2025 (431 words) and the ottoman-storage post, which never says how much storage there is."
+    },
+    {
+     "title": "Optional: state an AI-crawler policy",
+     "severity": "Low",
+     "description": "robots.txt only has a * group (everything allowed). Optionally add named AI user-agent groups and a Content-Signal line via templates/robots.txt.liquid. Shopify's llms.txt is generic and can't be replaced natively.",
+     "recommendation": "robots.txt only has a * group (everything allowed). Optionally add named AI user-agent groups and a Content-Signal line via templates/robots.txt.liquid. Shopify's llms.txt is generic and can't be replaced natively."
+    }
+   ]
+  },
+  {
+   "name": "Images",
+   "score": 60,
+   "what_works": [],
+   "findings": []
+  }
+ ],
+ "supporting_scores": {
+  "ecommerce": 68,
+  "visual": 62,
+  "cluster": 58,
+  "local": 52,
+  "sxo": 49,
+  "backlinks_readiness": 45,
+  "geo": 68,
+  "agentic": 80
+ },
+ "action_plan": {
+  "phases": [
+   {
+    "name": "Phase 1: Critical fixes",
+    "timeframe": "by 12 Dec",
+    "items": [
+     "Clear the Black Friday 10% \"was\" prices on 1 December",
+     "Remove the Black Friday intro line from 2 collections",
+     "Turn /pages/bespoke-beds-uk back into a bespoke page",
+     "Delete the 4 empty blogs and /pages/get-in-touch, then redirect",
+     "Merge 8 duplicate articles/pages with 301 redirects",
+     "Strip hard-coded prices from all 145 product descriptions",
+     "Switch on Judge.me review requests and import past reviews",
+     "Replace or relabel the AI-generated product photos",
+     "Patch theme/snippets/sr-schema.liquid before publishing ABBAS 3D",
+     "Publish the patched theme and confirm live = repo"
+    ]
+   },
+   {
+    "name": "Phase 2: High-impact improvements",
+    "timeframe": "by 19 Dec",
+    "items": [
+     "Fix Article markup on all 28 posts",
+     "Merge the split Product schema nodes",
+     "Cut the Easify product-options payload",
+     "Slim down Judge.me",
+     "Bring mobile LCP under 2.5 s and fix home CLS",
+     "Remove one chat widget and tidy app scripts",
+     "Mobile product page: price, stars and Klarna under the title",
+     "Mobile home hero: fixed headline and CTA above the fold",
+     "Add a trust strip by Add to basket and in the cart",
+     "Add size, fabric/colour and storage-type filters",
+     "Fix the 9 pages with two H1s",
+     "Fix titles and meta descriptions",
+     "Add SKUs and MPNs for Google Shopping",
+     "Decide the visitor policy and set up Google Business Profile to match",
+     "One business entity in schema with geo, map and sameAs",
+     "Fix broken guide links in the repo theme before publishing",
+     "Collection pages: answer and shortcuts above the grid",
+     "Turn on Google Ads auto-tagging and filter bot traffic"
+    ]
+   },
+   {
+    "name": "Phase 3: Content & authority",
+    "timeframe": "Jan-Feb 2027",
+    "items": [
+     "Build the core citations with identical NAP",
+     "Use an @eaglebed.co.uk email address",
+     "Create a Velvet Beds collection",
+     "Retarget Kids Beds to \"kids upholstered beds\"",
+     "Add hard numbers to the guides",
+     "Write the 12 planned articles (Dec-Feb)",
+     "Internal links: descriptive anchors and related guides",
+     "Put a real maker's name and face on the site",
+     "Rewrite product copy for the top 30 products",
+     "Start link building"
+    ]
+   },
+   {
+    "name": "Phase 4: Monitoring & tooling",
+    "timeframe": "Ongoing",
+    "items": [
+     "Add a Google API key and verify Bing Webmaster Tools",
+     "Optional: state an AI-crawler policy",
+     "Capture an SEO baseline and re-audit in 30 days"
+    ]
+   }
+  ]
+ },
+ "artifacts": {
+  "findings_dir": "findings/",
+  "screenshots_dir": "screenshots/"
+ }
+}
