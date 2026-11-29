@@ -15,3 +15,22 @@
 - /blogs/news/how-do-ottoman-beds-work (Article 1003914953035) SEO title "How Do Ottoman Beds Work? The Gas Lift Mechanism Explained" -> "How Does an Ottoman Bed Work? Gas Lift Beds Explained"; meta rewritten to answer "what is a gas lift bed" (top queries: how does an ottoman bed work, gas lift bed meaning). Backup: ops/backups/2026-11-24_article_how-do-ottoman-beds-work_seo.json. Measure 8 Dec.
 - Re-measure of 19-20 Oct site rewrite (GSC site totals, 28 days before vs after, skipping 19-23 Oct): 21 Sep-18 Oct 125 clicks / 9,229 impr -> 24 Oct-20 Nov 171 clicks (+37%) / 16,766 impr (+82%); average position worse (more impressions on broader terms). guest-bedroom-bed-guide-uk: 38 impr, 0 clicks in 28 days, position 19.6 - weak; leave for now.
 - Noted (not our change): Black Friday 10% off via compare-at prices, set 23 Nov ~11:07 UTC; HQ posts advertise "10% off every bed and mattress until Monday 30 November". No discount codes active.
+
+## 29 Nov 2026 (SEO audit fixes, audits/eaglebed.co.uk-audit)
+- Live data changes:
+  - /pages/bespoke-beds-uk rewritten as a real bespoke page (was a delivery page titled "Free Great Britain Bed Delivery"); new SEO title/description.
+  - /pages/ottoman-bed-frame-buying-guide expanded into the single ottoman guide (merged the unpublished ottoman-bed-storage-guide page and the best-ottoman-beds-uk-2025 article); no hard-coded prices.
+  - Deleted the 4 empty blogs (contact, warranty, delivery-informaction, delivery-returns; their only articles were already unpublished); unpublished /pages/get-in-touch.
+  - Unpublished duplicate articles: beds-in-west-yorkshire..., best-beds-near-me..., bespoke-beds-uk-what-does..., custom-made-beds-uk..., handmade-beds-uk-quality-guide, how-to-choose-the-best-bed-in-the-uk-2026..., best-ottoman-beds-uk-2025. how-to-choose-upholstered-bed-uk kept (13 product pages link to it).
+  - 301s: /blogs/contact > /pages/contact; /blogs/warranty > /pages/warranty; /blogs/delivery-informaction > /pages/delivery-information; /blogs/delivery-returns > /pages/returns-policy; /pages/get-in-touch > /pages/contact; the 6 unpublished articles above to beds-west-yorkshire / bespoke-beds-uk / handmade-in-dewsbury / uk-bed-buying-guide / ottoman-bed-frame-buying-guide. beds-leeds, beds-bradford, beds-wakefield and the old Batley article now 301 to /pages/beds-west-yorkshire.
+  - Useful Links menu: Get In Touch > Contact Us; added Bespoke Beds.
+  - SEO titles/descriptions: share-your-bedroom, reviews, beds-west-yorkshire, returns-policy, warranty, aftercare-and-feedback; article titles shortened (divan-base-buying-guide-uk, storage-bed-small-uk-bedroom-guide, how-do-ottoman-beds-work, velvet-vs-boucle-bed).
+  - Kids Beds collection renamed "Kids Upholstered Beds" (handle unchanged) with new SEO title/description.
+  - Articles how-do-ottoman-beds-work (link fix) and ottoman-storage-beds-uk-how-much-storage... (rewritten: storage area per size, what fits, ottoman vs drawers).
+- Theme "Eagle Bed SEO audit fixes 29 Nov - PUBLISH" (id 214043361611, copy of the live CRO theme 213270004043), waiting for the owner to publish:
+  - snippets/meta-tags.liquid: one business entity (FurnitureStore #organization) on every page with logo, image, hasMap, contactPoint, sameAs (Facebook page id URL instead of share link); WebSite on home.
+  - sections/main-article.liquid: BlogPosting JSON-LD (https context, absolute @id, image, author/publisher = #organization, dateModified never before datePublished) replaces Shopify's default article structured_data.
+  - sections/main-page.liquid: template H1 skipped when the page text has its own H1 (fixes 2 H1s on contact, delivery-information, share-your-bedroom, handmade-in-dewsbury, returns-policy, single-beds-3ft-uk, press-and-media).
+  - assets/eb-cro-fixes-19nov.css: mobile first-screen fixes (product price y=915>765, home CTA y=866>695, first collection card y=1061>541).
+- Scheduled: 1 Dec 08:35 London check-in for compare-at prices + Black Friday intro lines.
+- Drift baselines for 5 key pages saved in audits/eaglebed.co.uk-audit/drift/baselines.db.
