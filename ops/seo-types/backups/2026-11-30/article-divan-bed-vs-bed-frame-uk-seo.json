@@ -1,0 +1,11 @@
+{
+  "savedAt": "2026-11-30",
+  "resource": "Article",
+  "id": "gid://shopify/Article/1003509776715",
+  "handle": "divan-bed-vs-bed-frame-uk",
+  "url": "https://www.eaglebed.co.uk/blogs/news/divan-bed-vs-bed-frame-uk",
+  "metafields": {
+    "global.title_tag": {"id": "gid://shopify/Metafield/194748869935435", "type": "single_line_text_field", "value": "Divan Bed vs Bed Frame: Which Is Better? | Eagle Bed"},
+    "global.description_tag": {"id": "gid://shopify/Metafield/194748869968203", "type": "multi_line_text_field", "value": "Divan base vs platform bed frame: which is better? Compare storage, style, comfort and price. Handmade in the UK by Eagle Bed, 5-year warranty."}
+  }
+}
