@@ -22,6 +22,7 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - Black Friday: is there a real offer to state? Christmas: last order date for delivery before Christmas? (asked 4 Nov)
 
 - PREPARED (26 Nov): new collections /collections/double-ottoman-beds (27,100 searches/mo) and /collections/single-ottoman-beds (22,200) built like small-double-ottoman-beds; waiting for owner yes.
+- PREPARED (30 Nov): Google Ads negative keywords for 13 competitor brand terms (list in CHANGELOG 30 Nov) - owner adds in Google Ads.
 
 ## AUTOPILOT SCHEDULE (do when due, mark DONE here)
 - Every day 07:47: monitoring + apply HQ READY TO APPLY items + next due item below.
