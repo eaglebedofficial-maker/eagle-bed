@@ -45,7 +45,12 @@ def mattress(size):
 
 def pretty(size):
     s = size.replace("FT", "ft").replace("(", "").replace(")", "").replace("Standard ", "")
-    return " ".join(s.split())
+    words = []
+    for w in s.split():
+        if w.isupper() and len(w) > 1 and not any(ch.isdigit() for ch in w):
+            w = w.capitalize()
+        words.append(w.replace("Super-king", "Super King").replace("Super-King", "Super King"))
+    return " ".join(words)
 
 
 def table_for(spec):
