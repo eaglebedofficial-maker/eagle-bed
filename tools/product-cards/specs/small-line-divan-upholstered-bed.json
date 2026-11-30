@@ -1,0 +1,48 @@
+{
+ "handle": "small-line-divan-upholstered-bed",
+ "name": "Small Line Divan Bed",
+ "tagline": "Small line panel divan set",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/K1cjSpA8CGPq.png?v=1785623151",
+ "features": [
+  "Small line panel headboard design",
+  "Firm platform divan base",
+  "Quality upholstered fabric throughout",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1190,
+    1775
+   ],
+   "to": [
+    1870,
+    1440
+   ],
+   "label": "WIDTH",
+   "dx": 80,
+   "dy": 70
+  },
+  {
+   "from": [
+    385,
+    1425
+   ],
+   "to": [
+    385,
+    685
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -90,
+   "dy": 520
+  }
+ ]
+}

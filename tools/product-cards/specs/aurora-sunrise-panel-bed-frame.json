@@ -1,0 +1,61 @@
+{
+ "handle": "aurora-sunrise-panel-bed-frame",
+ "name": "Sunrise Fan Panel Bed",
+ "tagline": "Radiating fan panel headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/49.jpg?v=1787570609",
+ "features": [
+  "Fan of radiating upholstered panels",
+  "Angled panels catch light and shadow",
+  "Wooden frame with a slatted base",
+  "Optional ottoman gas-lift storage"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    60,
+    1600
+   ],
+   "to": [
+    1020,
+    1725
+   ],
+   "label": "WIDTH",
+   "dx": 0,
+   "dy": 85
+  },
+  {
+   "from": [
+    1070,
+    1720
+   ],
+   "to": [
+    1720,
+    1530
+   ],
+   "label": "LENGTH",
+   "dx": 70,
+   "dy": 75
+  },
+  {
+   "from": [
+    1700,
+    530
+   ],
+   "to": [
+    1700,
+    1475
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -250,
+   "dy": -530
+  }
+ ]
+}

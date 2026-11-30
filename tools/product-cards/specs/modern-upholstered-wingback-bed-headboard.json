@@ -1,0 +1,45 @@
+{
+ "handle": "modern-upholstered-wingback-bed-headboard",
+ "name": "Modern Wingback Upholstered Headboard",
+ "tagline": "Winged, softly padded headboard",
+ "type": "Headboard",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/436.jpg?v=1785764514",
+ "features": [
+  "Winged side panels, wraparound look",
+  "Softly padded centre on a wooden frame",
+  "Wall-mounted or fixed to a divan base",
+  "Made-to-measure options on request"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    280,
+    1800
+   ],
+   "to": [
+    1720,
+    1800
+   ],
+   "label": "WIDTH"
+  },
+  {
+   "from": [
+    1790,
+    590
+   ],
+   "to": [
+    1790,
+    1745
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -110
+  }
+ ]
+}

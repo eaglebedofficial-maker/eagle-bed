@@ -1,0 +1,48 @@
+{
+ "handle": "cambridge-storage-panel-bed-frame",
+ "name": "Cambridge Panel Storage Bed",
+ "tagline": "Vertical panels, storage drawers",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/405.jpg?v=1787570793",
+ "features": [
+  "Vertical panel upholstered headboard",
+  "Divan base with pull-out storage drawers",
+  "Sturdy solid frame construction",
+  "Built on a wooden frame"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1050,
+    1890
+   ],
+   "to": [
+    1940,
+    1630
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 70
+  },
+  {
+   "from": [
+    45,
+    640
+   ],
+   "to": [
+    45,
+    1350
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 250,
+   "dy": -150
+  }
+ ]
+}

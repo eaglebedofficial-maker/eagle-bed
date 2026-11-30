@@ -1,0 +1,61 @@
+{
+ "handle": "soho-smart-ottoman-bed-with-bluetooth-speakers-usb-charging",
+ "name": "Soho Smart Ottoman Bed",
+ "tagline": "Speakers, charging and storage",
+ "type": "Ottoman Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/0012-7555306530092351575.jpg?v=1791309963",
+ "features": [
+  "Bluetooth speakers in the headboard",
+  "USB charging points on both sides",
+  "Gas-lift storage under the mattress",
+  "Upholstered to the floor, no legs"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    50,
+    1530
+   ],
+   "to": [
+    815,
+    1810
+   ],
+   "label": "WIDTH",
+   "dx": -60,
+   "dy": 90
+  },
+  {
+   "from": [
+    845,
+    1800
+   ],
+   "to": [
+    1740,
+    1530
+   ],
+   "label": "LENGTH",
+   "dx": 90,
+   "dy": 70
+  },
+  {
+   "from": [
+    1930,
+    675
+   ],
+   "to": [
+    1930,
+    1500
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -230,
+   "dy": -487
+  }
+ ]
+}

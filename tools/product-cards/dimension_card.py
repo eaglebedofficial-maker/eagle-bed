@@ -59,12 +59,37 @@ def arrow(d, a, b):
         d.ellipse((p[0] - 12, p[1] - 12, p[0] + 12, p[1] + 12), fill=GOLD)
 
 
+def place_table(im, spec, tw, th):
+    """Put the size table in the quietest corner that no arrow passes through
+    (spec "table_pos": "tl"/"tr"/"bl"/"br" forces a corner)."""
+    m = 70
+    corners = {"tl": (m, m), "tr": (S - m - tw, m), "bl": (m, S - m - th - 90), "br": (S - m - tw, S - m - th - 90)}
+    pos = spec.get("table_pos", "auto")
+    if pos in corners:
+        return corners[pos]
+    from PIL import ImageFilter, ImageStat
+    edges = im.convert("L").filter(ImageFilter.FIND_EDGES)
+    pts = []
+    for ln in spec.get("lines", []):
+        (x1, y1), (x2, y2) = ln["from"], ln["to"]
+        pts += [(x1 + (x2 - x1) * t / 20, y1 + (y2 - y1) * t / 20) for t in range(21)]
+    best = None
+    for i, (name, (x, y)) in enumerate(corners.items()):
+        hits = sum(1 for px, py in pts if x - 40 <= px <= x + tw + 40 and y - 40 <= py <= y + th + 40)
+        busy = ImageStat.Stat(edges.crop((x, y, x + tw, y + th))).mean[0]
+        score = hits * 1000 + busy + i * 2  # small preference for the order tl, tr, bl, br
+        if best is None or score < best[0]:
+            best = (score, (x, y))
+    return best[1]
+
+
 def build(spec, out):
     im = load(spec["photo"]).convert("RGBA")
     over = Image.new("RGBA", im.size, (0, 0, 0, 0))
     od = ImageDraw.Draw(over)
     rows = spec.get("table", [])
-    tx, ty, tw, rh = 70, 70, 840, 92
+    tw, rh = 840, 92
+    tx, ty = place_table(im, spec, tw, 150 + rh * len(rows)) if rows else (70, 70)
     if rows:
         od.rounded_rectangle((tx, ty, tx + tw, ty + 150 + rh * len(rows)), radius=28, fill=INK + (225,))
     im = Image.alpha_composite(im, over)

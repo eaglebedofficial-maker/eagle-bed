@@ -1,0 +1,61 @@
+{
+ "handle": "regal-vertical-panel-upholstered-bed",
+ "name": "Regal Panel Bed",
+ "tagline": "Clean, straight-edged vertical panels",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/77.png?v=1787571173",
+ "features": [
+  "Straight-edged vertical panel headboard",
+  "Matching vertical panel footboard",
+  "Wooden frame with a slatted base",
+  "Optional ottoman gas-lift storage"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    270,
+    1460
+   ],
+   "to": [
+    1190,
+    1770
+   ],
+   "label": "WIDTH",
+   "dx": -100,
+   "dy": 90
+  },
+  {
+   "from": [
+    1240,
+    1740
+   ],
+   "to": [
+    1830,
+    1440
+   ],
+   "label": "LENGTH",
+   "dx": 70,
+   "dy": 70
+  },
+  {
+   "from": [
+    1890,
+    1400
+   ],
+   "to": [
+    1890,
+    532
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -260,
+   "dy": -496
+  }
+ ]
+}

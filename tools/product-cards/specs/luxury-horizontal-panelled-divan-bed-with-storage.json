@@ -1,0 +1,46 @@
+{
+ "handle": "luxury-horizontal-panelled-divan-bed-with-storage",
+ "name": "Horizontal Channel Storage Bed with Drawer",
+ "tagline": "Clean-lined divan with drawer",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Modify_bed_fabric_to_velvet_202608132342_3.jpg?v=1787571863",
+ "features": [
+  "Horizontal channel straight headboard",
+  "Divan base with pull-out storage drawer",
+  "Sturdy solid frame construction",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    40,
+    445
+   ],
+   "to": [
+    40,
+    1390
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 280
+  },
+  {
+   "from": [
+    1080,
+    1740
+   ],
+   "to": [
+    1960,
+    1530
+   ],
+   "label": "WIDTH",
+   "dy": 65
+  }
+ ]
+}

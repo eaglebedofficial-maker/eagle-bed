@@ -1,0 +1,61 @@
+{
+ "handle": "valentina-double-arch-upholstered-bed-frame",
+ "name": "Valentina Arch Bed",
+ "tagline": "Soft double arch curves",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/53.jpg?v=1787570630",
+ "features": [
+  "Double arch curved headboard",
+  "Low-profile, fully upholstered frame",
+  "Optional ottoman gas-lift storage",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    850,
+    1710
+   ],
+   "to": [
+    1950,
+    1520
+   ],
+   "label": "WIDTH",
+   "dx": 80,
+   "dy": 80
+  },
+  {
+   "from": [
+    270,
+    1480
+   ],
+   "to": [
+    800,
+    1705
+   ],
+   "label": "LENGTH",
+   "dx": -80,
+   "dy": 90
+  },
+  {
+   "from": [
+    255,
+    800
+   ],
+   "to": [
+    255,
+    1440
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 35,
+   "dy": -385
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "handle": "sussex-storage-panel-bed-frame",
+ "name": "Sussex Panel Storage Bed with Drawers",
+ "tagline": "Plain panel, pull-out drawers",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Grey_4_b4608e25-93e5-488b-b792-0d3bc57b206c.jpg?v=1787570838",
+ "features": [
+  "Plain upholstered panel headboard",
+  "Divan base with pull-out drawers",
+  "Sturdy solid frame construction",
+  "Bespoke fabric, colour and size requests"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1050,
+    1940
+   ],
+   "to": [
+    1950,
+    1670
+   ],
+   "label": "WIDTH"
+  },
+  {
+   "from": [
+    1160,
+    1520
+   ],
+   "to": [
+    1160,
+    632
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 260,
+   "dy": -250
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "handle": "sunrise-upholstered-bed-frame",
+ "name": "Sunrise Luxury Bed",
+ "tagline": "Rising-panel headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/ctnjtqFKsCiF.png?v=1785622727",
+ "features": [
+  "Vertical rising-panel headboard",
+  "Deeply padded upholstery",
+  "Wooden slatted base",
+  "Choice of six fabrics incl. Plush Velvet"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    940,
+    1965
+   ],
+   "to": [
+    1850,
+    1650
+   ],
+   "label": "WIDTH",
+   "dx": 80,
+   "dy": 20
+  },
+  {
+   "from": [
+    160,
+    1330
+   ],
+   "to": [
+    830,
+    1880
+   ],
+   "label": "LENGTH",
+   "dx": -140
+  },
+  {
+   "from": [
+    40,
+    1300
+   ],
+   "to": [
+    40,
+    412
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 230
+  }
+ ]
+}

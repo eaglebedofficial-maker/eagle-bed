@@ -1,0 +1,60 @@
+{
+ "handle": "grand-extra-high-vertical-panel-upholstered-bed-frame",
+ "name": "Grand Extra-Tall Panel Bed",
+ "tagline": "Extra-tall vertical panel headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/20.png?v=1787571410",
+ "features": [
+  "Extra-tall vertical panel headboard",
+  "Wooden frame with a slatted base",
+  "Optional ottoman gas-lift storage",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single 3FT",
+  "Small Double 4FT",
+  "Standard Double 4FT6",
+  "King 5FT",
+  "Super King 6FT"
+ ],
+ "lines": [
+  {
+   "from": [
+    1690,
+    388
+   ],
+   "to": [
+    1690,
+    1480
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -60,
+   "dy": -200
+  },
+  {
+   "from": [
+    110,
+    1640
+   ],
+   "to": [
+    1180,
+    1880
+   ],
+   "label": "WIDTH",
+   "dy": -10
+  },
+  {
+   "from": [
+    1260,
+    1860
+   ],
+   "to": [
+    1680,
+    1520
+   ],
+   "label": "LENGTH",
+   "dx": 110,
+   "dy": 30
+  }
+ ]
+}

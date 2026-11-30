@@ -1,0 +1,61 @@
+{
+ "handle": "bumper-upholstered-bed-frame",
+ "name": "Bumper Padded Bed",
+ "tagline": "Deeply padded bumper headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/htBXP-PXSUAh.png?v=1785623155",
+ "features": [
+  "Generously proportioned bumper headboard",
+  "Deep padding in premium fabric",
+  "Wooden slatted base",
+  "Upholstered by hand in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    900,
+    1755
+   ],
+   "to": [
+    1490,
+    1450
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 80
+  },
+  {
+   "from": [
+    820,
+    1750
+   ],
+   "to": [
+    90,
+    1460
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 100
+  },
+  {
+   "from": [
+    45,
+    1400
+   ],
+   "to": [
+    45,
+    620
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 240,
+   "dy": 230
+  }
+ ]
+}

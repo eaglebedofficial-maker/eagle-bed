@@ -1,0 +1,48 @@
+{
+ "handle": "modern-wide-vertical-panel-wingback-bed-frame-with-storage-drawers",
+ "name": "Wide Panel Wingback Storage Bed",
+ "tagline": "Wide block panels, drawer divan",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/31_6063d793-3aba-4aa4-9aea-5a2cdee0b37a.png?v=1787571611",
+ "features": [
+  "Wide vertical panel wingback headboard",
+  "Divan base with pull-out storage drawer",
+  "Sturdy solid frame construction",
+  "Plush Velvet or Chenille upholstery"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1020,
+    1810
+   ],
+   "to": [
+    1935,
+    1640
+   ],
+   "label": "WIDTH",
+   "dx": 80,
+   "dy": 70
+  },
+  {
+   "from": [
+    320,
+    1560
+   ],
+   "to": [
+    950,
+    1830
+   ],
+   "label": "LENGTH",
+   "dx": -150,
+   "dy": 70
+  }
+ ]
+}

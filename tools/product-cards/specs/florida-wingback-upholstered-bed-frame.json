@@ -1,0 +1,48 @@
+{
+ "handle": "florida-wingback-upholstered-bed-frame",
+ "name": "Florida Wingback Bed",
+ "tagline": "Classic winged headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/g152BhwSjhIi.png?v=1785623550",
+ "features": [
+  "Classic winged headboard",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base",
+  "Available in all five UK sizes"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    970,
+    1825
+   ],
+   "to": [
+    1900,
+    1570
+   ],
+   "label": "WIDTH",
+   "dx": 80,
+   "dy": 70
+  },
+  {
+   "from": [
+    170,
+    1510
+   ],
+   "to": [
+    930,
+    1825
+   ],
+   "label": "LENGTH",
+   "dx": -100,
+   "dy": 80
+  }
+ ]
+}

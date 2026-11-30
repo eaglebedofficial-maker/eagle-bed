@@ -1,0 +1,57 @@
+{
+ "handle": "framed-panel-upholstered-kids-bed",
+ "name": "Framed Panel Upholstered Kids Bed",
+ "tagline": "Simple framed panel kids bed",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Modify_bed_fabric_color_2K_202608160021_5.jpg?v=1787589717",
+ "features": [
+  "Large padded panel, layered borders",
+  "Enclosed side panels and footboard",
+  "Solid, sturdy frame",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Kids Single 2ft6",
+  "Single (3FT)",
+  "Small Double (4FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    70,
+    1758
+   ],
+   "to": [
+    790,
+    1856
+   ],
+   "label": "WIDTH",
+   "dy": -110
+  },
+  {
+   "from": [
+    880,
+    1856
+   ],
+   "to": [
+    1600,
+    1580
+   ],
+   "label": "LENGTH",
+   "dx": 120,
+   "dy": 60
+  },
+  {
+   "from": [
+    1600,
+    725
+   ],
+   "to": [
+    1600,
+    1540
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dy": -420
+  }
+ ]
+}

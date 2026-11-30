@@ -1,0 +1,48 @@
+{
+ "handle": "luxury-fluted-velvet-upholstered-bed-frame",
+ "name": "Fluted Velvet Bed",
+ "tagline": "Fine vertical fluting in velvet",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/29.png?v=1787571391",
+ "features": [
+  "Fine vertical fluting across the headboard",
+  "Matching fluted footboard",
+  "Velvet finish as standard",
+  "Optional ottoman gas-lift storage"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    1120,
+    1760
+   ],
+   "to": [
+    1990,
+    1410
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 80
+  },
+  {
+   "from": [
+    420,
+    1370
+   ],
+   "to": [
+    1080,
+    1760
+   ],
+   "label": "LENGTH",
+   "dx": -120,
+   "dy": 70
+  }
+ ]
+}

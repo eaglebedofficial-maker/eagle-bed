@@ -1,0 +1,48 @@
+{
+ "handle": "aurora-vertical-panel-bed",
+ "name": "Aurora Vertical Panel Bed",
+ "tagline": "Broad upright padded panels",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/106_7ae05fca-7990-467b-9692-1c99773b0f14.png?v=1787571112",
+ "features": [
+  "Vertical panel headboard, broad panels",
+  "Matching vertical panel footboard",
+  "Wooden frame with a slatted base",
+  "Optional ottoman gas-lift storage"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    110,
+    1770
+   ],
+   "to": [
+    1200,
+    1865
+   ],
+   "label": "WIDTH",
+   "dx": 700,
+   "dy": 40
+  },
+  {
+   "from": [
+    1230,
+    1860
+   ],
+   "to": [
+    1720,
+    1470
+   ],
+   "label": "LENGTH",
+   "dx": 100,
+   "dy": 60
+  }
+ ]
+}

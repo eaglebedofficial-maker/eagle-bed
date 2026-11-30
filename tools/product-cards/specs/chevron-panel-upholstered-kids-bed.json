@@ -1,0 +1,58 @@
+{
+ "handle": "chevron-panel-upholstered-kids-bed",
+ "name": "Chevron Panel Upholstered Kids Bed",
+ "tagline": "V-shaped chevron headboard",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Modify_bed_fabric_color_2K_202608160020_5.jpg?v=1787589593",
+ "features": [
+  "V-shaped chevron panel headboard",
+  "Enclosed side panels and matching footboard",
+  "Rounded design with no sharp edges",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Kids Single (2ft6)"
+ ],
+ "lines": [
+  {
+   "from": [
+    62,
+    1225
+   ],
+   "to": [
+    795,
+    1270
+   ],
+   "label": "WIDTH",
+   "dx": 0,
+   "dy": -60
+  },
+  {
+   "from": [
+    840,
+    1870
+   ],
+   "to": [
+    1560,
+    1640
+   ],
+   "label": "LENGTH",
+   "dx": 80,
+   "dy": 70
+  },
+  {
+   "from": [
+    1580,
+    1575
+   ],
+   "to": [
+    1580,
+    742
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dy": -478
+  }
+ ]
+}

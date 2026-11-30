@@ -1,0 +1,46 @@
+{
+ "handle": "mayfair-upholstered-bed-frame",
+ "name": "Mayfair Upholstered Bed",
+ "tagline": "Understated decorative line headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/fRy3HDmVfMFn.png?v=1785623348",
+ "features": [
+  "Mayfair decorative line headboard",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    425,
+    1720
+   ],
+   "to": [
+    1570,
+    1720
+   ],
+   "label": "WIDTH",
+   "dy": 80
+  },
+  {
+   "from": [
+    1640,
+    1560
+   ],
+   "to": [
+    1640,
+    805
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dy": -440
+  }
+ ]
+}

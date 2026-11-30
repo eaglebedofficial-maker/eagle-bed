@@ -1,0 +1,59 @@
+{
+ "handle": "line-kids-upholstered-bed",
+ "name": "Line Kids Velvet Bed",
+ "tagline": "Panel line kids bed, handmade",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/v4qiOjUgUiG0.png?v=1785622147",
+ "features": [
+  "Clean panel line headboard design",
+  "Solid slatted base",
+  "Soft padded upholstered fabric",
+  "Handmade to order in our Dewsbury workshop"
+ ],
+ "sizes": [
+  "Kids Single (2ft6)",
+  "Single (3FT)",
+  "Small Double (4FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1070,
+    1690
+   ],
+   "to": [
+    1590,
+    1530
+   ],
+   "label": "WIDTH",
+   "dx": 90,
+   "dy": 70
+  },
+  {
+   "from": [
+    500,
+    1475
+   ],
+   "to": [
+    1030,
+    1690
+   ],
+   "label": "LENGTH",
+   "dx": -90,
+   "dy": 80
+  },
+  {
+   "from": [
+    470,
+    1440
+   ],
+   "to": [
+    470,
+    800
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -175,
+   "dy": -425
+  }
+ ]
+}

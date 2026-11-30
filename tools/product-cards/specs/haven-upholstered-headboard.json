@@ -1,0 +1,45 @@
+{
+ "handle": "haven-upholstered-headboard",
+ "name": "Haven Upholstered Headboard",
+ "tagline": "Clean, softly padded headboard",
+ "type": "Headboard",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/444.jpg?v=1785764525",
+ "features": [
+  "Clean, softly padded design",
+  "Soft-touch fabric for sitting up to read",
+  "Wall-mounted or attached to a divan base",
+  "Five UK sizes, made to measure on request"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    315,
+    1800
+   ],
+   "to": [
+    1690,
+    1800
+   ],
+   "label": "WIDTH"
+  },
+  {
+   "from": [
+    1760,
+    545
+   ],
+   "to": [
+    1760,
+    1745
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -80
+  }
+ ]
+}

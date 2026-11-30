@@ -1,0 +1,58 @@
+{
+ "handle": "multi-mini-line-luxury-upholstered-bed",
+ "name": "Multi Mini Line Luxury Bed",
+ "tagline": "Tall 54\" mini line headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/f1s7HENogAXX.png?v=1785622553",
+ "features": [
+  "Tall 54\" headboard, mini line panels",
+  "Deeply padded upholstered headboard",
+  "Wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "SINGLE (3FT)",
+  "SMALL DOUBLE (4FT)",
+  "Standard Double (4FT6)",
+  "KING (5FT)",
+  "SUPER KING (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1965,
+    620
+   ],
+   "to": [
+    1965,
+    1700
+   ],
+   "label": "54\" headboard (137 cm)",
+   "dx": -330
+  },
+  {
+   "from": [
+    75,
+    1770
+   ],
+   "to": [
+    1095,
+    1855
+   ],
+   "label": "WIDTH"
+  },
+  {
+   "from": [
+    1130,
+    1860
+   ],
+   "to": [
+    1930,
+    1770
+   ],
+   "label": "LENGTH",
+   "dx": -150,
+   "dy": 40
+  }
+ ]
+}

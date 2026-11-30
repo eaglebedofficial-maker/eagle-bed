@@ -1,0 +1,61 @@
+{
+ "handle": "imperial-chesterfield-panel-bed-frame",
+ "name": "Imperial Chesterfield Bed",
+ "tagline": "Button tufting, panel accents",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Black.jpg?v=1787570775",
+ "features": [
+  "Chesterfield headboard, deep button tufting",
+  "Vertical panel accent detailing",
+  "Matching footboard and side rails",
+  "Wooden build with a supportive slatted base"
+ ],
+ "sizes": [
+  "Single 3FT",
+  "Small Double 4FT",
+  "Standard Double 4FT6",
+  "King 5FT",
+  "Super King 6FT"
+ ],
+ "lines": [
+  {
+   "from": [
+    70,
+    1500
+   ],
+   "to": [
+    985,
+    1860
+   ],
+   "label": "WIDTH",
+   "dx": -150,
+   "dy": 90
+  },
+  {
+   "from": [
+    1040,
+    1830
+   ],
+   "to": [
+    1820,
+    1440
+   ],
+   "label": "LENGTH",
+   "dx": 80,
+   "dy": 80
+  },
+  {
+   "from": [
+    1875,
+    1412
+   ],
+   "to": [
+    1875,
+    588
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -260,
+   "dy": -470
+  }
+ ]
+}

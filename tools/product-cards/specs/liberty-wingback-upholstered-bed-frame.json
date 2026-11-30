@@ -1,0 +1,47 @@
+{
+ "handle": "liberty-wingback-upholstered-bed-frame",
+ "name": "Liberty Wingback Bed",
+ "tagline": "Classic wingback, generous padding",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/6JdFLIpxQhOq.png?v=1785622939",
+ "features": [
+  "Classic winged upholstered headboard",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base",
+  "Free fabric swatches"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    500,
+    1730
+   ],
+   "to": [
+    1512,
+    1730
+   ],
+   "label": "WIDTH",
+   "dy": 70
+  },
+  {
+   "from": [
+    1560,
+    1500
+   ],
+   "to": [
+    1560,
+    820
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -20,
+   "dy": -420
+  }
+ ]
+}

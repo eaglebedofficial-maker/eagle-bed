@@ -1,0 +1,45 @@
+{
+ "handle": "elite-horizontal-detail-headboard",
+ "name": "Elite Horizontal Detail Headboard",
+ "tagline": "Crisp horizontal line detailing",
+ "type": "Headboard",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/440.jpg?v=1785764520",
+ "features": [
+  "Crisp horizontal line detailing",
+  "Padded panel on a sturdy wooden frame",
+  "Wall-mounted or fixed to a divan base",
+  "Five UK sizes, made-to-measure on request"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    320,
+    1800
+   ],
+   "to": [
+    1688,
+    1800
+   ],
+   "label": "WIDTH"
+  },
+  {
+   "from": [
+    1745,
+    1742
+   ],
+   "to": [
+    1745,
+    545
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -330
+  }
+ ]
+}

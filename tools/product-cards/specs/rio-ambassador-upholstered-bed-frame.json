@@ -1,0 +1,61 @@
+{
+ "handle": "rio-ambassador-upholstered-bed-frame",
+ "name": "Rio Ambassador Bed",
+ "tagline": "Ambassador panels, deeply padded",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/K1RJPZINf13E.png?v=1785622726",
+ "features": [
+  "Ambassador-style panel headboard",
+  "Deeply padded premium headboard",
+  "Wooden slatted frame",
+  "Free fabric swatches"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1240,
+    1840
+   ],
+   "to": [
+    1985,
+    1370
+   ],
+   "label": "WIDTH",
+   "dx": 90,
+   "dy": 70
+  },
+  {
+   "from": [
+    180,
+    1310
+   ],
+   "to": [
+    1150,
+    1835
+   ],
+   "label": "LENGTH",
+   "dx": -70,
+   "dy": 90
+  },
+  {
+   "from": [
+    40,
+    462
+   ],
+   "to": [
+    40,
+    1262
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 250,
+   "dy": 100
+  }
+ ]
+}

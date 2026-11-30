@@ -1,0 +1,48 @@
+{
+ "handle": "windsor-chesterfield-divan-bed-with-storage",
+ "name": "Windsor Diamond Storage Bed",
+ "tagline": "Diamond-tufted divan with drawer",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Modify_bed_fabric_to_velvet_202608132341_4.jpg?v=1787571846",
+ "features": [
+  "Diamond button-tufted straight headboard",
+  "Divan base with pull-out storage drawer",
+  "Sturdy solid frame construction",
+  "Plush Velvet or Chenille upholstery"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1130,
+    1750
+   ],
+   "to": [
+    1985,
+    1430
+   ],
+   "label": "WIDTH",
+   "dx": 70,
+   "dy": 80
+  },
+  {
+   "from": [
+    230,
+    1640
+   ],
+   "to": [
+    1080,
+    1790
+   ],
+   "label": "LENGTH",
+   "dx": -150,
+   "dy": 70
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "handle": "kensington-chesterfield-bed-frame",
+ "name": "Kensington Chesterfield Bed",
+ "tagline": "Diamond-tufted 54\" Chesterfield",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Cream_5.jpg?v=1787570740",
+ "features": [
+  "Classic Chesterfield deep diamond tufting",
+  "Matching upholstered headboard and footboard",
+  "54\" tall floor-standing headboard",
+  "Optional ottoman gas-lift storage"
+ ],
+ "sizes": [
+  "Single 3FT",
+  "Small Double 4FT",
+  "Standard Double 4FT6",
+  "King 5FT",
+  "Super King 6FT"
+ ],
+ "lines": [
+  {
+   "from": [
+    1835,
+    575
+   ],
+   "to": [
+    1835,
+    1360
+   ],
+   "label": "54\" headboard (137 cm)",
+   "dx": -330
+  },
+  {
+   "from": [
+    140,
+    1590
+   ],
+   "to": [
+    970,
+    1855
+   ],
+   "label": "WIDTH",
+   "dx": -60,
+   "dy": 60
+  },
+  {
+   "from": [
+    1060,
+    1850
+   ],
+   "to": [
+    1830,
+    1450
+   ],
+   "label": "LENGTH",
+   "dx": 60,
+   "dy": 60
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "handle": "savoy-channel-tufted-bed-frame",
+ "name": "Savoy Channel Bed",
+ "tagline": "Channel tufted, rounded edges",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/247.jpg?v=1787570667",
+ "features": [
+  "Channel-tufted headboard and footboard",
+  "Rounded edges, no sharp corners",
+  "Comes with a wooden slatted base",
+  "Handmade in our Dewsbury workshop"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    430,
+    1785
+   ],
+   "to": [
+    1380,
+    1925
+   ],
+   "label": "WIDTH",
+   "dx": 250,
+   "dy": -20
+  },
+  {
+   "from": [
+    1420,
+    1890
+   ],
+   "to": [
+    1900,
+    1625
+   ],
+   "label": "LENGTH",
+   "dx": 130,
+   "dy": 40
+  },
+  {
+   "from": [
+    1920,
+    830
+   ],
+   "to": [
+    1920,
+    1600
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -230
+  }
+ ]
+}

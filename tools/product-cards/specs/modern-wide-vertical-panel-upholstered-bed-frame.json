@@ -1,0 +1,61 @@
+{
+ "handle": "modern-wide-vertical-panel-upholstered-bed-frame",
+ "name": "Modern Wide Panel Bed",
+ "tagline": "Bold wide vertical panels",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/11_40cb3784-4f5a-4739-a1fb-34c857959272.png?v=1787571431",
+ "features": [
+  "Wide vertical panel headboard",
+  "Wooden frame with a slatted base",
+  "Optional ottoman gas-lift storage",
+  "Choice of Velvet, Chenille, Linen and more"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    1185,
+    600
+   ],
+   "to": [
+    1185,
+    1360
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 290,
+   "dy": -230
+  },
+  {
+   "from": [
+    970,
+    1810
+   ],
+   "to": [
+    1950,
+    1505
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 80
+  },
+  {
+   "from": [
+    330,
+    1410
+   ],
+   "to": [
+    920,
+    1820
+   ],
+   "label": "LENGTH",
+   "dx": -110,
+   "dy": 70
+  }
+ ]
+}

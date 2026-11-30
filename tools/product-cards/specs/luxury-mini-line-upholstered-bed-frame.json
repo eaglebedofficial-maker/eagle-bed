@@ -1,0 +1,61 @@
+{
+ "handle": "luxury-mini-line-upholstered-bed-frame",
+ "name": "Luxury Mini Line Bed",
+ "tagline": "Delicate mini line detailing",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/mLkoM2zlJRZ1.png?v=1785622726",
+ "features": [
+  "Decorative mini line headboard",
+  "Deeply padded premium headboard",
+  "Wooden slatted base",
+  "Plush Velvet, Chenille or Teddy Bouclé"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1050,
+    1720
+   ],
+   "to": [
+    1870,
+    1550
+   ],
+   "label": "WIDTH",
+   "dx": 40,
+   "dy": 90
+  },
+  {
+   "from": [
+    1000,
+    1715
+   ],
+   "to": [
+    320,
+    1460
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 90
+  },
+  {
+   "from": [
+    275,
+    1412
+   ],
+   "to": [
+    275,
+    700
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 280,
+   "dy": 150
+  }
+ ]
+}

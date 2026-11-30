@@ -1,0 +1,60 @@
+{
+ "handle": "grand-princess-upholstered-bed-frame",
+ "name": "Grand Princess Luxury Bed",
+ "tagline": "Grand, oversized luxury headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/a5WemTmBUcvm.png?v=1785622940",
+ "features": [
+  "Grand oversized luxury headboard",
+  "Deeply padded premium headboard",
+  "Wooden slatted base",
+  "Plush Velvet, Chenille or Teddy Bouclé"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    700,
+    1800
+   ],
+   "to": [
+    1690,
+    1640
+   ],
+   "label": "WIDTH",
+   "dy": 80
+  },
+  {
+   "from": [
+    670,
+    1700
+   ],
+   "to": [
+    160,
+    1440
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 90
+  },
+  {
+   "from": [
+    40,
+    1388
+   ],
+   "to": [
+    40,
+    670
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 250,
+   "dy": 200
+  }
+ ]
+}

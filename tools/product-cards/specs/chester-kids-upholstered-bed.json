@@ -1,0 +1,59 @@
+{
+ "handle": "chester-kids-upholstered-bed",
+ "name": "Chester Kids Bed",
+ "tagline": "Deep-buttoned, handmade to order",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/KuU6qmMZZCCu.png?v=1785622146",
+ "features": [
+  "Deep-buttoned Chester-style headboard",
+  "Low frame construction",
+  "Comes with a wooden slatted base",
+  "Free fabric swatches available"
+ ],
+ "sizes": [
+  "Kids Single (2.6FT)",
+  "Single (3FT)",
+  "Small Double (4FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    580,
+    1490
+   ],
+   "to": [
+    985,
+    1630
+   ],
+   "label": "WIDTH",
+   "dx": -60,
+   "dy": 90
+  },
+  {
+   "from": [
+    1015,
+    1630
+   ],
+   "to": [
+    1630,
+    1385
+   ],
+   "label": "LENGTH",
+   "dx": 90,
+   "dy": 70
+  },
+  {
+   "from": [
+    1660,
+    800
+   ],
+   "to": [
+    1660,
+    1360
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -20,
+   "dy": -360
+  }
+ ]
+}

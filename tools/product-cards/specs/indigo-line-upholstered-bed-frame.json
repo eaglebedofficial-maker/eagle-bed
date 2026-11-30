@@ -1,0 +1,59 @@
+{
+ "handle": "indigo-line-upholstered-bed-frame",
+ "name": "Indigo Line Bed",
+ "tagline": "Clean line-panel headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/8W8GVEqdk8-n.png?v=1785623351",
+ "features": [
+  "Line panel headboard",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base",
+  "Available in all five UK sizes"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1040,
+    1790
+   ],
+   "to": [
+    1840,
+    1650
+   ],
+   "label": "WIDTH",
+   "dy": 80
+  },
+  {
+   "from": [
+    250,
+    1560
+   ],
+   "to": [
+    1000,
+    1790
+   ],
+   "label": "LENGTH",
+   "dx": -80,
+   "dy": 70
+  },
+  {
+   "from": [
+    190,
+    1500
+   ],
+   "to": [
+    190,
+    700
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 80
+  }
+ ]
+}

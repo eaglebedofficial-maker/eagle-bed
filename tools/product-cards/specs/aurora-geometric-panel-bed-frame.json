@@ -1,0 +1,61 @@
+{
+ "handle": "aurora-geometric-panel-bed-frame",
+ "name": "Aurora Fan Panel Bed",
+ "tagline": "Handmade to order in Dewsbury",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/178.png?v=1787570912",
+ "features": [
+  "Luxuriously padded upholstery",
+  "Wooden frame with a slatted base",
+  "Optional ottoman gas-lift storage",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    1735,
+    630
+   ],
+   "to": [
+    1735,
+    1410
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -60,
+   "dy": -120
+  },
+  {
+   "from": [
+    120,
+    1620
+   ],
+   "to": [
+    1240,
+    1890
+   ],
+   "label": "WIDTH",
+   "dx": -60,
+   "dy": -80
+  },
+  {
+   "from": [
+    1300,
+    1880
+   ],
+   "to": [
+    1700,
+    1500
+   ],
+   "label": "LENGTH",
+   "dx": 100,
+   "dy": 20
+  }
+ ]
+}

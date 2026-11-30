@@ -1,0 +1,60 @@
+{
+ "handle": "mayfair-vertical-panel-bed-frame",
+ "name": "Mayfair Panel Bed",
+ "tagline": "Vertical panel, handmade to order",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/37.jpg?v=1787570427",
+ "features": [
+  "Deep vertical panel headboard and footboard",
+  "Plush Velvet, Naples or Chenille upholstery",
+  "Optional ottoman gas-lift storage",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    1745,
+    655
+   ],
+   "to": [
+    1745,
+    1425
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -60,
+   "dy": -120
+  },
+  {
+   "from": [
+    90,
+    1620
+   ],
+   "to": [
+    1020,
+    1730
+   ],
+   "label": "WIDTH",
+   "dy": 65
+  },
+  {
+   "from": [
+    1080,
+    1730
+   ],
+   "to": [
+    1720,
+    1470
+   ],
+   "label": "LENGTH",
+   "dx": 60,
+   "dy": 60
+  }
+ ]
+}

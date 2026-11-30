@@ -1,0 +1,35 @@
+{
+ "handle": "luxury-chesterfield-divan-bed-with-storage-drawer",
+ "name": "Chesterfield Storage Bed with Drawer",
+ "tagline": "Diamond tufting, drawer storage",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/17_5eff723d-91ca-48d8-97e0-cbf8d38fe99c.png?v=1787571510",
+ "features": [
+  "Deep button-tufted straight headboard",
+  "Divan base with pull-out drawer",
+  "Sturdy solid frame construction",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1020,
+    1790
+   ],
+   "to": [
+    1950,
+    1625
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 75
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "handle": "modern-horizontal-panel-wingback-bed-frame-with-storage-drawers",
+ "name": "Horizontal Panel Wingback Storage Bed",
+ "tagline": "Wingback headboard, drawer storage",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/55_a87c8ed7-c0a5-4895-8b76-50ca04c7fd05.png?v=1787571629",
+ "features": [
+  "Horizontal channel wingback headboard",
+  "Divan base with pull-out storage drawer",
+  "Sturdy solid frame construction",
+  "Handmade to order in West Yorkshire"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    40,
+    608
+   ],
+   "to": [
+    40,
+    1512
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 280
+  },
+  {
+   "from": [
+    1040,
+    1810
+   ],
+   "to": [
+    1950,
+    1680
+   ],
+   "label": "WIDTH",
+   "dy": 60
+  }
+ ]
+}

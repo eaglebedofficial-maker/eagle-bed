@@ -1,0 +1,60 @@
+{
+ "handle": "luxury-curved-chesterfield-divan-bed-with-storage",
+ "name": "Curved Chesterfield Storage Bed",
+ "tagline": "Rounded, diamond-tufted headboard",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Modify_bed_fabric_color_2K_202608132343_4.jpg?v=1787571905",
+ "features": [
+  "Curved Chesterfield diamond-tufted headboard",
+  "Divan base with pull-out storage drawer",
+  "Sturdy solid frame construction",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1070,
+    1760
+   ],
+   "to": [
+    1965,
+    1525
+   ],
+   "label": "WIDTH",
+   "dy": 90
+  },
+  {
+   "from": [
+    1000,
+    1760
+   ],
+   "to": [
+    220,
+    1440
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 100
+  },
+  {
+   "from": [
+    40,
+    1400
+   ],
+   "to": [
+    40,
+    450
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 250,
+   "dy": 280
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "handle": "strip-line-upholstered-bed-with-footboard",
+ "name": "Strip Line Bed with Footboard",
+ "tagline": "54\" strip line headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/2AnBuW_9u4qp.png?v=1785622725",
+ "features": [
+  "54\" tall strip line headboard",
+  "Matching upholstered footboard",
+  "Comes with a wooden slatted base",
+  "Plush Velvet, Chenille or Teddy Bouclé"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    960,
+    1460
+   ],
+   "to": [
+    1820,
+    1235
+   ],
+   "label": "WIDTH",
+   "dx": 40,
+   "dy": 90
+  },
+  {
+   "from": [
+    910,
+    1450
+   ],
+   "to": [
+    200,
+    1150
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 90
+  }
+ ]
+}

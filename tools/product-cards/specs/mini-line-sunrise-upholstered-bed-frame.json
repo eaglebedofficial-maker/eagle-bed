@@ -1,0 +1,60 @@
+{
+ "handle": "mini-line-sunrise-upholstered-bed-frame",
+ "name": "Mini Line Sunrise Bed",
+ "tagline": "Fine lines, handmade to order",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/RhXJ-jhrZqmC.png?v=1785622146",
+ "features": [
+  "Horizontal mini line panel headboard",
+  "Deeply padded upholstered headboard",
+  "Comes with a wooden slatted base",
+  "Plush Velvet, Chenille or Teddy Bouclé"
+ ],
+ "sizes": [
+  "SINGLE (3FT)",
+  "SMALL DOUBLE (4FT)",
+  "Standard Double (4FT6)",
+  "KING (5FT)",
+  "SUPER KING (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    390,
+    1490
+   ],
+   "to": [
+    990,
+    1665
+   ],
+   "label": "WIDTH",
+   "dx": -40,
+   "dy": 95
+  },
+  {
+   "from": [
+    1030,
+    1660
+   ],
+   "to": [
+    1690,
+    1395
+   ],
+   "label": "LENGTH",
+   "dx": 80,
+   "dy": 80
+  },
+  {
+   "from": [
+    1720,
+    1375
+   ],
+   "to": [
+    1720,
+    825
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dy": -340
+  }
+ ]
+}

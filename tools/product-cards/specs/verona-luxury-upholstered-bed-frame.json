@@ -1,0 +1,59 @@
+{
+ "handle": "verona-luxury-upholstered-bed-frame",
+ "name": "Verona Italian Style Bed",
+ "tagline": "Italian-inspired statement headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/DKUEboWL-30T.png?v=1785622939",
+ "features": [
+  "Grand proportioned luxury headboard",
+  "Deeply padded premium upholstery",
+  "Wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    290,
+    690
+   ],
+   "to": [
+    290,
+    1450
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dy": 150
+  },
+  {
+   "from": [
+    790,
+    1790
+   ],
+   "to": [
+    1760,
+    1625
+   ],
+   "label": "WIDTH",
+   "dy": 60
+  },
+  {
+   "from": [
+    300,
+    1520
+   ],
+   "to": [
+    720,
+    1790
+   ],
+   "label": "LENGTH",
+   "dx": -120,
+   "dy": 40
+  }
+ ]
+}

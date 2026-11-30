@@ -1,0 +1,61 @@
+{
+ "handle": "regal-goldline-panel-bed",
+ "name": "Regal Goldline Panel Bed",
+ "tagline": "Fine gold pinstripe panels",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/136.png?v=1787571035",
+ "features": [
+  "Vertical panel headboard",
+  "Gold pinstripe between every panel",
+  "Wooden frame with a slatted base",
+  "Optional ottoman gas-lift storage"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    950,
+    1790
+   ],
+   "to": [
+    1750,
+    1590
+   ],
+   "label": "WIDTH",
+   "dx": 90,
+   "dy": 70
+  },
+  {
+   "from": [
+    270,
+    1510
+   ],
+   "to": [
+    880,
+    1765
+   ],
+   "label": "LENGTH",
+   "dx": -80,
+   "dy": 80
+  },
+  {
+   "from": [
+    210,
+    780
+   ],
+   "to": [
+    210,
+    1475
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 90,
+   "dy": -382
+  }
+ ]
+}

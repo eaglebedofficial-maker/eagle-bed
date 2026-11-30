@@ -1,0 +1,47 @@
+{
+ "handle": "side-lift-ottoman-gas-lift-storage-bed",
+ "name": "Side Lift Ottoman Storage Base",
+ "tagline": "Side-opening gas lift storage",
+ "type": "Ottoman Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/T2bQ22dxIQr.png?v=1785622145",
+ "features": [
+  "Side-opening hydraulic gas lift",
+  "Whole mattress platform lifts up",
+  "Sprung platform base for the mattress",
+  "Handmade in Dewsbury, West Yorkshire"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    30,
+    1210
+   ],
+   "to": [
+    800,
+    1470
+   ],
+   "label": "LENGTH",
+   "dy": -80
+  },
+  {
+   "from": [
+    1010,
+    1930
+   ],
+   "to": [
+    1880,
+    1450
+   ],
+   "label": "WIDTH",
+   "dx": 80,
+   "dy": 40
+  }
+ ]
+}

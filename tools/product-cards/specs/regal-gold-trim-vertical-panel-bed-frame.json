@@ -1,0 +1,60 @@
+{
+ "handle": "regal-gold-trim-vertical-panel-bed-frame",
+ "name": "Regal Gold-Trim Bed",
+ "tagline": "Vertical panels with gold trim",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/45.jpg?v=1787570573",
+ "features": [
+  "Slim gold metal trim edging",
+  "Vertical panel headboard and footboard",
+  "Comes with a wooden slatted base",
+  "Optional ottoman gas-lift storage"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    40,
+    1500
+   ],
+   "to": [
+    1000,
+    1660
+   ],
+   "label": "WIDTH",
+   "dy": 90
+  },
+  {
+   "from": [
+    1050,
+    1640
+   ],
+   "to": [
+    1640,
+    1400
+   ],
+   "label": "LENGTH",
+   "dx": 70,
+   "dy": 80
+  },
+  {
+   "from": [
+    1690,
+    1388
+   ],
+   "to": [
+    1690,
+    680
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -100,
+   "dy": -414
+  }
+ ]
+}

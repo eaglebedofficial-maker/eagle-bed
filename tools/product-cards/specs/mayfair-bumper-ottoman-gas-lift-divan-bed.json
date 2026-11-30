@@ -1,0 +1,61 @@
+{
+ "handle": "mayfair-bumper-ottoman-gas-lift-divan-bed",
+ "name": "Mayfair Bumper Ottoman Storage Bed",
+ "tagline": "Bumper headboard, gas lift storage",
+ "type": "Ottoman Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/b1wwg_htQqQB.png?v=1785623152",
+ "features": [
+  "Bumper-style padded Mayfair headboard",
+  "Hydraulic gas lift ottoman storage base",
+  "Large underbed storage compartment",
+  "Upholstered by hand in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    40,
+    608
+   ],
+   "to": [
+    40,
+    1362
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 290,
+   "dy": 100
+  },
+  {
+   "from": [
+    1000,
+    1650
+   ],
+   "to": [
+    1660,
+    1500
+   ],
+   "label": "WIDTH",
+   "dx": 40,
+   "dy": 60
+  },
+  {
+   "from": [
+    300,
+    1420
+   ],
+   "to": [
+    980,
+    1650
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 70
+  }
+ ]
+}

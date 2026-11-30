@@ -1,0 +1,61 @@
+{
+ "handle": "curved-wingback-upholstered-bed-frame",
+ "name": "Curved Wingback Bed",
+ "tagline": "Softly curved wingback",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/r0bZ5kJ83RCR.png?v=1785623350",
+ "features": [
+  "Gracefully curved winged headboard",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base",
+  "Available in all five UK bed sizes"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1210,
+    1725
+   ],
+   "to": [
+    1900,
+    1440
+   ],
+   "label": "WIDTH",
+   "dx": 80,
+   "dy": 70
+  },
+  {
+   "from": [
+    380,
+    1490
+   ],
+   "to": [
+    1130,
+    1720
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 90
+  },
+  {
+   "from": [
+    45,
+    680
+   ],
+   "to": [
+    45,
+    1430
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 250,
+   "dy": 0
+  }
+ ]
+}

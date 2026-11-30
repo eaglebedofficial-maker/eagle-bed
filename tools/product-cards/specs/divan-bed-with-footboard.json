@@ -1,0 +1,61 @@
+{
+ "handle": "divan-bed-with-footboard",
+ "name": "Divan Bed with Footboard",
+ "tagline": "Art Deco-inspired divan set",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/yPmBJ4rwMclb.png?v=1785623151",
+ "features": [
+  "Matching headboard and footboard",
+  "Art Deco-inspired styling",
+  "Firm platform divan base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    920,
+    1780
+   ],
+   "to": [
+    1760,
+    1555
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 80
+  },
+  {
+   "from": [
+    380,
+    1700
+   ],
+   "to": [
+    880,
+    1800
+   ],
+   "label": "LENGTH",
+   "dx": -80,
+   "dy": 70
+  },
+  {
+   "from": [
+    40,
+    612
+   ],
+   "to": [
+    40,
+    1390
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 265,
+   "dy": 60
+  }
+ ]
+}

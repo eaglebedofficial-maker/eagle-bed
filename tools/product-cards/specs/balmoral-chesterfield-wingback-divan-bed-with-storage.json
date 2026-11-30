@@ -1,0 +1,35 @@
+{
+ "handle": "balmoral-chesterfield-wingback-divan-bed-with-storage",
+ "name": "Balmoral Wingback Storage Bed",
+ "tagline": "Curved diamond-tufted wings",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Modify_bed_fabric_to_velvet_202608132346.jpg?v=1787571970",
+ "features": [
+  "Deep diamond-tufted wingback headboard",
+  "Divan base with pull-out drawer",
+  "Sturdy solid frame construction",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1070,
+    1725
+   ],
+   "to": [
+    1960,
+    1500
+   ],
+   "label": "WIDTH",
+   "dx": 70,
+   "dy": 75
+  }
+ ]
+}

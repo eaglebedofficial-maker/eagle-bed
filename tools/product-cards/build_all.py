@@ -26,11 +26,11 @@ import dimension_card  # noqa: E402
 import make_cards  # noqa: E402
 
 UK = [
+    (("small single", "2ft6", "2.6ft", "2'6", "2 ft 6", "2.6 ft"), "75 x 190 cm"),
     (("super king", "6ft", "6 ft"), "180 x 200 cm"),
     (("king", "5ft", "5 ft"), "150 x 200 cm"),
     (("small double", "4ft ", "4 ft "), "120 x 190 cm"),
     (("double", "4ft6", "4 ft 6"), "135 x 190 cm"),
-    (("small single", "2ft6", "2 ft 6"), "75 x 190 cm"),
     (("single", "3ft", "3 ft"), "90 x 190 cm"),
 ]
 
@@ -68,14 +68,15 @@ def build(spec, out_root, cache):
     out = out_root / spec["handle"]
     out.mkdir(parents=True, exist_ok=True)
     photo = fetch(spec["photo"], cache / (spec["handle"] + Path(spec["photo"].split("?")[0]).suffix))
+    kind = "mattress" if spec.get("type") == "Mattress" else ("other" if spec.get("type") == "Storage Box" else "bed")
     make_cards.feature_card(str(photo), spec["name"], spec.get("tagline", ""), spec["features"][:4],
-                            out / "02-features.jpg")
-    make_cards.promise_card(str(photo), spec["name"], out / "03-promise.jpg")
+                            out / "02-features.jpg", kind=kind)
+    make_cards.promise_card(str(photo), spec["name"], out / "03-promise.jpg", kind=kind)
     if spec.get("type") not in ("Mattress", "Storage Box") and spec.get("lines"):
         rows = table_for(spec)
         title = "Fits a standard UK mattress" if spec.get("type") != "Headboard" else "For a standard UK bed"
         dimension_card.build({"photo": str(photo), "lines": spec["lines"], "table": rows,
-                              "table_title": title,
+                              "table_title": title, "table_pos": spec.get("table_pos", "auto"),
                               "note": "Handmade to order: measurements can vary slightly"},
                              out / "01-sizes.jpg")
 

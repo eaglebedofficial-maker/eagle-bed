@@ -1,0 +1,61 @@
+{
+ "handle": "panel-line-border-upholstered-bed",
+ "name": "Panel Line Border Bed",
+ "tagline": "Tall 54\" bordered panel headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/caaF033Yn7XT.png?v=1785622553",
+ "features": [
+  "Panel line design with border trim",
+  "Tall 54\" deeply padded headboard",
+  "Wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "SINGLE (3FT)",
+  "SMALL DOUBLE (4FT)",
+  "Standard Double (4FT6)",
+  "KING (5FT)",
+  "SUPER KING (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1920,
+    555
+   ],
+   "to": [
+    1920,
+    1445
+   ],
+   "label": "54\" headboard (137 cm)",
+   "dx": -350,
+   "dy": -280
+  },
+  {
+   "from": [
+    80,
+    1630
+   ],
+   "to": [
+    1360,
+    1835
+   ],
+   "label": "WIDTH",
+   "dx": -40,
+   "dy": 75
+  },
+  {
+   "from": [
+    1400,
+    1800
+   ],
+   "to": [
+    1900,
+    1470
+   ],
+   "label": "LENGTH",
+   "dx": 100,
+   "dy": 60
+  }
+ ]
+}

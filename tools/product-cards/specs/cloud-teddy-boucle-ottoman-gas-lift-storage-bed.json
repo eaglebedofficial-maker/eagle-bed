@@ -1,0 +1,46 @@
+{
+ "handle": "cloud-teddy-boucle-ottoman-gas-lift-storage-bed",
+ "name": "Cloud Teddy Bouclé Ottoman Bed",
+ "tagline": "Teddy bouclé with gas-lift storage",
+ "type": "Ottoman Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/s_A5qM24rsFW.png?v=1785622724",
+ "features": [
+  "Soft, looped teddy bouclé upholstery",
+  "Hydraulic gas-lift ottoman base",
+  "One large storage space underneath",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    60,
+    1150
+   ],
+   "to": [
+    1370,
+    1370
+   ],
+   "label": "WIDTH",
+   "dy": -80
+  },
+  {
+   "from": [
+    1440,
+    1360
+   ],
+   "to": [
+    1960,
+    1060
+   ],
+   "label": "LENGTH",
+   "dy": -90
+  }
+ ]
+}

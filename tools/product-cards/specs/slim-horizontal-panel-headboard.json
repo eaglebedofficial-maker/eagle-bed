@@ -1,0 +1,46 @@
+{
+ "handle": "slim-horizontal-panel-headboard",
+ "name": "Slim Horizontal Panel Headboard",
+ "tagline": "Low-profile horizontal panels",
+ "type": "Headboard",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/434.jpg?v=1785764511",
+ "features": [
+  "Slim, low-profile shape",
+  "Neat horizontal panels, padded surface",
+  "Wall-mounted or fixed to a divan base",
+  "Made-to-measure options on request"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    320,
+    1800
+   ],
+   "to": [
+    1688,
+    1800
+   ],
+   "label": "WIDTH"
+  },
+  {
+   "from": [
+    1740,
+    545
+   ],
+   "to": [
+    1740,
+    1750
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -100,
+   "dy": -677
+  }
+ ]
+}

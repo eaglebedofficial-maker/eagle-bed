@@ -1,0 +1,61 @@
+{
+ "handle": "romeo-wingback-upholstered-bed-frame",
+ "name": "Romeo Wingback Bed",
+ "tagline": "Padded wingback with footboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Y2eDvQeZ8G44.png?v=1785623155",
+ "features": [
+  "Generously padded winged headboard",
+  "Matching upholstered footboard",
+  "Comes with a wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1118,
+    650
+   ],
+   "to": [
+    1118,
+    1440
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 290,
+   "dy": -300
+  },
+  {
+   "from": [
+    980,
+    1725
+   ],
+   "to": [
+    1860,
+    1500
+   ],
+   "label": "WIDTH",
+   "dx": 90,
+   "dy": 80
+  },
+  {
+   "from": [
+    230,
+    1490
+   ],
+   "to": [
+    925,
+    1720
+   ],
+   "label": "LENGTH",
+   "dx": -90,
+   "dy": 85
+  }
+ ]
+}

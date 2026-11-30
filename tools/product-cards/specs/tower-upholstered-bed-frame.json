@@ -1,0 +1,47 @@
+{
+ "handle": "tower-upholstered-bed-frame",
+ "name": "Tower Bed",
+ "tagline": "Tall vertical-panel headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/p1Fts47R0G7C.png?v=1785622728",
+ "features": [
+  "Tall tower-style vertical panel headboard",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1040,
+    1915
+   ],
+   "to": [
+    1910,
+    1625
+   ],
+   "label": "LENGTH",
+   "dx": 60,
+   "dy": -110
+  },
+  {
+   "from": [
+    1960,
+    60
+   ],
+   "to": [
+    1960,
+    1600
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -260
+  }
+ ]
+}

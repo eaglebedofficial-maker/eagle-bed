@@ -1,0 +1,57 @@
+{
+ "handle": "square-panel-upholstered-kids-bed",
+ "name": "Square Panel Upholstered Kids Bed",
+ "tagline": "Padded square panel headboard",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Modify_bed_fabric_color_2K_202608160026_4.jpg?v=1787589646",
+ "features": [
+  "Grid of padded square panels",
+  "Enclosed upholstered side panels",
+  "Matching upholstered footboard",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Kids Single (2FT6)"
+ ],
+ "lines": [
+  {
+   "from": [
+    60,
+    1700
+   ],
+   "to": [
+    790,
+    1810
+   ],
+   "label": "WIDTH",
+   "dy": -110
+  },
+  {
+   "from": [
+    860,
+    1835
+   ],
+   "to": [
+    1590,
+    1490
+   ],
+   "label": "LENGTH",
+   "dx": 80,
+   "dy": 80
+  },
+  {
+   "from": [
+    1575,
+    1560
+   ],
+   "to": [
+    1575,
+    750
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dy": -465
+  }
+ ]
+}

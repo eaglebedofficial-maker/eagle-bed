@@ -1,0 +1,61 @@
+{
+ "handle": "mayfair-ottoman-gas-lift-divan-bed",
+ "name": "Mayfair Ottoman Storage Bed",
+ "tagline": "End-opening gas lift storage",
+ "type": "Ottoman Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/5Ql5ma69shA.png?v=1785622940",
+ "features": [
+  "Mayfair decorative line headboard",
+  "End-opening hydraulic gas lift base",
+  "Large underbed storage compartment",
+  "Plush Velvet, Chenille, Boucl\u00e9 & more"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    870,
+    1800
+   ],
+   "to": [
+    1860,
+    1565
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 80
+  },
+  {
+   "from": [
+    130,
+    1520
+   ],
+   "to": [
+    800,
+    1800
+   ],
+   "label": "LENGTH",
+   "dx": -70,
+   "dy": 90
+  },
+  {
+   "from": [
+    120,
+    768
+   ],
+   "to": [
+    120,
+    1450
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 260,
+   "dy": 0
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "handle": "elegant-framed-upholstered-headboard",
+ "name": "Elegant Framed Upholstered Headboard",
+ "tagline": "Framed padded centre panel",
+ "type": "Headboard",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/435.jpg?v=1785764512",
+ "features": [
+  "Upholstered frame, padded centre panel",
+  "Comfortable padded surface",
+  "Wall-mounted or fixed to a divan base",
+  "Made-to-measure options on request"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    320,
+    1790
+   ],
+   "to": [
+    1683,
+    1790
+   ],
+   "label": "WIDTH"
+  },
+  {
+   "from": [
+    1740,
+    1738
+   ],
+   "to": [
+    1740,
+    555
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -300
+  }
+ ]
+}

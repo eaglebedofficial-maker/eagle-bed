@@ -1,0 +1,48 @@
+{
+ "handle": "black-piping-luxury-upholstered-bed-frame",
+ "name": "Black Piping Contrast Bed",
+ "tagline": "Tailored contrast black piping",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/RcZfKEsAdEUb.png?v=1785622727",
+ "features": [
+  "Contrast black piping on the headboard",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base",
+  "Free fabric swatches"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1300,
+    1550
+   ],
+   "to": [
+    1935,
+    1280
+   ],
+   "label": "WIDTH",
+   "dx": 90,
+   "dy": 70
+  },
+  {
+   "from": [
+    120,
+    1310
+   ],
+   "to": [
+    1260,
+    1555
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 90
+  }
+ ]
+}

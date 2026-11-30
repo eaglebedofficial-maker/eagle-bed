@@ -1,0 +1,61 @@
+{
+ "handle": "rainbow-upholstered-kids-bed",
+ "name": "Rainbow Upholstered Kids Bed",
+ "tagline": "Quilted rainbow-arch headboard",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/0014-9002087910716928971.jpg?v=1791311641",
+ "features": [
+  "Chunky quilted rainbow-arch headboard",
+  "Soft, rounded edges throughout",
+  "Upholstered to the floor, no exposed legs",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1150,
+    1815
+   ],
+   "to": [
+    1950,
+    1600
+   ],
+   "label": "WIDTH",
+   "dx": 30,
+   "dy": 70
+  },
+  {
+   "from": [
+    260,
+    1250
+   ],
+   "to": [
+    1100,
+    1810
+   ],
+   "label": "LENGTH",
+   "dx": -120,
+   "dy": 70
+  },
+  {
+   "from": [
+    40,
+    450
+   ],
+   "to": [
+    40,
+    1180
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 265,
+   "dy": 160
+  }
+ ]
+}

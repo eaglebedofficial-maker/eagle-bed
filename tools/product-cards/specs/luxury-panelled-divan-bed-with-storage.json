@@ -1,0 +1,60 @@
+{
+ "handle": "luxury-panelled-divan-bed-with-storage",
+ "name": "Modern Panel Storage Bed with Drawer",
+ "tagline": "Vertical panel with drawer storage",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Modify_bed_fabric_color_2K_202608132341_1.jpg?v=1787571717",
+ "features": [
+  "Vertical panel headboard, cream standard",
+  "Divan base with pull-out storage drawer",
+  "Sturdy solid frame construction",
+  "Plush Velvet or Chenille in many colours"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1070,
+    1730
+   ],
+   "to": [
+    1975,
+    1515
+   ],
+   "label": "WIDTH",
+   "dx": 40,
+   "dy": 75
+  },
+  {
+   "from": [
+    180,
+    1470
+   ],
+   "to": [
+    1000,
+    1790
+   ],
+   "label": "LENGTH",
+   "dx": -100,
+   "dy": 60
+  },
+  {
+   "from": [
+    40,
+    1388
+   ],
+   "to": [
+    40,
+    445
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 230
+  }
+ ]
+}

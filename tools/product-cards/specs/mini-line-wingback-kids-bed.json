@@ -1,0 +1,58 @@
+{
+ "handle": "mini-line-wingback-kids-bed",
+ "name": "Mini Line Wingback Kids Bed",
+ "tagline": "Mini line panel wingback",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/5DRqPyvyffIX.png?v=1785622146",
+ "features": [
+  "Winged headboard, mini line panel detail",
+  "Solid low frame",
+  "Soft padded upholstered fabric",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Kids Single (2ft6)",
+  "Single (3FT)",
+  "Small Double (4FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    412,
+    1625
+   ],
+   "to": [
+    862,
+    1685
+   ],
+   "label": "WIDTH",
+   "dx": -40,
+   "dy": 85
+  },
+  {
+   "from": [
+    900,
+    1680
+   ],
+   "to": [
+    1590,
+    1540
+   ],
+   "label": "LENGTH",
+   "dx": 80,
+   "dy": 80
+  },
+  {
+   "from": [
+    1665,
+    1490
+   ],
+   "to": [
+    1665,
+    768
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dy": -470
+  }
+ ]
+}

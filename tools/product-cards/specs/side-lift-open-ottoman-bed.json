@@ -1,0 +1,61 @@
+{
+ "handle": "side-lift-open-ottoman-bed",
+ "name": "Side Lift Open Ottoman Bed",
+ "tagline": "Side-opening gas-lift storage",
+ "type": "Ottoman Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/1ck8hhefGbmu.png?v=1785623350",
+ "features": [
+  "Side-opening gas-lift ottoman",
+  "Large underbed storage compartment",
+  "Clean modern upholstered design",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1100,
+    1730
+   ],
+   "to": [
+    1720,
+    1570
+   ],
+   "label": "WIDTH",
+   "dx": 40,
+   "dy": 85
+  },
+  {
+   "from": [
+    1050,
+    1725
+   ],
+   "to": [
+    350,
+    1550
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 90
+  },
+  {
+   "from": [
+    320,
+    1495
+   ],
+   "to": [
+    320,
+    825
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 260,
+   "dy": 150
+  }
+ ]
+}

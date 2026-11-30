@@ -1,0 +1,60 @@
+{
+ "handle": "hampton-vertical-panel-upholstered-bed",
+ "name": "Hampton Panel Bed",
+ "tagline": "Shorter vertical panel headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/116.png?v=1787571088",
+ "features": [
+  "Shorter vertical panel headboard",
+  "Matching footboard",
+  "Wooden frame with a slatted base",
+  "Optional ottoman gas-lift storage"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    1340,
+    1740
+   ],
+   "to": [
+    1950,
+    1500
+   ],
+   "label": "WIDTH",
+   "dx": 40,
+   "dy": 80
+  },
+  {
+   "from": [
+    500,
+    1560
+   ],
+   "to": [
+    1300,
+    1745
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 80
+  },
+  {
+   "from": [
+    370,
+    745
+   ],
+   "to": [
+    370,
+    1500
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -45
+  }
+ ]
+}

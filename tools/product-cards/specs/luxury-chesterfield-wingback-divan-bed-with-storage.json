@@ -1,0 +1,60 @@
+{
+ "handle": "luxury-chesterfield-wingback-divan-bed-with-storage",
+ "name": "Diamond Wingback Storage Bed",
+ "tagline": "Diamond-tufted wingback with drawer",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/download_9.png?v=1787571660",
+ "features": [
+  "Diamond button-tufted wingback headboard",
+  "Divan base with pull-out storage drawer",
+  "Sturdy solid frame construction",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1030,
+    1790
+   ],
+   "to": [
+    1960,
+    1640
+   ],
+   "label": "WIDTH",
+   "dy": 85
+  },
+  {
+   "from": [
+    970,
+    1790
+   ],
+   "to": [
+    270,
+    1580
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 100
+  },
+  {
+   "from": [
+    40,
+    1512
+   ],
+   "to": [
+    40,
+    612
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 250,
+   "dy": 250
+  }
+ ]
+}

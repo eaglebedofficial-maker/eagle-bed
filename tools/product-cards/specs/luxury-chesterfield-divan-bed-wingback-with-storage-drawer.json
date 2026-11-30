@@ -1,0 +1,48 @@
+{
+ "handle": "luxury-chesterfield-divan-bed-wingback-with-storage-drawer",
+ "name": "Chesterfield Wingback Storage Bed",
+ "tagline": "Buttoned wingback, storage drawer",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/5_e8f2a979-987a-4418-9874-3c1e3b47c89a.png?v=1787571478",
+ "features": [
+  "Deep button-tufted wingback headboard",
+  "Divan base with pull-out storage drawer",
+  "Sturdy solid frame construction",
+  "Plush Velvet or Chenille fabrics"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1030,
+    1810
+   ],
+   "to": [
+    1980,
+    1630
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 75
+  },
+  {
+   "from": [
+    45,
+    612
+   ],
+   "to": [
+    45,
+    1512
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 250,
+   "dy": 0
+  }
+ ]
+}

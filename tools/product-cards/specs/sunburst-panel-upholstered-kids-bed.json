@@ -1,0 +1,59 @@
+{
+ "handle": "sunburst-panel-upholstered-kids-bed",
+ "name": "Sunburst Panel Kids Bed",
+ "tagline": "Sunburst panels, sized for kids",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Modify_bed_fabric_color_2K_202608160018_4.jpg?v=1787589664",
+ "features": [
+  "Sunburst headboard, radiating padded panels",
+  "Upholstered side panels and footboard",
+  "Solid, sturdy frame",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Kids Single (2FT6)"
+ ],
+ "lines": [
+  {
+   "from": [
+    62,
+    1270
+   ],
+   "to": [
+    800,
+    1320
+   ],
+   "label": "WIDTH",
+   "dx": -120,
+   "dy": -80
+  },
+  {
+   "from": [
+    840,
+    1880
+   ],
+   "to": [
+    1590,
+    1580
+   ],
+   "label": "LENGTH",
+   "dx": 70,
+   "dy": 75
+  },
+  {
+   "from": [
+    1600,
+    742
+   ],
+   "to": [
+    1600,
+    1537
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -150,
+   "dy": -460
+  }
+ ]
+}

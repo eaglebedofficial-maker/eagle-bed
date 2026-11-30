@@ -1,0 +1,59 @@
+{
+ "handle": "roman-sleigh-upholstered-bed-frame",
+ "name": "Roman Sleigh Bed",
+ "tagline": "Classic upholstered sleigh shape",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/1tHOZln2hxFi.png?v=1785623347",
+ "features": [
+  "Curved sleigh head and footboards",
+  "Premium fabric upholstery throughout",
+  "Comes with a wooden slatted base",
+  "Choice of six fabrics incl. Plush Velvet"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    850,
+    1150
+   ],
+   "to": [
+    1700,
+    1050
+   ],
+   "label": "WIDTH",
+   "dy": -70
+  },
+  {
+   "from": [
+    150,
+    1500
+   ],
+   "to": [
+    850,
+    1805
+   ],
+   "label": "LENGTH",
+   "dx": -100,
+   "dy": 60
+  },
+  {
+   "from": [
+    40,
+    1445
+   ],
+   "to": [
+    40,
+    662
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 230
+  }
+ ]
+}

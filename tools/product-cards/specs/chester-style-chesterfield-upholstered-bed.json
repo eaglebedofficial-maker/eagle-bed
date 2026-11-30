@@ -1,0 +1,48 @@
+{
+ "handle": "chester-style-chesterfield-upholstered-bed",
+ "name": "Chester Chesterfield Bed",
+ "tagline": "Deep-button Chester-style headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/FQdyKmrmWgRe.png?v=1785622303",
+ "features": [
+  "Deep-button tufted headboard",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    985,
+    1760
+   ],
+   "to": [
+    1790,
+    1225
+   ],
+   "label": "WIDTH",
+   "dx": 110,
+   "dy": 70
+  },
+  {
+   "from": [
+    110,
+    1360
+   ],
+   "to": [
+    950,
+    1765
+   ],
+   "label": "LENGTH",
+   "dx": -80,
+   "dy": 90
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "handle": "brooklyn-divan-upholstered-bed",
+ "name": "Brooklyn Divan Bed",
+ "tagline": "Art Deco-style divan set",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/zpxHFBJ8yHqs.png?v=1785621839",
+ "features": [
+  "Art Deco-style upholstered headboard",
+  "Firm platform divan base",
+  "Quality upholstered fabric throughout",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1040,
+    1800
+   ],
+   "to": [
+    1840,
+    1560
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 80
+  },
+  {
+   "from": [
+    190,
+    1450
+   ],
+   "to": [
+    960,
+    1815
+   ],
+   "label": "LENGTH",
+   "dx": -80,
+   "dy": 80
+  },
+  {
+   "from": [
+    40,
+    1388
+   ],
+   "to": [
+    40,
+    488
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 230
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "handle": "mirror-strip-sunrise-upholstered-bed-frame",
+ "name": "Mirror Strip Sunrise Bed",
+ "tagline": "Mirror strip detail, handmade to order",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/3QYOrwAc9ub2.png?v=1785621838",
+ "features": [
+  "Mirror strip detailing on the headboard",
+  "Deeply padded upholstered headboard",
+  "Built on a wooden frame",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "SINGLE (3FT)",
+  "SMALL DOUBLE (4FT)",
+  "Standard Double (4FT6)",
+  "KING (5FT)",
+  "SUPER KING (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1000,
+    655
+   ],
+   "to": [
+    1000,
+    1470
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 280,
+   "dy": -250
+  },
+  {
+   "from": [
+    1080,
+    1790
+   ],
+   "to": [
+    1740,
+    1475
+   ],
+   "label": "WIDTH",
+   "dx": 90,
+   "dy": 80
+  },
+  {
+   "from": [
+    285,
+    1515
+   ],
+   "to": [
+    1030,
+    1800
+   ],
+   "label": "LENGTH",
+   "dx": -90,
+   "dy": 90
+  }
+ ]
+}

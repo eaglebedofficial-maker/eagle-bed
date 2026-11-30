@@ -1,0 +1,59 @@
+{
+ "handle": "mirror-upholstered-bed-frame",
+ "name": "Mirror Panel Luxury Bed",
+ "tagline": "Mirror-panel headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/HO0Upm4_lS2f.png?v=1785622938",
+ "features": [
+  "Mirror panel detailing on the headboard",
+  "Premium padded fabric upholstery",
+  "Wooden slatted frame",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1040,
+    1975
+   ],
+   "to": [
+    1780,
+    1625
+   ],
+   "label": "WIDTH",
+   "dx": 430,
+   "dy": -110
+  },
+  {
+   "from": [
+    170,
+    1430
+   ],
+   "to": [
+    880,
+    1880
+   ],
+   "label": "LENGTH",
+   "dx": -140
+  },
+  {
+   "from": [
+    40,
+    1438
+   ],
+   "to": [
+    40,
+    512
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 230
+  }
+ ]
+}

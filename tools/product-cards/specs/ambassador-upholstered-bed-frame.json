@@ -1,0 +1,61 @@
+{
+ "handle": "ambassador-upholstered-bed-frame",
+ "name": "Ambassador Grand Bed",
+ "tagline": "Grand panelled headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/WqElUIDu3MAx.png?v=1785623153",
+ "features": [
+  "Grand ambassador-style panel headboard",
+  "Large, deeply padded headboard",
+  "Comfortable to sit up against",
+  "Wooden frame with slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1290,
+    1910
+   ],
+   "to": [
+    1920,
+    1490
+   ],
+   "label": "WIDTH",
+   "dx": 90,
+   "dy": 70
+  },
+  {
+   "from": [
+    190,
+    1380
+   ],
+   "to": [
+    1200,
+    1905
+   ],
+   "label": "LENGTH",
+   "dx": -70,
+   "dy": 90
+  },
+  {
+   "from": [
+    40,
+    530
+   ],
+   "to": [
+    40,
+    1325
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 250,
+   "dy": 80
+  }
+ ]
+}

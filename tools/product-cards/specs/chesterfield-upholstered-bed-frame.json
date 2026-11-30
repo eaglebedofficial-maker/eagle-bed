@@ -1,0 +1,61 @@
+{
+ "handle": "chesterfield-upholstered-bed-frame",
+ "name": "Chesterfield Tufted Bed",
+ "tagline": "Classic deep-button Chesterfield",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/ywXivJHN7N99.png?v=1785622303",
+ "features": [
+  "Deep-button tufted Chesterfield headboard",
+  "Premium padded fabric upholstery",
+  "Wooden frame",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1010,
+    1790
+   ],
+   "to": [
+    1810,
+    1470
+   ],
+   "label": "WIDTH",
+   "dx": 70,
+   "dy": 80
+  },
+  {
+   "from": [
+    100,
+    1380
+   ],
+   "to": [
+    950,
+    1800
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 90
+  },
+  {
+   "from": [
+    35,
+    488
+   ],
+   "to": [
+    35,
+    1325
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 250,
+   "dy": -20
+  }
+ ]
+}

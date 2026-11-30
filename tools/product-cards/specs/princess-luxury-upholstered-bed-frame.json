@@ -1,0 +1,60 @@
+{
+ "handle": "princess-luxury-upholstered-bed-frame",
+ "name": "Princess Luxury Bed",
+ "tagline": "Tall, deeply padded headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/PSdL9lTV9BwY.png?v=1785623349",
+ "features": [
+  "Grand princess-scale premium headboard",
+  "Deeply padded luxury fabric upholstery",
+  "Wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1710,
+    795
+   ],
+   "to": [
+    1710,
+    1400
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -50
+  },
+  {
+   "from": [
+    240,
+    1590
+   ],
+   "to": [
+    1170,
+    1865
+   ],
+   "label": "WIDTH",
+   "dx": -80,
+   "dy": -70
+  },
+  {
+   "from": [
+    1290,
+    1840
+   ],
+   "to": [
+    1700,
+    1430
+   ],
+   "label": "LENGTH",
+   "dx": 90,
+   "dy": 40
+  }
+ ]
+}

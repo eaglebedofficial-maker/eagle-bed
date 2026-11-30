@@ -1,0 +1,57 @@
+{
+ "handle": "line-wingback-kids-upholstered-bed",
+ "name": "Line Wingback Kids Bed",
+ "tagline": "Winged kids bed, handmade to order",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/QJ0MVmkavdqn.png?v=1785622147",
+ "features": [
+  "Winged headboard, clean line panel detail",
+  "Soft padded upholstered fabric",
+  "Comes with a wooden slatted base",
+  "Free fabric swatches available"
+ ],
+ "sizes": [
+  "Kids Single 2ft6",
+  "Single (3FT)",
+  "Small Double (4FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    165,
+    1695
+   ],
+   "to": [
+    945,
+    1845
+   ],
+   "label": "WIDTH"
+  },
+  {
+   "from": [
+    1000,
+    1850
+   ],
+   "to": [
+    1850,
+    1545
+   ],
+   "label": "LENGTH",
+   "dx": 120,
+   "dy": 60
+  },
+  {
+   "from": [
+    1870,
+    562
+   ],
+   "to": [
+    1870,
+    1500
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -250,
+   "dy": -520
+  }
+ ]
+}

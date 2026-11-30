@@ -1,0 +1,61 @@
+{
+ "handle": "aria-pleated-velvet-bed",
+ "name": "Aria Pleated Velvet Bed",
+ "tagline": "Hand-pleated velvet headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/0009-7555306530092351575.jpg?v=1791309962",
+ "features": [
+  "Hand-pleated velvet headboard, soft folds",
+  "Fully upholstered base sits to the floor",
+  "Plush velvet in your choice of colour",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    180,
+    1280
+   ],
+   "to": [
+    560,
+    1850
+   ],
+   "label": "WIDTH",
+   "dx": -110,
+   "dy": 0
+  },
+  {
+   "from": [
+    720,
+    1890
+   ],
+   "to": [
+    1740,
+    1440
+   ],
+   "label": "LENGTH",
+   "dx": 70,
+   "dy": 75
+  },
+  {
+   "from": [
+    1860,
+    742
+   ],
+   "to": [
+    1860,
+    1400
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -250,
+   "dy": -390
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "handle": "mini-line-luxury-upholstered-bed",
+ "name": "Mini Line Luxury Bed",
+ "tagline": "Fine mini line panel headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/NLHaaFkUdaBV.png?v=1785622726",
+ "features": [
+  "Fine mini line panel headboard detail",
+  "Deeply padded upholstered headboard",
+  "Wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1010,
+    350
+   ],
+   "to": [
+    1010,
+    1440
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 290,
+   "dy": -330
+  },
+  {
+   "from": [
+    975,
+    1790
+   ],
+   "to": [
+    1835,
+    1470
+   ],
+   "label": "WIDTH",
+   "dx": 90,
+   "dy": 80
+  },
+  {
+   "from": [
+    190,
+    1490
+   ],
+   "to": [
+    925,
+    1795
+   ],
+   "label": "LENGTH",
+   "dx": -90,
+   "dy": 85
+  }
+ ]
+}

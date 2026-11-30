@@ -1,0 +1,61 @@
+{
+ "handle": "seraphina-scalloped-velvet-bed-frame",
+ "name": "Seraphina Scalloped Velvet Bed",
+ "tagline": "Scalloped velvet statement headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/0007-1593666520179802885.jpg?v=1791309206",
+ "features": [
+  "Scalloped headboard, deep rounded panels",
+  "Plush velvet in your choice of colour",
+  "Fully upholstered base, no exposed legs",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1910,
+    488
+   ],
+   "to": [
+    1910,
+    1550
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -260,
+   "dy": -620
+  },
+  {
+   "from": [
+    20,
+    1650
+   ],
+   "to": [
+    1060,
+    1880
+   ],
+   "label": "WIDTH",
+   "dx": -80,
+   "dy": 70
+  },
+  {
+   "from": [
+    1110,
+    1900
+   ],
+   "to": [
+    1760,
+    1580
+   ],
+   "label": "LENGTH",
+   "dx": 100,
+   "dy": 60
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "handle": "luxury-vertical-fluted-divan-bed-wingback-with-storage-drawer",
+ "name": "Fluted Wingback Storage Bed",
+ "tagline": "Fluted wingback with drawer",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/25_5c1fd448-7c04-4925-82c5-8dfc5e7b89ad.png?v=1787571570",
+ "features": [
+  "Vertical fluted wingback headboard",
+  "Divan base with pull-out storage drawer",
+  "Sturdy solid frame construction",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1030,
+    1810
+   ],
+   "to": [
+    1950,
+    1645
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 70
+  },
+  {
+   "from": [
+    330,
+    1570
+   ],
+   "to": [
+    990,
+    1810
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 70
+  },
+  {
+   "from": [
+    40,
+    1512
+   ],
+   "to": [
+    40,
+    612
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 230
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "handle": "middle-lines-kids-upholstered-bed",
+ "name": "Middle Lines Kids Bed",
+ "tagline": "Multi-line panel kids bed",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/ZshMFq6wIWb.png?v=1785622147",
+ "features": [
+  "Multi-line panel headboard design",
+  "Soft padded upholstered fabric",
+  "Comes with a wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Kids Single (2FT6)",
+  "Single (3FT)",
+  "Small Double (4FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1180,
+    1715
+   ],
+   "to": [
+    1712,
+    1650
+   ],
+   "label": "WIDTH",
+   "dy": 60
+  },
+  {
+   "from": [
+    240,
+    1500
+   ],
+   "to": [
+    1140,
+    1720
+   ],
+   "label": "LENGTH",
+   "dx": -80,
+   "dy": 70
+  },
+  {
+   "from": [
+    215,
+    690
+   ],
+   "to": [
+    215,
+    1440
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 120,
+   "dy": -475
+  }
+ ]
+}

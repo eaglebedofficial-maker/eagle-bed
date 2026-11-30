@@ -1,0 +1,61 @@
+{
+ "handle": "mayfair-wingback-upholstered-bed-frame",
+ "name": "Mayfair Wingback Bed",
+ "tagline": "Clean, contemporary wingback",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/zQl6SWuEhIWa.png?v=1785623155",
+ "features": [
+  "Mayfair winged headboard",
+  "Clean, contemporary wing shape",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    880,
+    1895
+   ],
+   "to": [
+    1690,
+    1575
+   ],
+   "label": "WIDTH",
+   "dx": 80,
+   "dy": 70
+  },
+  {
+   "from": [
+    110,
+    1535
+   ],
+   "to": [
+    790,
+    1890
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 90
+  },
+  {
+   "from": [
+    15,
+    630
+   ],
+   "to": [
+    15,
+    1475
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 290,
+   "dy": 0
+  }
+ ]
+}

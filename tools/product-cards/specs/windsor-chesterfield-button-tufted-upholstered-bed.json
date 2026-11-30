@@ -1,0 +1,61 @@
+{
+ "handle": "windsor-chesterfield-button-tufted-upholstered-bed",
+ "name": "Windsor Chesterfield Bed",
+ "tagline": "Classic Chesterfield button tufting",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/156.png?v=1787570956",
+ "features": [
+  "Button-tufted headboard and footboard",
+  "Wooden frame with a slatted base",
+  "Optional ottoman gas-lift storage",
+  "Plush Velvet, Naples, Chenille and more"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    110,
+    1530
+   ],
+   "to": [
+    1065,
+    1880
+   ],
+   "label": "WIDTH",
+   "dx": -200,
+   "dy": 90
+  },
+  {
+   "from": [
+    1110,
+    1880
+   ],
+   "to": [
+    1690,
+    1380
+   ],
+   "label": "LENGTH",
+   "dx": 80,
+   "dy": 60
+  },
+  {
+   "from": [
+    1705,
+    1362
+   ],
+   "to": [
+    1705,
+    620
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -150,
+   "dy": -431
+  }
+ ]
+}

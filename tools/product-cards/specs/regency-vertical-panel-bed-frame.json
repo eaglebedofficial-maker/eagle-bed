@@ -1,0 +1,61 @@
+{
+ "handle": "regency-vertical-panel-bed-frame",
+ "name": "Regency Wingback Panel Bed",
+ "tagline": "Panelled wingback, handmade to order",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/41.jpg?v=1787570458",
+ "features": [
+  "Tall wingback with vertical panels",
+  "Panels continue down the side rails",
+  "Matching upholstered footboard",
+  "Optional ottoman gas-lift storage"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    1205,
+    640
+   ],
+   "to": [
+    1205,
+    1475
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 290,
+   "dy": -250
+  },
+  {
+   "from": [
+    1010,
+    1765
+   ],
+   "to": [
+    1950,
+    1560
+   ],
+   "label": "WIDTH",
+   "dx": 80,
+   "dy": 80
+  },
+  {
+   "from": [
+    380,
+    1525
+   ],
+   "to": [
+    980,
+    1765
+   ],
+   "label": "LENGTH",
+   "dx": -90,
+   "dy": 80
+  }
+ ]
+}

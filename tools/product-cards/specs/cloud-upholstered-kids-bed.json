@@ -1,0 +1,48 @@
+{
+ "handle": "cloud-upholstered-kids-bed",
+ "name": "Cloud Upholstered Kids Bed",
+ "tagline": "Puffy cloud-shaped headboard",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/0015-9002087910716928971.jpg?v=1791311641",
+ "features": [
+  "Puffy cloud-shaped padded headboard",
+  "Soft bouclé or velvet, your colour",
+  "Fully upholstered base, no exposed legs",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    640,
+    1860
+   ],
+   "to": [
+    1730,
+    1370
+   ],
+   "label": "LENGTH",
+   "dx": 120,
+   "dy": 90
+  },
+  {
+   "from": [
+    1820,
+    1410
+   ],
+   "to": [
+    1820,
+    440
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -120,
+   "dy": -565
+  }
+ ]
+}

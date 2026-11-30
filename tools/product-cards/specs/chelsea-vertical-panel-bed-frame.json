@@ -1,0 +1,60 @@
+{
+ "handle": "chelsea-vertical-panel-bed-frame",
+ "name": "Chelsea Panel Bed",
+ "tagline": "Vertical panel, moderate height",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/221.jpg?v=1787570649",
+ "features": [
+  "Vertical panel headboard, moderate height",
+  "Comes with a wooden slatted base",
+  "Optional ottoman gas-lift storage",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    110,
+    1420
+   ],
+   "to": [
+    990,
+    1760
+   ],
+   "label": "WIDTH",
+   "dx": -80,
+   "dy": 80
+  },
+  {
+   "from": [
+    1075,
+    1745
+   ],
+   "to": [
+    1850,
+    1215
+   ],
+   "label": "LENGTH",
+   "dx": 90,
+   "dy": 70
+  },
+  {
+   "from": [
+    1850,
+    1160
+   ],
+   "to": [
+    1850,
+    545
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -270
+  }
+ ]
+}

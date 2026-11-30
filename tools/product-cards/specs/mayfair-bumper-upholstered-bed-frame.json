@@ -1,0 +1,60 @@
+{
+ "handle": "mayfair-bumper-upholstered-bed-frame",
+ "name": "Mayfair Bumper Bed",
+ "tagline": "Deeply padded bumper headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/zeRIpxXL8Zua.png?v=1785623348",
+ "features": [
+  "Headboard with a defined bumper profile",
+  "Deeply padded upholstered headboard",
+  "Wooden slatted base, no storage",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    930,
+    1855
+   ],
+   "to": [
+    1890,
+    1525
+   ],
+   "label": "WIDTH",
+   "dx": 80,
+   "dy": 80
+  },
+  {
+   "from": [
+    210,
+    1410
+   ],
+   "to": [
+    840,
+    1850
+   ],
+   "label": "LENGTH",
+   "dx": -110,
+   "dy": 40
+  },
+  {
+   "from": [
+    40,
+    1362
+   ],
+   "to": [
+    40,
+    525
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 230
+  }
+ ]
+}

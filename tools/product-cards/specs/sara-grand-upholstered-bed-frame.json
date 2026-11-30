@@ -1,0 +1,48 @@
+{
+ "handle": "sara-grand-upholstered-bed-frame",
+ "name": "Sara Grand Luxury Bed",
+ "tagline": "Grand, generously proportioned headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/HfJZ9DjUTLec.png?v=1785623347",
+ "features": [
+  "Grand, generously proportioned headboard",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1030,
+    1785
+   ],
+   "to": [
+    1690,
+    1500
+   ],
+   "label": "WIDTH",
+   "dx": 90,
+   "dy": 70
+  },
+  {
+   "from": [
+    100,
+    1500
+   ],
+   "to": [
+    980,
+    1790
+   ],
+   "label": "LENGTH",
+   "dx": -80,
+   "dy": 90
+  }
+ ]
+}

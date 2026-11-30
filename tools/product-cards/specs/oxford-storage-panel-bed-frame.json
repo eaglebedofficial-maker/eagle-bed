@@ -1,0 +1,35 @@
+{
+ "handle": "oxford-storage-panel-bed-frame",
+ "name": "Oxford Panel Storage Bed with Drawers",
+ "tagline": "Drawer storage, horizontal panels",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Cream_3.jpg?v=1787570820",
+ "features": [
+  "Horizontal panel upholstered headboard",
+  "Divan base with pull-out drawers",
+  "Sturdy solid frame construction",
+  "Free fabric swatches"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1030,
+    1905
+   ],
+   "to": [
+    1935,
+    1660
+   ],
+   "label": "WIDTH",
+   "dx": 100,
+   "dy": 60
+  }
+ ]
+}

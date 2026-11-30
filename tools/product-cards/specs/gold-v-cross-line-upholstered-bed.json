@@ -1,0 +1,61 @@
+{
+ "handle": "gold-v-cross-line-upholstered-bed",
+ "name": "Gold V Cross Line Bed",
+ "tagline": "Gold and silver metallic strips",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/hereY0vk1t-2.png?v=1785622938",
+ "features": [
+  "V-cross line pattern headboard",
+  "Gold and silver metallic strips",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    440,
+    1500
+   ],
+   "to": [
+    1320,
+    1615
+   ],
+   "label": "WIDTH",
+   "dx": -40,
+   "dy": 90
+  },
+  {
+   "from": [
+    1350,
+    1610
+   ],
+   "to": [
+    1730,
+    1350
+   ],
+   "label": "LENGTH",
+   "dx": 120,
+   "dy": 50
+  },
+  {
+   "from": [
+    1740,
+    570
+   ],
+   "to": [
+    1740,
+    1310
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -100,
+   "dy": -450
+  }
+ ]
+}

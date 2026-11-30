@@ -1,0 +1,60 @@
+{
+ "handle": "roxy-curved-wingback-upholstered-bed",
+ "name": "Roxy Curved Wingback Bed",
+ "tagline": "Sweeping curved wing headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/bIksIi0BrtdR.png?v=1785623154",
+ "features": [
+  "Curved winged headboard",
+  "Matching plain upholstered footboard",
+  "Premium padded fabric upholstery",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1785,
+    750
+   ],
+   "to": [
+    1785,
+    1440
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -80
+  },
+  {
+   "from": [
+    400,
+    1580
+   ],
+   "to": [
+    1160,
+    1785
+   ],
+   "label": "WIDTH",
+   "dx": -40,
+   "dy": 70
+  },
+  {
+   "from": [
+    1240,
+    1760
+   ],
+   "to": [
+    1760,
+    1480
+   ],
+   "label": "LENGTH",
+   "dx": 80,
+   "dy": 50
+  }
+ ]
+}

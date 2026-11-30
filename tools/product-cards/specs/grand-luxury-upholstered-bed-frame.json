@@ -1,0 +1,59 @@
+{
+ "handle": "grand-luxury-upholstered-bed-frame",
+ "name": "Grand Luxury Bed",
+ "tagline": "Oversized, deeply padded headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/7ueXtSjFWivU.png?v=1785623349",
+ "features": [
+  "Grand oversized premium headboard",
+  "Deeply padded luxury fabric upholstery",
+  "Wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    820,
+    1775
+   ],
+   "to": [
+    1780,
+    1480
+   ],
+   "label": "WIDTH",
+   "dx": 80,
+   "dy": 70
+  },
+  {
+   "from": [
+    360,
+    1510
+   ],
+   "to": [
+    775,
+    1770
+   ],
+   "label": "LENGTH",
+   "dx": -150,
+   "dy": 60
+  },
+  {
+   "from": [
+    330,
+    1460
+   ],
+   "to": [
+    330,
+    705
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 260
+  }
+ ]
+}

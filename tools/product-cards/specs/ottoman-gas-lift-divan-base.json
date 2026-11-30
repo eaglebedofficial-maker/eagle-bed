@@ -1,0 +1,47 @@
+{
+ "handle": "ottoman-gas-lift-divan-base",
+ "name": "Ottoman Gas Lift Divan Base",
+ "tagline": "End-opening gas lift storage",
+ "type": "Ottoman Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/7_3QKr72FhYD.png?v=1785622302",
+ "features": [
+  "End-opening hydraulic gas lift",
+  "Whole mattress platform lifts up",
+  "Firm platform top supports the mattress",
+  "Compatible with all Eagle Bed headboards"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    30,
+    1120
+   ],
+   "to": [
+    780,
+    1520
+   ],
+   "label": "WIDTH",
+   "dy": -80
+  },
+  {
+   "from": [
+    1000,
+    1950
+   ],
+   "to": [
+    1950,
+    1715
+   ],
+   "label": "LENGTH",
+   "dx": 60,
+   "dy": 40
+  }
+ ]
+}

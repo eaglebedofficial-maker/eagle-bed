@@ -1,0 +1,44 @@
+{
+ "handle": "camden-vertical-panel-upholstered-headboard-54-luxury-headboard",
+ "name": "Camden Vertical Panel Upholstered Headboard",
+ "tagline": "54\" vertical panel headboard",
+ "type": "Headboard",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/438.jpg?v=1785764517",
+ "features": [
+  "Tall 54-inch height for a statement look",
+  "Vertical panel detailing",
+  "Wall-mounted or fixed to a divan base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    355,
+    1790
+   ],
+   "to": [
+    1645,
+    1790
+   ],
+   "label": "WIDTH"
+  },
+  {
+   "from": [
+    1700,
+    562
+   ],
+   "to": [
+    1700,
+    1738
+   ],
+   "label": "54\" headboard (137 cm)"
+  }
+ ]
+}

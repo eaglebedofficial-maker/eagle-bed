@@ -1,0 +1,60 @@
+{
+ "handle": "florida-ottoman-gas-lift-divan-bed",
+ "name": "Florida Ottoman Bed",
+ "tagline": "Gas-lift storage with headboard",
+ "type": "Ottoman Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/eKVWhJXqFtX9.png?v=1785623551",
+ "features": [
+  "Florida-style upholstered headboard",
+  "Gas-lift, end-opening ottoman base",
+  "Large underbed storage compartment",
+  "Available in all five UK bed sizes"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1260,
+    1790
+   ],
+   "to": [
+    1960,
+    1530
+   ],
+   "label": "WIDTH",
+   "dy": 90
+  },
+  {
+   "from": [
+    1230,
+    1790
+   ],
+   "to": [
+    400,
+    1500
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 90
+  },
+  {
+   "from": [
+    50,
+    1437
+   ],
+   "to": [
+    50,
+    555
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 250,
+   "dy": 250
+  }
+ ]
+}

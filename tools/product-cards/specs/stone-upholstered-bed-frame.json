@@ -1,0 +1,48 @@
+{
+ "handle": "stone-upholstered-bed-frame",
+ "name": "Stone Premium Bed",
+ "tagline": "Architectural stone-inspired headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/ZOTbN_h3CHfL.png?v=1785622728",
+ "features": [
+  "Architectural stone-inspired headboard",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    770,
+    1105
+   ],
+   "to": [
+    1975,
+    1060
+   ],
+   "label": "WIDTH",
+   "dx": 200,
+   "dy": -60
+  },
+  {
+   "from": [
+    180,
+    1620
+   ],
+   "to": [
+    740,
+    1865
+   ],
+   "label": "LENGTH",
+   "dx": -120,
+   "dy": 40
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "handle": "luxury-vertical-fluted-divan-bed-with-storage-drawer",
+ "name": "Fluted Storage Bed with Drawer",
+ "tagline": "Straight fluted headboard divan",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/57_ccca2bf8-2149-4025-a413-6f5c9f0e5429.png?v=1787571591",
+ "features": [
+  "Vertical fluted straight headboard",
+  "Divan base with pull-out storage drawer",
+  "Sturdy solid frame construction",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1010,
+    1810
+   ],
+   "to": [
+    1940,
+    1655
+   ],
+   "label": "WIDTH",
+   "dy": 70
+  },
+  {
+   "from": [
+    290,
+    1560
+   ],
+   "to": [
+    990,
+    1820
+   ],
+   "label": "LENGTH",
+   "dx": -120,
+   "dy": 70
+  },
+  {
+   "from": [
+    40,
+    620
+   ],
+   "to": [
+    40,
+    1500
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 265,
+   "dy": -60
+  }
+ ]
+}

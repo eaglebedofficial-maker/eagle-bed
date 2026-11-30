@@ -1,0 +1,58 @@
+{
+ "handle": "horizontal-channelled-upholstered-kids-bed",
+ "name": "Horizontal Channel Upholstered Kids Bed",
+ "tagline": "Evenly spaced horizontal channels",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Modify_bed_fabric_color_2K_202608160021_9.jpg?v=1787589698",
+ "features": [
+  "Evenly spaced horizontal channel headboard",
+  "Enclosed side panels, matching footboard",
+  "Solid, sturdy frame",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Kids Single (2ft6)"
+ ],
+ "lines": [
+  {
+   "from": [
+    70,
+    1255
+   ],
+   "to": [
+    790,
+    1290
+   ],
+   "label": "WIDTH",
+   "dy": -70
+  },
+  {
+   "from": [
+    870,
+    1860
+   ],
+   "to": [
+    1560,
+    1615
+   ],
+   "label": "LENGTH",
+   "dx": 80,
+   "dy": 70
+  },
+  {
+   "from": [
+    1590,
+    1560
+   ],
+   "to": [
+    1590,
+    742
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 100,
+   "dy": -500
+  }
+ ]
+}

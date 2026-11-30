@@ -1,0 +1,61 @@
+{
+ "handle": "regal-luxe-vertical-panel-bed",
+ "name": "Regal Luxe Panel Bed",
+ "tagline": "Mid-height vertical panels",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/146.png?v=1787570987",
+ "features": [
+  "Mid-height vertical panel headboard",
+  "Matching vertical panel footboard",
+  "Wooden frame with a slatted base",
+  "Optional ottoman gas-lift storage"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    880,
+    1860
+   ],
+   "to": [
+    1840,
+    1550
+   ],
+   "label": "WIDTH",
+   "dx": 70,
+   "dy": 75
+  },
+  {
+   "from": [
+    280,
+    1420
+   ],
+   "to": [
+    800,
+    1860
+   ],
+   "label": "LENGTH",
+   "dx": -70,
+   "dy": 90
+  },
+  {
+   "from": [
+    45,
+    620
+   ],
+   "to": [
+    45,
+    1370
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 250,
+   "dy": 50
+  }
+ ]
+}

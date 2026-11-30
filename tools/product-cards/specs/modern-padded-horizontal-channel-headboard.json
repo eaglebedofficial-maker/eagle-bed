@@ -1,0 +1,48 @@
+{
+ "handle": "modern-padded-horizontal-channel-headboard",
+ "name": "Modern Padded Horizontal Channel Headboard",
+ "tagline": "Deep channels, handmade to order",
+ "type": "Headboard",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/437.jpg?v=1785764515",
+ "features": [
+  "Deep horizontal channel stitching",
+  "Padded surface on a wooden frame",
+  "Wall-mounted or fixed to a divan base",
+  "Made-to-measure options on request"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    320,
+    1800
+   ],
+   "to": [
+    1687,
+    1800
+   ],
+   "label": "WIDTH",
+   "dx": 300,
+   "dy": 55
+  },
+  {
+   "from": [
+    1735,
+    1750
+   ],
+   "to": [
+    1735,
+    545
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -20,
+   "dy": -680
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "handle": "charlie-upholstered-bed-frame",
+ "name": "Charlie Elegant Bed",
+ "tagline": "Elegant panel, refined contours",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/elM1o6KPWXkR.png?v=1785623551",
+ "features": [
+  "Elegant panel headboard, refined contours",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base",
+  "Suits modern or traditional bedrooms"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1040,
+    1785
+   ],
+   "to": [
+    1770,
+    1580
+   ],
+   "label": "WIDTH",
+   "dx": 70,
+   "dy": 75
+  },
+  {
+   "from": [
+    300,
+    1540
+   ],
+   "to": [
+    950,
+    1790
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 90
+  },
+  {
+   "from": [
+    285,
+    837
+   ],
+   "to": [
+    285,
+    1487
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 240,
+   "dy": 0
+  }
+ ]
+}

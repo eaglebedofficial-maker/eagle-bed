@@ -1,0 +1,45 @@
+{
+ "handle": "lines-panel-upholstered-headboard",
+ "name": "Lines Panel Headboard",
+ "tagline": "Vertical line panel headboard",
+ "type": "Headboard",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/DI4gWEfFVIpC.png?v=1785622301",
+ "features": [
+  "Vertical line panel stitching",
+  "Generously padded upholstered face",
+  "Fits standard UK divan bases",
+  "Free fabric swatches"
+ ],
+ "sizes": [
+  "SINGLE (3FT)",
+  "SMALL DOUBLE (4FT)",
+  "Standard Double (4FT6)",
+  "KING (5FT)",
+  "SUPER KING (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    255,
+    1800
+   ],
+   "to": [
+    1750,
+    1800
+   ],
+   "label": "WIDTH"
+  },
+  {
+   "from": [
+    1820,
+    330
+   ],
+   "to": [
+    1820,
+    1735
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -120
+  }
+ ]
+}

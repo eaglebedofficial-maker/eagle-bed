@@ -1,0 +1,48 @@
+{
+ "handle": "cambridge-curved-headboard",
+ "name": "Cambridge Curved Headboard",
+ "tagline": "Softly curved, handmade to order",
+ "type": "Headboard",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/439.jpg?v=1785764519",
+ "features": [
+  "Softly curved top edge",
+  "Padded surface on a wooden frame",
+  "Wall-mounted or fixed to a divan base",
+  "Made-to-measure options on request"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1745,
+    545
+   ],
+   "to": [
+    1745,
+    1742
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -250,
+   "dy": -250
+  },
+  {
+   "from": [
+    320,
+    1800
+   ],
+   "to": [
+    1690,
+    1800
+   ],
+   "label": "WIDTH",
+   "dx": 0,
+   "dy": 0
+  }
+ ]
+}

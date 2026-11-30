@@ -30,6 +30,7 @@ FONT_ITALIC = "/root/.local/share/fonts/Playfair-MediumItalic.ttf"
 FONT_SANS = "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"
 FONT_SANS_B = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
 
+PROMISE_SETS = {}
 PROMISES = [
     ("Handmade to order", "in our own workshop in Dewsbury, West Yorkshire"),
     ("Free delivery", "across England, Scotland and Wales by our own team"),
@@ -37,6 +38,24 @@ PROMISES = [
     ("5-year frame warranty", "on every bed we make"),
     ("Free fabric swatches", "see and feel the colour at home first"),
 ]
+PROMISE_SETS["bed"] = PROMISES
+# Mattresses and accessories: only facts that hold for them (no frame warranty, swatches or workshop claim).
+PROMISE_SETS["mattress"] = [
+    ("Free delivery", "across England, Scotland and Wales by our own team"),
+    ("14-day free returns", "unused and in its original packaging"),
+    ("5-year guarantee", "on our mattresses"),
+    ("Pay your way", "card, PayPal or Klarna"),
+    ("Real people to talk to", "a family-run business, happy to help"),
+]
+PROMISE_SETS["other"] = [
+    ("Free delivery", "across England, Scotland and Wales by our own team"),
+    ("14-day free returns", "unused and in its original packaging"),
+    ("Pay your way", "card, PayPal or Klarna"),
+    ("Real people to talk to", "a family-run business, happy to help"),
+]
+FOOTER = {"bed": "Handmade to order in our Dewsbury workshop  ·  Free GB delivery",
+          "mattress": "Free delivery across Great Britain  ·  14-day free returns",
+          "other": "Free delivery across Great Britain  ·  14-day free returns"}
 
 
 def font(path, size):
@@ -93,7 +112,7 @@ def wrap(d, text, f, maxw):
     return lines
 
 
-def feature_card(photo, name, tagline, features, out):
+def feature_card(photo, name, tagline, features, out, kind="bed"):
     im = gradient_top(base(photo), height=700, alpha=250)
     # features in a 2 x 2 grid on a bottom band, so the bed stays fully visible
     top = S - 560
@@ -115,12 +134,12 @@ def feature_card(photo, name, tagline, features, out):
         tick_badge(d, x + 44, cy + 8, r=42)
         for j, line in enumerate(wrap(d, t, f, 720)[:2]):
             d.text((x + 115, cy - 22 + j * 54), line, font=f, fill=CREAM)
-    d.text((S // 2, S - 85), "Handmade to order in our Dewsbury workshop  ·  Free GB delivery",
+    d.text((S // 2, S - 85), FOOTER[kind],
            font=font(FONT_SANS, 46), fill=GOLD, anchor="mm")
     im.convert("RGB").save(out, quality=92)
 
 
-def promise_card(photo, name, out):
+def promise_card(photo, name, out, kind="bed"):
     im = base(photo).filter(ImageFilter.GaussianBlur(3))
     im = band(im, (0, 0, S, S), alpha=200)
     d = ImageDraw.Draw(im)
@@ -130,8 +149,9 @@ def promise_card(photo, name, out):
     while nsz > 36 and d.textlength(name, font=font(FONT_ITALIC, nsz)) > S - 240:
         nsz -= 3
     d.text((S // 2, 400), name, font=font(FONT_ITALIC, nsz), fill=GOLD, anchor="mm")
-    y = 560
-    for title, sub in PROMISES:
+    items = PROMISE_SETS[kind]
+    y = 560 + (5 - len(items)) * 120
+    for title, sub in items:
         tick_badge(d, 300, y + 30, r=50)
         d.text((400, y - 10), title, font=font(FONT_SANS_B, 62), fill=CREAM)
         d.text((400, y + 66), sub, font=font(FONT_SANS, 44), fill=(225, 218, 205))

@@ -1,0 +1,48 @@
+{
+ "handle": "oxford-divan-storage-bed-frame",
+ "name": "Oxford Wingback Storage Bed with Drawers",
+ "tagline": "Wingback style with drawers",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Black_6.jpg?v=1787570877",
+ "features": [
+  "Winged headboard, vertical panel detail",
+  "Divan base with pull-out drawers",
+  "Sturdy solid frame construction",
+  "Free fabric swatches"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1030,
+    1930
+   ],
+   "to": [
+    1940,
+    1660
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": -120
+  },
+  {
+   "from": [
+    40,
+    630
+   ],
+   "to": [
+    40,
+    1350
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 265,
+   "dy": 60
+  }
+ ]
+}

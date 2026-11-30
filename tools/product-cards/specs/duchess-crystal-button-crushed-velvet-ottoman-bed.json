@@ -1,0 +1,34 @@
+{
+ "handle": "duchess-crystal-button-crushed-velvet-ottoman-bed",
+ "name": "Duchess Crystal Button Crushed Velvet Ottoman Bed",
+ "tagline": "Crushed velvet, crystal buttons",
+ "type": "Ottoman Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/0013-9002087910716928971.jpg?v=1791311641",
+ "features": [
+  "Tall winged headboard, deep buttoning",
+  "Crystal-effect diamante buttons",
+  "Gas-lift ottoman under the whole mattress",
+  "Upholstered to the floor, no exposed legs"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1900,
+    1390
+   ],
+   "to": [
+    1900,
+    170
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -270
+  }
+ ]
+}

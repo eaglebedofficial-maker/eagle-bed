@@ -1,0 +1,48 @@
+{
+ "handle": "mayfair-middle-line-upholstered-bed",
+ "name": "Mayfair Middle Line Bed",
+ "tagline": "Deeply padded Mayfair headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/2jxNTn01XACk.png?v=1785622941",
+ "features": [
+  "Mayfair middle line panel headboard",
+  "Deeply padded upholstered headboard",
+  "Wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1030,
+    1820
+   ],
+   "to": [
+    1820,
+    1405
+   ],
+   "label": "WIDTH",
+   "dx": 100,
+   "dy": 70
+  },
+  {
+   "from": [
+    190,
+    1475
+   ],
+   "to": [
+    980,
+    1825
+   ],
+   "label": "LENGTH",
+   "dx": -90,
+   "dy": 90
+  }
+ ]
+}

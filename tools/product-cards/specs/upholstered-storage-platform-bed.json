@@ -1,0 +1,35 @@
+{
+ "handle": "upholstered-storage-platform-bed",
+ "name": "Grey Button-Tufted Platform Storage Bed",
+ "tagline": "Tufted headboard, drawer storage",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Mink.jpg?v=1787570890",
+ "features": [
+  "Button-tufted linen-look grey headboard",
+  "Platform base with pull-out drawers",
+  "No box spring required",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1060,
+    1950
+   ],
+   "to": [
+    1935,
+    1670
+   ],
+   "label": "WIDTH",
+   "dx": 120,
+   "dy": 40
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "handle": "vegas-luxury-upholstered-bed-frame",
+ "name": "Vegas Luxury Bed",
+ "tagline": "Grand statement headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/JEiTrrnWMODA.png?v=1785623349",
+ "features": [
+  "Grand statement headboard",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    540,
+    1510
+   ],
+   "to": [
+    1180,
+    1660
+   ],
+   "label": "WIDTH",
+   "dx": -60,
+   "dy": 80
+  },
+  {
+   "from": [
+    1250,
+    1650
+   ],
+   "to": [
+    1710,
+    1440
+   ],
+   "label": "LENGTH",
+   "dx": 120,
+   "dy": 60
+  },
+  {
+   "from": [
+    1740,
+    670
+   ],
+   "to": [
+    1740,
+    1390
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -170,
+   "dy": -430
+  }
+ ]
+}

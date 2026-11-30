@@ -1,0 +1,61 @@
+{
+ "handle": "side-line-wingback-upholstered-bed",
+ "name": "Side Line Wingback Bed",
+ "tagline": "Fine side lines on the wings",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/cVt99HMXuDO8.png?v=1785622556",
+ "features": [
+  "Side line detailing along the wings",
+  "Deeply padded headboard and wings",
+  "Wooden slatted base",
+  "Free fabric swatches"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1240,
+    1700
+   ],
+   "to": [
+    1960,
+    1450
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 80
+  },
+  {
+   "from": [
+    320,
+    1380
+   ],
+   "to": [
+    1180,
+    1730
+   ],
+   "label": "LENGTH",
+   "dx": -80,
+   "dy": 80
+  },
+  {
+   "from": [
+    1140,
+    1250
+   ],
+   "to": [
+    1140,
+    530
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 270,
+   "dy": -150
+  }
+ ]
+}

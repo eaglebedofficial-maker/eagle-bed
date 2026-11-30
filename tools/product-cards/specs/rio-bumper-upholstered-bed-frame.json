@@ -1,0 +1,61 @@
+{
+ "handle": "rio-bumper-upholstered-bed-frame",
+ "name": "Rio Bumper Bed",
+ "tagline": "Bumper headboard with footboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/mTqXNTSHFpdq.png?v=1785623152",
+ "features": [
+  "Deeply padded bumper-style headboard",
+  "Matching plain upholstered footboard",
+  "Comes with a wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1612,
+    820
+   ],
+   "to": [
+    1612,
+    1300
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 0,
+   "dy": -330
+  },
+  {
+   "from": [
+    370,
+    1500
+   ],
+   "to": [
+    1130,
+    1770
+   ],
+   "label": "WIDTH",
+   "dx": -60,
+   "dy": 85
+  },
+  {
+   "from": [
+    1165,
+    1745
+   ],
+   "to": [
+    1585,
+    1420
+   ],
+   "label": "LENGTH",
+   "dx": 100,
+   "dy": 60
+  }
+ ]
+}

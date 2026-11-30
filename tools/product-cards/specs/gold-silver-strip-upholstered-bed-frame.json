@@ -1,0 +1,61 @@
+{
+ "handle": "gold-silver-strip-upholstered-bed-frame",
+ "name": "Gold Silver Strip Bed",
+ "tagline": "Metallic strip headboard detail",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/h8FeWPODKTeD.png?v=1785622725",
+ "features": [
+  "Gold and silver metallic strip detail",
+  "Premium padded fabric upholstery",
+  "Comes with a wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1160,
+    290
+   ],
+   "to": [
+    1160,
+    1170
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 300,
+   "dy": -150
+  },
+  {
+   "from": [
+    1160,
+    1640
+   ],
+   "to": [
+    1930,
+    1440
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 60
+  },
+  {
+   "from": [
+    420,
+    1230
+   ],
+   "to": [
+    1120,
+    1640
+   ],
+   "label": "LENGTH",
+   "dx": -80,
+   "dy": 60
+  }
+ ]
+}

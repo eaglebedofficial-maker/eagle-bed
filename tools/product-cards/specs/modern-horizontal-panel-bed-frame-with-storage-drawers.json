@@ -1,0 +1,61 @@
+{
+ "handle": "modern-horizontal-panel-bed-frame-with-storage-drawers",
+ "name": "Horizontal Panel Storage Bed with Drawer",
+ "tagline": "Straight headboard, drawer divan",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/67_f0f39c45-e7a8-45e4-8c40-6180a77e1ae1.png?v=1787571646",
+ "features": [
+  "Horizontal channel straight headboard",
+  "Divan base with pull-out storage drawer",
+  "Sturdy solid frame construction",
+  "Handmade to order in West Yorkshire"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1145,
+    650
+   ],
+   "to": [
+    1145,
+    1500
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 290,
+   "dy": -250
+  },
+  {
+   "from": [
+    1030,
+    1780
+   ],
+   "to": [
+    1960,
+    1625
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 75
+  },
+  {
+   "from": [
+    330,
+    1600
+   ],
+   "to": [
+    990,
+    1820
+   ],
+   "label": "LENGTH",
+   "dx": -120,
+   "dy": 60
+  }
+ ]
+}

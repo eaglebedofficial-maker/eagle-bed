@@ -1,0 +1,61 @@
+{
+ "handle": "luxury-fluted-wingback-bed-with-full-footboard",
+ "name": "Fluted Wingback Bed",
+ "tagline": "Fluted wings, full footboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/1_49b1f03a-3727-478d-96e0-265295bf7c48.png?v=1787571456",
+ "features": [
+  "Fluted wingback headboard",
+  "Full-height matching footboard",
+  "Wooden frame with a slatted base",
+  "Optional ottoman gas-lift storage"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    1000,
+    1790
+   ],
+   "to": [
+    1950,
+    1380
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 80
+  },
+  {
+   "from": [
+    950,
+    1790
+   ],
+   "to": [
+    300,
+    1320
+   ],
+   "label": "LENGTH",
+   "dx": -80,
+   "dy": 100
+  },
+  {
+   "from": [
+    40,
+    1250
+   ],
+   "to": [
+    40,
+    475
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 250,
+   "dy": 250
+  }
+ ]
+}

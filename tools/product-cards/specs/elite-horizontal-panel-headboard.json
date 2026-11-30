@@ -1,0 +1,45 @@
+{
+ "handle": "elite-horizontal-panel-headboard",
+ "name": "Elite Horizontal Panel Headboard",
+ "tagline": "Calm, wide horizontal panels",
+ "type": "Headboard",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/432.jpg?v=1785764508",
+ "features": [
+  "Wide horizontal panel design",
+  "Padded surface on a wooden frame",
+  "Wall-mounted or fixed to a divan base",
+  "Five UK sizes, made-to-measure on request"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    320,
+    1800
+   ],
+   "to": [
+    1688,
+    1800
+   ],
+   "label": "WIDTH"
+  },
+  {
+   "from": [
+    1745,
+    1742
+   ],
+   "to": [
+    1745,
+    545
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -330
+  }
+ ]
+}

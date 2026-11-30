@@ -1,0 +1,48 @@
+{
+ "handle": "mayfair-wingback-2-line-upholstered-bed",
+ "name": "Mayfair Wingback 2 Line Bed",
+ "tagline": "Wingback with two-line detail",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/skJ6LA_KEr9L.png?v=1785621840",
+ "features": [
+  "Mayfair wing headboard, two-line detail",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1800,
+    425
+   ],
+   "to": [
+    1800,
+    1745
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -170,
+   "dy": -200
+  },
+  {
+   "from": [
+    262,
+    1810
+   ],
+   "to": [
+    1738,
+    1810
+   ],
+   "label": "WIDTH",
+   "dx": 0,
+   "dy": 0
+  }
+ ]
+}

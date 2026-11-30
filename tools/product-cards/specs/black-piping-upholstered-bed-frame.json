@@ -1,0 +1,46 @@
+{
+ "handle": "black-piping-upholstered-bed-frame",
+ "name": "Black Piping Art Deco Bed",
+ "tagline": "Art Deco shape, black piping",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Pahm9P8hpzCK.png?v=1785623552",
+ "features": [
+  "Contrast black piping on the headboard",
+  "Art Deco-inspired headboard shape",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    395,
+    1780
+   ],
+   "to": [
+    1605,
+    1780
+   ],
+   "label": "WIDTH"
+  },
+  {
+   "from": [
+    1660,
+    675
+   ],
+   "to": [
+    1660,
+    1720
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -100,
+   "dy": -597
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "handle": "arizona-luxury-upholstered-bed-frame",
+ "name": "Arizona Luxury Bed",
+ "tagline": "Grand, bold statement headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Zr6rHhiUJv-6.png?v=1785623350",
+ "features": [
+  "Grand, bold statement headboard",
+  "Deeply padded upholstered headboard",
+  "Wooden slatted base",
+  "Available in all five UK bed sizes"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    225,
+    1615
+   ],
+   "to": [
+    1120,
+    1840
+   ],
+   "label": "WIDTH",
+   "dx": -20,
+   "dy": 85
+  },
+  {
+   "from": [
+    1170,
+    1835
+   ],
+   "to": [
+    1700,
+    1465
+   ],
+   "label": "LENGTH",
+   "dx": 110,
+   "dy": 60
+  },
+  {
+   "from": [
+    1720,
+    600
+   ],
+   "to": [
+    1720,
+    1437
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -80,
+   "dy": -488
+  }
+ ]
+}

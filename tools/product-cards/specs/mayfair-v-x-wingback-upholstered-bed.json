@@ -1,0 +1,61 @@
+{
+ "handle": "mayfair-v-x-wingback-upholstered-bed",
+ "name": "Mayfair V X Wingback Bed",
+ "tagline": "V-X panel wingback, handmade",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/hRRwhl3AiK8U.png?v=1785622938",
+ "features": [
+  "Vertical V-X panel headboard",
+  "Elegant wing extensions",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1090,
+    1600
+   ],
+   "to": [
+    1880,
+    1350
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 80
+  },
+  {
+   "from": [
+    260,
+    1345
+   ],
+   "to": [
+    1040,
+    1590
+   ],
+   "label": "LENGTH",
+   "dx": -80,
+   "dy": 80
+  },
+  {
+   "from": [
+    40,
+    475
+   ],
+   "to": [
+    40,
+    1300
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 265,
+   "dy": 120
+  }
+ ]
+}

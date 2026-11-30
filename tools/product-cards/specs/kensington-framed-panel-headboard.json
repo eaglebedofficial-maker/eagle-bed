@@ -1,0 +1,45 @@
+{
+ "handle": "kensington-framed-panel-headboard",
+ "name": "Kensington Framed Panel Headboard",
+ "tagline": "Framed border, padded panel",
+ "type": "Headboard",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/443.jpg?v=1785764524",
+ "features": [
+  "Framed border around a padded panel",
+  "Padded surface on a wooden frame",
+  "Wall-mounted or fixed to a divan base",
+  "Made-to-measure options on request"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    320,
+    1795
+   ],
+   "to": [
+    1688,
+    1795
+   ],
+   "label": "WIDTH"
+  },
+  {
+   "from": [
+    1745,
+    1742
+   ],
+   "to": [
+    1745,
+    545
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -300
+  }
+ ]
+}

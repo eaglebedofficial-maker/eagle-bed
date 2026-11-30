@@ -1,0 +1,61 @@
+{
+ "handle": "mayfair-stud-upholstered-bed-frame",
+ "name": "Mayfair Stud Bed",
+ "tagline": "Chrome stud detailing",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/CG3VMiaY_8BK.png?v=1785621838",
+ "features": [
+  "Chrome stud detailing on the headboard",
+  "Mayfair headboard design",
+  "Wooden slatted base",
+  "Free fabric swatches available"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1000,
+    1865
+   ],
+   "to": [
+    1790,
+    1530
+   ],
+   "label": "WIDTH",
+   "dx": 80,
+   "dy": 70
+  },
+  {
+   "from": [
+    250,
+    1560
+   ],
+   "to": [
+    910,
+    1870
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": 90
+  },
+  {
+   "from": [
+    245,
+    712
+   ],
+   "to": [
+    245,
+    1500
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 230,
+   "dy": 0
+  }
+ ]
+}

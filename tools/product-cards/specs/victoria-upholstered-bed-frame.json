@@ -1,0 +1,48 @@
+{
+ "handle": "victoria-upholstered-bed-frame",
+ "name": "Victoria Art Deco Bed",
+ "tagline": "Art Deco-inspired headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/WaAhD3Hxuen8.png?v=1785623154",
+ "features": [
+  "Art Deco-inspired upholstered headboard",
+  "Premium padded fabric upholstery",
+  "Wooden slatted base",
+  "Free fabric swatches to check colours"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1120,
+    1775
+   ],
+   "to": [
+    1880,
+    1510
+   ],
+   "label": "WIDTH",
+   "dx": 90,
+   "dy": 70
+  },
+  {
+   "from": [
+    180,
+    1460
+   ],
+   "to": [
+    1090,
+    1775
+   ],
+   "label": "LENGTH",
+   "dx": -100,
+   "dy": 80
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "handle": "chesterfield-ottoman-divan-bed-with-storage",
+ "name": "Ottoman Chesterfield Storage Bed",
+ "tagline": "Chesterfield tufting, gas-lift storage",
+ "type": "Ottoman Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Modify_bed_fabric_color_2K_202608132339_1.jpg?v=1787571698",
+ "features": [
+  "Deep button-tufted headboard",
+  "Gas-lift ottoman divan base",
+  "Full under-bed storage access",
+  "Sturdy solid frame construction"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1010,
+    1765
+   ],
+   "to": [
+    1830,
+    1530
+   ],
+   "label": "WIDTH",
+   "dx": 90,
+   "dy": 70
+  }
+ ]
+}

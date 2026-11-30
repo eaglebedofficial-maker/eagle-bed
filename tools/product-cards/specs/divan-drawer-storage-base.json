@@ -1,0 +1,48 @@
+{
+ "handle": "divan-drawer-storage-base",
+ "name": "Divan Storage Base with Drawers",
+ "tagline": "Pull-out drawer storage divan",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/hET-M-mkI3lo.png?v=1785622302",
+ "features": [
+  "Built-in storage drawers for easy access",
+  "Firm platform top base",
+  "Quality upholstered fabric finish",
+  "Handmade to order in our Dewsbury workshop"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    170,
+    1620
+   ],
+   "to": [
+    800,
+    1830
+   ],
+   "label": "WIDTH",
+   "dx": -200,
+   "dy": 60
+  },
+  {
+   "from": [
+    1180,
+    1800
+   ],
+   "to": [
+    1980,
+    1290
+   ],
+   "label": "LENGTH",
+   "dx": 90,
+   "dy": 70
+  }
+ ]
+}

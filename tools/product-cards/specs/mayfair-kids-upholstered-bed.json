@@ -1,0 +1,59 @@
+{
+ "handle": "mayfair-kids-upholstered-bed",
+ "name": "Mayfair Kids Bed",
+ "tagline": "Buttoned panel, handmade to order",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/PlaaYQdQqzac.png?v=1785622146",
+ "features": [
+  "Classic buttoned panel headboard",
+  "Low frame with solid construction",
+  "Soft, durable upholstered fabric",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Kids Single (2FT6)",
+  "Single (3FT)",
+  "Small Double (4FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    140,
+    1665
+   ],
+   "to": [
+    630,
+    1865
+   ],
+   "label": "WIDTH",
+   "dx": -160,
+   "dy": 30
+  },
+  {
+   "from": [
+    720,
+    1850
+   ],
+   "to": [
+    1480,
+    1500
+   ],
+   "label": "LENGTH",
+   "dx": 70,
+   "dy": 80
+  },
+  {
+   "from": [
+    1490,
+    775
+   ],
+   "to": [
+    1490,
+    1445
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -60,
+   "dy": -420
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "handle": "multi-small-lines-upholstered-bed",
+ "name": "Multi Small Lines Bed",
+ "tagline": "Fine-line padded headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/J-tpEtd502Mb.png?v=1785622553",
+ "features": [
+  "Multi-line horizontal panel headboard",
+  "Deeply padded upholstered headboard",
+  "Wooden slatted base",
+  "Plush Velvet, Chenille, Bouclé and more"
+ ],
+ "sizes": [
+  "SINGLE (3FT)",
+  "SMALL DOUBLE (4FT)",
+  "Standard Double (4FT6)",
+  "KING (5FT)",
+  "SUPER KING (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    160,
+    1488
+   ],
+   "to": [
+    1090,
+    1928
+   ],
+   "label": "WIDTH",
+   "dx": -170,
+   "dy": 60
+  },
+  {
+   "from": [
+    1150,
+    1930
+   ],
+   "to": [
+    1900,
+    1260
+   ],
+   "label": "LENGTH",
+   "dx": 90,
+   "dy": 60
+  },
+  {
+   "from": [
+    1900,
+    1230
+   ],
+   "to": [
+    1900,
+    537
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -300
+  }
+ ]
+}

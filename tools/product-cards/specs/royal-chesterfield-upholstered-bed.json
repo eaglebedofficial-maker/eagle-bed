@@ -1,0 +1,60 @@
+{
+ "handle": "royal-chesterfield-upholstered-bed",
+ "name": "Royal Chesterfield Bed",
+ "tagline": "Button-tufted head and footboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/126.png?v=1787571057",
+ "features": [
+  "Button-tufted headboard and footboard",
+  "Wooden frame with a slatted base",
+  "Optional ottoman gas-lift storage",
+  "Five fabrics incl. Plush Velvet & Linen"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    200,
+    1500
+   ],
+   "to": [
+    1150,
+    1850
+   ],
+   "label": "WIDTH",
+   "dx": -60,
+   "dy": 80
+  },
+  {
+   "from": [
+    1270,
+    1790
+   ],
+   "to": [
+    1810,
+    1440
+   ],
+   "label": "LENGTH",
+   "dx": 90,
+   "dy": 70
+  },
+  {
+   "from": [
+    1910,
+    1400
+   ],
+   "to": [
+    1910,
+    590
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -260
+  }
+ ]
+}

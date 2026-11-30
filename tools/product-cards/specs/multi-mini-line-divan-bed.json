@@ -1,0 +1,60 @@
+{
+ "handle": "multi-mini-line-divan-bed",
+ "name": "Multi Mini Line Divan Ottoman Bed",
+ "tagline": "54\" headboard, gas lift divan",
+ "type": "Divan Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/N61jnfNN8anN.png?v=1785623552",
+ "features": [
+  "Tall 54\" multi-mini line panel headboard",
+  "Complete solid divan base included",
+  "Gas-lift platform, full-footprint storage",
+  "Headboard and base in the same fabric"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    40,
+    600
+   ],
+   "to": [
+    40,
+    1538
+   ],
+   "label": "54\" headboard (137 cm)",
+   "dx": 260
+  },
+  {
+   "from": [
+    880,
+    1840
+   ],
+   "to": [
+    1690,
+    1665
+   ],
+   "label": "WIDTH",
+   "dx": 60,
+   "dy": 50
+  },
+  {
+   "from": [
+    130,
+    1620
+   ],
+   "to": [
+    810,
+    1840
+   ],
+   "label": "LENGTH",
+   "dx": -60,
+   "dy": -80
+  }
+ ]
+}

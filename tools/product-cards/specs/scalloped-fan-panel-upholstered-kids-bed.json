@@ -1,0 +1,58 @@
+{
+ "handle": "scalloped-fan-panel-upholstered-kids-bed",
+ "name": "Fan Panel Upholstered Kids Bed",
+ "tagline": "Rounded fan panel headboard",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Modify_bed_fabric_color_2K_202608160018_8.jpg?v=1787589629",
+ "features": [
+  "Rounded fan headboard, radiating panels",
+  "Enclosed upholstered sides and footboard",
+  "Comes with a wooden slatted base",
+  "Handmade to order in West Yorkshire"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1585,
+    655
+   ],
+   "to": [
+    1585,
+    1525
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 0,
+   "dy": -500
+  },
+  {
+   "from": [
+    60,
+    1270
+   ],
+   "to": [
+    740,
+    1370
+   ],
+   "label": "WIDTH",
+   "dx": 0,
+   "dy": -70
+  },
+  {
+   "from": [
+    830,
+    1860
+   ],
+   "to": [
+    1560,
+    1540
+   ],
+   "label": "LENGTH",
+   "dx": 100,
+   "dy": 70
+  }
+ ]
+}

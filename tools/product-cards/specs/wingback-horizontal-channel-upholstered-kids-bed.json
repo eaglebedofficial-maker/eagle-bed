@@ -1,0 +1,59 @@
+{
+ "handle": "wingback-horizontal-channel-upholstered-kids-bed",
+ "name": "Wingback Horizontal Upholstered Kids Bed",
+ "tagline": "Channels with curved wings",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Modify_bed_fabric_color_2K_202608160017_2.jpg?v=1787589735",
+ "features": [
+  "Horizontal channels, curved wingback sides",
+  "Enclosed side panels and matching footboard",
+  "Rounded design with no sharp edges",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Kids Single (2ft6)"
+ ],
+ "lines": [
+  {
+   "from": [
+    75,
+    1225
+   ],
+   "to": [
+    775,
+    1270
+   ],
+   "label": "WIDTH",
+   "dx": 0,
+   "dy": -60
+  },
+  {
+   "from": [
+    840,
+    1870
+   ],
+   "to": [
+    1560,
+    1640
+   ],
+   "label": "LENGTH",
+   "dx": 80,
+   "dy": 70
+  },
+  {
+   "from": [
+    1612,
+    1575
+   ],
+   "to": [
+    1612,
+    737
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -30,
+   "dy": -478
+  }
+ ]
+}

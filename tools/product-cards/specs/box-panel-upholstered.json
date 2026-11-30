@@ -1,0 +1,48 @@
+{
+ "handle": "box-panel-upholstered",
+ "name": "Box Panel Upholstered Headboard",
+ "tagline": "Squared box panel headboard",
+ "type": "Headboard",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/433.jpg?v=1785764510",
+ "features": [
+  "Squared box panel design",
+  "Smart modern look, padded surface",
+  "Wall-mounted or fixed to a divan base",
+  "Made-to-measure options on request"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    320,
+    1800
+   ],
+   "to": [
+    1687,
+    1800
+   ],
+   "label": "WIDTH",
+   "dx": 400,
+   "dy": 70
+  },
+  {
+   "from": [
+    1740,
+    545
+   ],
+   "to": [
+    1740,
+    1750
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -200,
+   "dy": -677
+  }
+ ]
+}

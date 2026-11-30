@@ -1,0 +1,61 @@
+{
+ "handle": "line-bumper-ottoman-divan-bed",
+ "name": "Line Bumper Ottoman Divan Bed",
+ "tagline": "Gas lift storage, handmade to order",
+ "type": "Ottoman Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Bh1Mho1HMY38.png?v=1785622302",
+ "features": [
+  "Decorative bumper line headboard",
+  "End-opening gas lift ottoman base",
+  "Premium upholstered fabric finish",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1760,
+    570
+   ],
+   "to": [
+    1760,
+    1500
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -250,
+   "dy": -300
+  },
+  {
+   "from": [
+    190,
+    1565
+   ],
+   "to": [
+    985,
+    1715
+   ],
+   "label": "WIDTH",
+   "dx": -30,
+   "dy": 85
+  },
+  {
+   "from": [
+    1020,
+    1705
+   ],
+   "to": [
+    1735,
+    1535
+   ],
+   "label": "LENGTH",
+   "dx": 80,
+   "dy": 80
+  }
+ ]
+}

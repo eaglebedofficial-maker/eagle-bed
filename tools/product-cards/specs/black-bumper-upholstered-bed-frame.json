@@ -1,0 +1,61 @@
+{
+ "handle": "black-bumper-upholstered-bed-frame",
+ "name": "Black Bumper Bed",
+ "tagline": "Bold bumper headboard design",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/gD8w6ESmdRMi.png?v=1785623550",
+ "features": [
+  "Bold bumper headboard design",
+  "Rich dark premium fabric upholstery",
+  "Wooden slatted base",
+  "Available in all five UK bed sizes"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1700,
+    770
+   ],
+   "to": [
+    1700,
+    1475
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 0,
+   "dy": -420
+  },
+  {
+   "from": [
+    400,
+    1580
+   ],
+   "to": [
+    1090,
+    1775
+   ],
+   "label": "WIDTH",
+   "dx": -60,
+   "dy": 80
+  },
+  {
+   "from": [
+    1140,
+    1760
+   ],
+   "to": [
+    1670,
+    1510
+   ],
+   "label": "LENGTH",
+   "dx": 90,
+   "dy": 60
+  }
+ ]
+}

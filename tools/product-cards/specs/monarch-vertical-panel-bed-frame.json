@@ -1,0 +1,61 @@
+{
+ "handle": "monarch-vertical-panel-bed-frame",
+ "name": "Monarch Panel Bed",
+ "tagline": "Tall vertical panel headboard",
+ "type": "Bed Frame",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Black_3.jpg?v=1787570754",
+ "features": [
+  "Tall vertical panel headboard",
+  "Matching padded footboard and side rails",
+  "Wooden frame with a slatted base",
+  "Plush velvet or fabric upholstery"
+ ],
+ "sizes": [
+  "Single",
+  "Small Double",
+  "Standard Double",
+  "King",
+  "Super King"
+ ],
+ "lines": [
+  {
+   "from": [
+    1830,
+    550
+   ],
+   "to": [
+    1830,
+    1360
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": -290,
+   "dy": -250
+  },
+  {
+   "from": [
+    130,
+    1445
+   ],
+   "to": [
+    985,
+    1785
+   ],
+   "label": "WIDTH",
+   "dx": -80,
+   "dy": 85
+  },
+  {
+   "from": [
+    1020,
+    1780
+   ],
+   "to": [
+    1800,
+    1460
+   ],
+   "label": "LENGTH",
+   "dx": 90,
+   "dy": 70
+  }
+ ]
+}

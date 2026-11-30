@@ -1,0 +1,61 @@
+{
+ "handle": "bumper-ottoman-gas-lift-divan-bed",
+ "name": "Bumper Ottoman Storage Bed",
+ "tagline": "Gas lift ottoman storage bed",
+ "type": "Ottoman Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/jI6pwBQPIlYK.png?v=1785622940",
+ "features": [
+  "Bumper-style upholstered headboard",
+  "Hydraulic gas lift ottoman base",
+  "Large underbed storage compartment",
+  "Handmade to order in Dewsbury"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    770,
+    692
+   ],
+   "to": [
+    770,
+    1390
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 290,
+   "dy": -250
+  },
+  {
+   "from": [
+    880,
+    1770
+   ],
+   "to": [
+    1495,
+    1430
+   ],
+   "label": "WIDTH",
+   "dx": 90,
+   "dy": 75
+  },
+  {
+   "from": [
+    90,
+    1440
+   ],
+   "to": [
+    825,
+    1775
+   ],
+   "label": "LENGTH",
+   "dx": -80,
+   "dy": 85
+  }
+ ]
+}
