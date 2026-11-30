@@ -64,7 +64,7 @@ def build(spec, out):
     over = Image.new("RGBA", im.size, (0, 0, 0, 0))
     od = ImageDraw.Draw(over)
     rows = spec.get("table", [])
-    tx, ty, tw, rh = 70, 70, 760, 92
+    tx, ty, tw, rh = 70, 70, 840, 92
     if rows:
         od.rounded_rectangle((tx, ty, tx + tw, ty + 150 + rh * len(rows)), radius=28, fill=INK + (225,))
     im = Image.alpha_composite(im, over)
@@ -83,8 +83,10 @@ def build(spec, out):
         pill(d, mx, my, ln["label"], f)
     d.text((S - 60, S - 60), "EAGLE BED", font=ImageFont.truetype(SERIF, 56), fill=GOLD, anchor="rs")
     if spec.get("note"):
-        d.text((60, S - 60), spec["note"], font=ImageFont.truetype(SANS, 40), fill=INK, anchor="ls",
-               stroke_width=3, stroke_fill=CREAM)
+        nf = ImageFont.truetype(SANS, 38)
+        nw = d.textlength(spec["note"], font=nf)
+        d.rounded_rectangle((50, S - 118, 90 + nw, S - 50), radius=34, fill=INK)
+        d.text((70, S - 84), spec["note"], font=nf, fill=CREAM, anchor="lm")
     im.convert("RGB").save(out, quality=92)
     print("saved", out)
 

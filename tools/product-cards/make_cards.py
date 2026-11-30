@@ -100,7 +100,10 @@ def feature_card(photo, name, tagline, features, out):
     im = band(im, (0, top, S, S), alpha=228)
     d = ImageDraw.Draw(im)
     wordmark(d, 100, 80)
-    d.text((100, 150), name, font=font(FONT_SERIF, 112), fill=CREAM)
+    size = 112
+    while size > 60 and d.textlength(name, font=font(FONT_SERIF, size)) > S - 200:
+        size -= 4
+    d.text((100, 150), name, font=font(FONT_SERIF, size), fill=CREAM)
     if tagline:
         d.text((104, 300), tagline, font=font(FONT_ITALIC, 64), fill=(236, 214, 170))
     d.line([(100, top + 1), (S - 100, top + 1)], fill=GOLD, width=4)
@@ -123,7 +126,10 @@ def promise_card(photo, name, out):
     d = ImageDraw.Draw(im)
     wordmark(d, S // 2, 170, size=70, anchor="mm")
     d.text((S // 2, 290), "The Eagle Bed promise", font=font(FONT_SERIF, 104), fill=CREAM, anchor="mm")
-    d.text((S // 2, 400), name, font=font(FONT_ITALIC, 60), fill=GOLD, anchor="mm")
+    nsz = 60
+    while nsz > 36 and d.textlength(name, font=font(FONT_ITALIC, nsz)) > S - 240:
+        nsz -= 3
+    d.text((S // 2, 400), name, font=font(FONT_ITALIC, nsz), fill=GOLD, anchor="mm")
     y = 560
     for title, sub in PROMISES:
         tick_badge(d, 300, y + 30, r=50)

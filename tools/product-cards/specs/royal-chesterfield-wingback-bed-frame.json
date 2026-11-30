@@ -1,6 +1,22 @@
 {
+ "handle": "royal-chesterfield-wingback-bed-frame",
+ "name": "Royal Chesterfield Wingback Bed",
+ "tagline": "Deep-buttoned 54\" wingback",
+ "type": "Bed Frame",
  "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/254.jpg?v=1787570689",
- "title": "Royal Chesterfield Wingback Bed",
+ "features": [
+  "Deep diamond button tufting",
+  "54\" tall wingback headboard",
+  "Optional ottoman gas-lift storage",
+  "Plush Velvet or Chenille upholstery"
+ ],
+ "sizes": [
+  "Single 3FT",
+  "Small Double 4FT",
+  "Standard Double 4FT6",
+  "King 5FT",
+  "Super King 6FT"
+ ],
  "lines": [
   {
    "from": [
@@ -40,29 +56,5 @@
    "dx": 70,
    "dy": 70
   }
- ],
- "table_title": "Fits a standard UK mattress",
- "table": [
-  [
-   "Single 3ft",
-   "90 x 190 cm"
-  ],
-  [
-   "Small Double 4ft",
-   "120 x 190 cm"
-  ],
-  [
-   "Double 4ft6",
-   "135 x 190 cm"
-  ],
-  [
-   "King 5ft",
-   "150 x 200 cm"
-  ],
-  [
-   "Super King 6ft",
-   "180 x 200 cm"
-  ]
- ],
- "note": "Handmade to order: measurements can vary slightly"
+ ]
 }
