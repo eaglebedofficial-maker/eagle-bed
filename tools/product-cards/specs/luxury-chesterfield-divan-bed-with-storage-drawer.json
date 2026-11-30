@@ -30,6 +30,19 @@
    "label": "WIDTH",
    "dx": 60,
    "dy": 75
+  },
+  {
+   "from": [
+    225,
+    1460
+   ],
+   "to": [
+    225,
+    612
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 75,
+   "dy": 0
   }
  ]
 }

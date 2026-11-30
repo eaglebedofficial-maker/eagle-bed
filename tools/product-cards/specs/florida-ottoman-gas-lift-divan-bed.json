@@ -45,16 +45,14 @@
   },
   {
    "from": [
-    50,
-    1437
+    340,
+    1435
    ],
    "to": [
-    50,
+    340,
     555
    ],
-   "label": "HEADBOARD HEIGHT",
-   "dx": 250,
-   "dy": 250
+   "label": "HEADBOARD HEIGHT"
   }
  ]
 }

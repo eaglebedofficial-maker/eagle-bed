@@ -43,6 +43,18 @@
    "label": "LENGTH",
    "dx": -80,
    "dy": 90
+  },
+  {
+   "from": [
+    75,
+    1330
+   ],
+   "to": [
+    75,
+    480
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 225
   }
  ]
 }
