@@ -1,0 +1,68 @@
+{
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/254.jpg?v=1787570689",
+ "title": "Royal Chesterfield Wingback Bed",
+ "lines": [
+  {
+   "from": [
+    1900,
+    415
+   ],
+   "to": [
+    1900,
+    1235
+   ],
+   "label": "54\" headboard (137 cm)",
+   "dx": -330
+  },
+  {
+   "from": [
+    262,
+    1440
+   ],
+   "to": [
+    985,
+    1665
+   ],
+   "label": "WIDTH",
+   "dx": -40,
+   "dy": 95
+  },
+  {
+   "from": [
+    1010,
+    1660
+   ],
+   "to": [
+    1790,
+    1245
+   ],
+   "label": "LENGTH",
+   "dx": 70,
+   "dy": 70
+  }
+ ],
+ "table_title": "Fits a standard UK mattress",
+ "table": [
+  [
+   "Single 3ft",
+   "90 x 190 cm"
+  ],
+  [
+   "Small Double 4ft",
+   "120 x 190 cm"
+  ],
+  [
+   "Double 4ft6",
+   "135 x 190 cm"
+  ],
+  [
+   "King 5ft",
+   "150 x 200 cm"
+  ],
+  [
+   "Super King 6ft",
+   "180 x 200 cm"
+  ]
+ ],
+ "note": "Handmade to order: measurements can vary slightly"
+}
