@@ -1,0 +1,58 @@
+{
+ "handle": "scalloped-upholstered-kids-bed",
+ "name": "Scalloped Upholstered Kids Bed",
+ "tagline": "Shell-inspired scalloped headboard",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Modify_bed_fabric_color_2K_202608160024_2.jpg?v=1787589752",
+ "features": [
+  "Curved shell-inspired scalloped headboard",
+  "Enclosed side panels, matching footboard",
+  "Solid, sturdy frame",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Kids Single (2FT6)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1610,
+    670
+   ],
+   "to": [
+    1610,
+    1520
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dy": -480
+  },
+  {
+   "from": [
+    70,
+    1250
+   ],
+   "to": [
+    730,
+    1350
+   ],
+   "label": "WIDTH",
+   "dy": -80
+  },
+  {
+   "from": [
+    960,
+    1840
+   ],
+   "to": [
+    1560,
+    1560
+   ],
+   "label": "LENGTH",
+   "dx": 80,
+   "dy": 50
+  }
+ ],
+ "table_pos": "tl"
+}

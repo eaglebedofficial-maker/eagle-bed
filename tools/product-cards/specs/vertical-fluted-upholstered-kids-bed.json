@@ -1,0 +1,58 @@
+{
+ "handle": "vertical-fluted-upholstered-kids-bed",
+ "name": "Fluted Upholstered Kids Bed",
+ "tagline": "Fine vertical fluting, rounded corners",
+ "type": "Kids Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/Modify_bed_fabric_color_2K_202608160024_9.jpg?v=1787589610",
+ "features": [
+  "Fine vertical fluted headboard detailing",
+  "Rounded top corners",
+  "Enclosed side panels, matching footboard",
+  "Comes with a wooden slatted base"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Kids Single (2FT6)"
+ ],
+ "lines": [
+  {
+   "from": [
+    1580,
+    742
+   ],
+   "to": [
+    1580,
+    1520
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dy": -450
+  },
+  {
+   "from": [
+    70,
+    1250
+   ],
+   "to": [
+    730,
+    1350
+   ],
+   "label": "WIDTH",
+   "dy": -80
+  },
+  {
+   "from": [
+    960,
+    1840
+   ],
+   "to": [
+    1560,
+    1560
+   ],
+   "label": "LENGTH",
+   "dx": 80,
+   "dy": 50
+  }
+ ],
+ "table_pos": "tl"
+}

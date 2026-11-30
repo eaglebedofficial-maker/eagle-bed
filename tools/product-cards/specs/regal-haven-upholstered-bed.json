@@ -20,15 +20,14 @@
  "lines": [
   {
    "from": [
-    40,
+    290,
     608
    ],
    "to": [
-    40,
+    290,
     1370
    ],
-   "label": "HEADBOARD HEIGHT",
-   "dx": 280
+   "label": "HEADBOARD HEIGHT"
   },
   {
    "from": [
@@ -45,16 +44,17 @@
   },
   {
    "from": [
-    300,
-    1380
+    340,
+    1430
    ],
    "to": [
-    800,
-    1790
+    820,
+    1800
    ],
    "label": "LENGTH",
    "dx": -110,
    "dy": 30
   }
- ]
+ ],
+ "table_pos": "tr"
 }

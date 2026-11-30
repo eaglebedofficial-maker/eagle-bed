@@ -1,0 +1,48 @@
+{
+ "handle": "windermere-velvet-sleigh-ottoman-bed",
+ "name": "Windermere Velvet Sleigh Ottoman Bed",
+ "tagline": "Deep-buttoned velvet sleigh bed",
+ "type": "Ottoman Bed",
+ "photo": "https://cdn.shopify.com/s/files/1/1021/5410/9259/files/0016-1255896551943105524.jpg?v=1791311765",
+ "features": [
+  "Scrolled, deep-buttoned sleigh headboard",
+  "Matching curved footboard",
+  "Gas-lift storage under the whole mattress",
+  "Fully upholstered in plush velvet"
+ ],
+ "sizes": [
+  "Single (3FT)",
+  "Small Double (4FT)",
+  "Standard Double (4FT6)",
+  "King (5FT)",
+  "Super-King (6FT)"
+ ],
+ "lines": [
+  {
+   "from": [
+    60,
+    388
+   ],
+   "to": [
+    60,
+    1430
+   ],
+   "label": "HEADBOARD HEIGHT",
+   "dx": 250
+  },
+  {
+   "from": [
+    1030,
+    1975
+   ],
+   "to": [
+    1960,
+    1560
+   ],
+   "label": "WIDTH",
+   "dx": -60,
+   "dy": -60
+  }
+ ],
+ "table_pos": "tr"
+}
