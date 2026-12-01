@@ -19,3 +19,8 @@
 ## 2026-11-30 (daily autopilot, Monday)
 - HQ post 2026-12-04_1300 caption: "hotel-style look" -> "statement look" (banned word).
 - Ads review (read-only; OpenRush cannot write to Google Ads): 24-30 Nov PMax £296.90, 478 clicks, 1 conv (£510.97, ROAS 1.72). About £40 went on other retailers' brand names: topnotch furnishers, comfy deluxe ltd, everestbeds, audreamy, william taylor beds, atlanta beds, hale & hale beds, slumbre uk ltd, al sultan furnishing reviews, ayzlan, darsons bed shop, bay beds, wolsey bed frame. PREPARED: add these as account-level negative keywords (owner adds in Google Ads, or approves a tool that can write).
+
+## 2026-12-01 (daily autopilot)
+- Removed Black Friday <p class="eb-seasonal"> paragraph from /collections/ottoman-beds (682711056715) and /collections/small-double-beds (707621945675); rest of each description unchanged (verified live). Backups of the pre-change text: ops/backups/2026-12-01_collection_*_description.html (the ottoman one had been edited by HQ since 13 Nov: assembly prices, links to the new single/double ottoman collections).
+- Seen (not our change): sale prices already restored (e.g. Arizona £383.99, no compare-at). New collections single-ottoman-beds and double-ottoman-beds exist (created 1 Dec 03:28 UTC by HQ/owner).
+- New-year article (Article 1005561250123) scheduled to publish 1 Dec 09:00 UTC; not live at 07:50 UTC - link additions moved to 2 Dec.

@@ -21,7 +21,7 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - Google review link for customers.
 - Black Friday: is there a real offer to state? Christmas: last order date for delivery before Christmas? (asked 4 Nov)
 
-- PREPARED (26 Nov): new collections /collections/double-ottoman-beds (27,100 searches/mo) and /collections/single-ottoman-beds (22,200) built like small-double-ottoman-beds; waiting for owner yes.
+- DONE by owner/HQ 1 Dec (was PREPARED 26 Nov): new collections /collections/double-ottoman-beds (27,100 searches/mo) and /collections/single-ottoman-beds (22,200) built like small-double-ottoman-beds; waiting for owner yes.
 - PREPARED (30 Nov): Google Ads negative keywords for 13 competitor brand terms (list in CHANGELOG 30 Nov) - owner adds in Google Ads.
 
 ## AUTOPILOT SCHEDULE (do when due, mark DONE here)
@@ -35,7 +35,8 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - DONE 24 Nov: ottoman guide /blogs/news/how-do-ottoman-beds-work has 352 impressions at position 6.6 but 1 click (CTR 0.3%) — rewrite its SEO title + meta description only (facts only, back up first, log in CHANGELOG); measure on 8 Dec.
 - DONE 26 Nov: Search Console review of ottoman size collections (29 Oct-25 Nov): small-double-ottoman-beds 393 impr, 0 clicks, pos 46.2; king-size-ottoman-beds 3 impr, pos 13.3. Some traction but weak, so double + single ottoman collections moved to PREPARED (new published pages need owner yes). Re-check 10 Dec.
 - 10 Dec: re-check small-double/king-size ottoman collection impressions and position.
-- 1 Dec: Black Friday 10% sale ends 30 Nov (compare-at prices set 23 Nov, not by autopilot) - remind owner to restore prices; never change prices ourselves. Remove Black Friday eb-seasonal paragraph from ottoman-beds + small-double-beds. Verify new-year article went live; add one link from /collections/ottoman-beds and the ottoman guide. Next HQ order from roadmap (Dec–Jan wave).
+- DONE 1 Dec: Black Friday paragraphs removed from ottoman-beds + small-double-beds; sale prices already restored by owner. New-year article publishes 1 Dec 09:00 UTC.
+- 2 Dec: verify new-year article (new-year-bedroom-upgrade-ottoman-bed) is live; add one link to it from /collections/ottoman-beds and from /blogs/news/how-do-ottoman-beds-work (back up first).
 - 15 Dec: Feb collection/guide prep (R23).
 - 20 Jan 2027: optional Valentine's refresh on /collections/headboards and /collections/upholstered-beds.
 - 2 Dec: /collections/small-double-beds SEO title + meta to target 'small double bed size' / 'size of small double bed' (58+18 impr/wk, pos 17 and 12.7, 0 clicks): lead with '4ft, 120 x 190 cm'. Back up first, facts only. Measure 16 Dec.
