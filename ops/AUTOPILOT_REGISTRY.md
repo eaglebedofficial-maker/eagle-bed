@@ -36,10 +36,11 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - DONE 26 Nov: Search Console review of ottoman size collections (29 Oct-25 Nov): small-double-ottoman-beds 393 impr, 0 clicks, pos 46.2; king-size-ottoman-beds 3 impr, pos 13.3. Some traction but weak, so double + single ottoman collections moved to PREPARED (new published pages need owner yes). Re-check 10 Dec.
 - 10 Dec: re-check small-double/king-size ottoman collection impressions and position.
 - DONE 1 Dec: Black Friday paragraphs removed from ottoman-beds + small-double-beds; sale prices already restored by owner. New-year article publishes 1 Dec 09:00 UTC.
-- 2 Dec: verify new-year article (new-year-bedroom-upgrade-ottoman-bed) is live; add one link to it from /collections/ottoman-beds and from /blogs/news/how-do-ottoman-beds-work (back up first).
+- DONE 2 Dec: new-year article verified live; link added from /collections/ottoman-beds.
+- 3 Dec: add one link to the new-year article in the 'Related guides' list of /blogs/news/how-do-ottoman-beds-work (back up body first).
 - 15 Dec: Feb collection/guide prep (R23).
 - 20 Jan 2027: optional Valentine's refresh on /collections/headboards and /collections/upholstered-beds.
-- 2 Dec: /collections/small-double-beds SEO title + meta to target 'small double bed size' / 'size of small double bed' (58+18 impr/wk, pos 17 and 12.7, 0 clicks): lead with '4ft, 120 x 190 cm'. Back up first, facts only. Measure 16 Dec.
+- DONE 2 Dec: /collections/small-double-beds SEO title + meta to target 'small double bed size' / 'size of small double bed' (58+18 impr/wk, pos 17 and 12.7, 0 clicks): lead with '4ft, 120 x 190 cm'. Back up first, facts only. Measure 16 Dec.
 - 8 Dec: measure ottoman guide title/meta change (baseline 27 Oct-23 Nov: 7 clicks, 1,487 impr, CTR 0.47%, pos 7.1).
 - 1 Mar 2027: Easter line on /collections/small-double-beds only with a real offer.
 - 1 Jul / 1 Aug 2027: student bed volumes; student/first-home paragraph on /collections/small-double-beds and /pages/single-beds-3ft-uk.

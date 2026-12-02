@@ -24,3 +24,8 @@
 - Removed Black Friday <p class="eb-seasonal"> paragraph from /collections/ottoman-beds (682711056715) and /collections/small-double-beds (707621945675); rest of each description unchanged (verified live). Backups of the pre-change text: ops/backups/2026-12-01_collection_*_description.html (the ottoman one had been edited by HQ since 13 Nov: assembly prices, links to the new single/double ottoman collections).
 - Seen (not our change): sale prices already restored (e.g. Arizona £383.99, no compare-at). New collections single-ottoman-beds and double-ottoman-beds exist (created 1 Dec 03:28 UTC by HQ/owner).
 - New-year article (Article 1005561250123) scheduled to publish 1 Dec 09:00 UTC; not live at 07:50 UTC - link additions moved to 2 Dec.
+
+## 2026-12-02 (daily autopilot)
+- New-year article live (published 1 Dec 09:00 UTC): /blogs/news/new-year-bedroom-upgrade-ottoman-bed.
+- /collections/ottoman-beds: added link to the new-year article at the end of the "Read our guides" line; nothing else changed. Backup: ops/backups/2026-12-02_collection_ottoman-beds_description.html.
+- /collections/small-double-beds SEO title "Small Double Beds (4ft) | Handmade in UK | Eagle Bed" -> "Small Double Beds (4ft, 120 x 190 cm) | Handmade | Eagle Bed"; meta now opens "What size is a small double bed? 4ft wide, taking a 120 x 190 cm mattress." Backup: ops/backups/2026-12-02_collection_small-double-beds_seo.json. Measure 16 Dec.
