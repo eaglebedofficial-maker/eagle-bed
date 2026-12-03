@@ -18,6 +18,6 @@ STEPS
    - last line: "Reply STOP and we won't contact you again."
    NEVER: discount %, best, leading, awards, hotel supplier, hotel-grade, medical/orthopaedic claims, fire-safety claims, sleep trial, 0% or interest-free.
 6. If Gmail errors twice or mentions a sending limit, STOP and report the exact error.
-7. Files ONLY under the folder named in YOUR SLICE. Log every sent email in ONE ArtifactData "batch" (op "set", collection "leads", doc_id "tb-<slug-name-town>", no if_version since new; pick another slug if one exists). Fields: name, type, area, why, contact "<email> (source: <url>)", fit, message (full subject + body), status "contacted", emailedAt (ms now), at, source "Email Marketing 2026-11-18".
+7. Files ONLY under the folder named in YOUR SLICE. Log every sent email in ONE ArtifactData "batch" (op "set", collection "leads", doc_id "tb-<slug-name-town>", no if_version since new; pick another slug if one exists). Fields: name, type, area, why, contact "<email> (source: <url>)", fit, message (full subject + body), status "contacted", emailedAt (ms now), at, source as given in YOUR SLICE (e.g. "Email Marketing <today YYYY-MM-DD>").
 8. Final reply: count sent and a list "Business, town, email", plus any errors. Keep it under 300 words.
 9. Every email ends with the privacy line: "We found your business email on your website. Eagle Bed is a trading name of ABBAS TRADE LTD (16410472). We hold your business contact details only to offer trade prices; reply STOP and we will not contact you again."
