@@ -29,3 +29,6 @@
 - New-year article live (published 1 Dec 09:00 UTC): /blogs/news/new-year-bedroom-upgrade-ottoman-bed.
 - /collections/ottoman-beds: added link to the new-year article at the end of the "Read our guides" line; nothing else changed. Backup: ops/backups/2026-12-02_collection_ottoman-beds_description.html.
 - /collections/small-double-beds SEO title "Small Double Beds (4ft) | Handmade in UK | Eagle Bed" -> "Small Double Beds (4ft, 120 x 190 cm) | Handmade | Eagle Bed"; meta now opens "What size is a small double bed? 4ft wide, taking a 120 x 190 cm mattress." Backup: ops/backups/2026-12-02_collection_small-double-beds_seo.json. Measure 16 Dec.
+
+## 2026-12-03 (daily autopilot)
+- /blogs/news/how-do-ottoman-beds-work (Article 1003914953035): added a 4th "Related guides" item linking to /blogs/news/new-year-bedroom-upgrade-ottoman-bed; nothing else changed. Backup: ops/backups/2026-12-03_article_how-do-ottoman-beds-work_body.html.

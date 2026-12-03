@@ -37,7 +37,7 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - 10 Dec: re-check small-double/king-size ottoman collection impressions and position.
 - DONE 1 Dec: Black Friday paragraphs removed from ottoman-beds + small-double-beds; sale prices already restored by owner. New-year article publishes 1 Dec 09:00 UTC.
 - DONE 2 Dec: new-year article verified live; link added from /collections/ottoman-beds.
-- 3 Dec: add one link to the new-year article in the 'Related guides' list of /blogs/news/how-do-ottoman-beds-work (back up body first).
+- DONE 3 Dec: add one link to the new-year article in the 'Related guides' list of /blogs/news/how-do-ottoman-beds-work (back up body first).
 - 15 Dec: Feb collection/guide prep (R23).
 - 20 Jan 2027: optional Valentine's refresh on /collections/headboards and /collections/upholstered-beds.
 - DONE 2 Dec: /collections/small-double-beds SEO title + meta to target 'small double bed size' / 'size of small double bed' (58+18 impr/wk, pos 17 and 12.7, 0 clicks): lead with '4ft, 120 x 190 cm'. Back up first, facts only. Measure 16 Dec.
