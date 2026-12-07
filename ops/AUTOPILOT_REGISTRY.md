@@ -15,7 +15,7 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - 27 Oct–4 Nov: HQ v16–v18 (agents, switches, photo Video Maker with phone photos); social posts planned to 21 Nov.
 
 ## PREPARED (waiting for owner yes)
-- 7 Dec: PUBLISH live theme 214278144331 so the Black Friday bar fix shows (committed, needs theme_publish).
+- DONE 7 Dec: live theme 214278144331 published by owner yes (Black Friday bar fix live).
 - 7 Dec: review push (0 reviews on site vs rivals 300-6,000): owner sends Judge.me review request to all 37 past customers + auto request 7 days after delivery.
 - 7 Dec: product cards and default variant show Double (4ft6) price instead of Single.
 - 7 Dec: WhatsApp chat button + first-order email signup popup.
