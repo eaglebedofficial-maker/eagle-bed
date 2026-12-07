@@ -1,0 +1,7 @@
+Backup before PMax product restriction, 7 Dec 2026 (owner approved).
+Customer 1980382450, asset group 6746837045.
+OLD listing group tree: one root node only
+  customers/1980382450/assetGroupListingGroupFilters/6746837045~15361538374  type UNIT_INCLUDED  listingSource SHOPPING
+  (= "advertise every product in the feed")
+To ROLL BACK: remove all filters of asset group 6746837045, then create one root
+  {"assetGroup":"customers/1980382450/assetGroups/6746837045","type":"UNIT_INCLUDED","listingSource":"SHOPPING"}

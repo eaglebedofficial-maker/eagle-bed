@@ -50,3 +50,12 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
 - HQ memory/growth-2026-12-07 written with the findings for the agents.
 - Strategy doc 'Eagle Bed Sales Strategy — Dec 2026 to Feb 2027': https://claude.ai/artifact/7UCUqVvix5ZCmv1qjiCrEw (funnel, Ads product waste, Meta history, SEO/AI, January plan, 6 owner decisions).
 - Findings: UK basket->checkout 23%, checkout->paid 23%; Shopping spend on Single/kids-single listings ~£417/90d for 2 sales; Meta account 'Eagle bed' £10,040 lifetime, 0 purchases (2025 Legend Beds wrong objectives); EAGLE10 expired 23 Nov after 28 uses.
+
+## 7 Dec 2026: Performance Max limited to the proven beds (owner approved)
+- Asset group 6746837045: the "all products" rule was replaced. The campaign now shows only these 7 beds in
+  Small Double, Double, King and Super King (59 listings, list in ops/growth/pmax-included-items-2026-12-07.txt):
+  Ottoman Gas Lift Divan Base, Side Lift Ottoman, Royal Chesterfield (Button-Tufted), Cloud Teddy Bouclé,
+  Savoy Channel, Curved Wingback, Cambridge Storage. Everything else, including Singles, is excluded.
+- Small Double was kept on purpose: it is the best-selling size (Side Lift Small Double sold 6 times since Aug).
+- Budget not changed (£25/day). Backup and how to undo it: ops/backups/2026-12-07_pmax_listing_groups.txt
+- Review on 21 Dec together with the negative keywords.
