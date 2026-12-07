@@ -68,3 +68,11 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
   e.g. "Fri 11 – Mon 14 Dec") in the order summary and the mobile checkout bar. Free returns and Klarna/Clearpay
   lines were already in the basket.
 - Waiting for the owner to check and say "publish".
+
+## 7 Dec 2026 (evening): Christmas coupon, budget, search themes
+- Shopify discount CHRISTMAS26 (gid://shopify/DiscountCodeNode/2295289676107): 10% off all items, 7 Dec – 25 Dec 23:59, combines with shipping only. Owner approved 10%.
+- Live theme 214278144331 `sections/header-group.json`: new first announcement slide "Christmas offer: 10% off everything with code CHRISTMAS26 · Ends 25 Dec" (links /discount/CHRISTMAS26). Rollback: delete block `announcement_xmas`. Also added on theme copy 214723232075.
+- Google Ads 1980382450: promotion asset 446768816233 (CHRISTMAS26, 7–25 Dec) linked to PMax 24218981435.
+- PMax budget campaignBudgets/15854162607 £25 → £30/day (owner allows up to £40).
+- PMax search themes: 18 removed, 15 added. Backup: ops/backups/2026-12-07_pmax_search_themes.txt.
+- Sleep & Bed account read only (no changes).

@@ -54,3 +54,6 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - PREPARED 7 Dec: theme copy "Eagle Bed – basket & Double price (DRAFT 7 Dec)" (214723232075). Cards show the Double price,
   and the basket shows an estimated delivery window. Preview: https://0whctf-mu.myshopify.com/collections/all?preview_theme_id=214723232075
   Owner must check it and say "publish" (publishing the copy replaces the live theme, so publish soon or re-copy any later live edits).
+
+- SCHEDULED 26 Dec 2026 00:05 UK: swap bar CHRISTMAS26 → January sale; back up prices then apply 10% sale prices (compare-at = normal); PMax budget £40/day.
+- SCHEDULED 1 Feb 2027: restore prices from backup, restore bar, PMax budget back to £30/day.
