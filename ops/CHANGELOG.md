@@ -76,3 +76,9 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
 - PMax budget campaignBudgets/15854162607 £25 → £30/day (owner allows up to £40).
 - PMax search themes: 18 removed, 15 added. Backup: ops/backups/2026-12-07_pmax_search_themes.txt.
 - Sleep & Bed account read only (no changes).
+
+## 7 Dec 2026 (night): beds where we are cheaper added to ads; basket fix live
+- PMax asset group 6746837045: added 12 items (Small Double to Super King) for Windsor Chesterfield, Eagle Royal Chesterfield Wingback, Grand Extra-Tall. On these three beds Eagle Bed is cheaper than or level with Sleep & Beds. List: ops/growth/pmax-added-items-2026-12-07b.txt. Rollback: remove those 12 filters (6746837045~15672484209…15682554680).
+- Theme 214723232075 PUBLISHED (owner said "go ahead, solve everything"). Before publishing, checked the copy against live 214278144331: only snippets/eb3d-card.liquid and sections/eb3d-cart.liquid differ; assets and the other files are identical. Rollback: republish 214278144331.
+- Checked tracking: Google Ads "Google Shopping App Purchase" recorded every Shopify order that came from Google cpc in Nov (#1031, #1032, #1040, #1042, #1046). Tracking works.
+- Price check vs Sleep & Beds: ops/growth/price-parity-vs-sleepandbeds-2026-12-07.md (Eagle Bed about 30% higher on shared beds; not changed, owner decision).
