@@ -14,8 +14,9 @@ async function fetchJSON(url, body, signal) {
 }
 
 export async function initAI() {
-  // 1) Local server?
-  try {
+  // 1) Local server? (not probed inside the claude.ai artifact viewer)
+  const inArtifact = typeof window !== 'undefined' && !!window.claude?.use;
+  if (!inArtifact) try {
     const ctl = new AbortController();
     const t = setTimeout(() => ctl.abort(), 2500);
     const h = await fetchJSON('/api/health', undefined, ctl.signal);

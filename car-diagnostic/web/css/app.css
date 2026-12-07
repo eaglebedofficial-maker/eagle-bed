@@ -5,6 +5,7 @@ PICTURE: the working tool itself; the confidence gauge and the coloured safety l
 COLOUR and TYPE: graphite night palette in every theme; tell-tale red/amber/green/blue only for meaning; Barlow Condensed (gauge lettering) + Barlow.
 LAYOUT: profile left, workspace centre, result right; stacks to workspace, result, profile below 1100px.
 */
+[hidden]{display:none!important}
 :root{color-scheme:dark;
   --bg:#0d0f11;--panel:#14171b;--panel2:#1a1e23;--line:#252a31;--line2:#323943;
   --ink:#ecebe6;--mute:#9aa3ad;--dim:#6f7883;
