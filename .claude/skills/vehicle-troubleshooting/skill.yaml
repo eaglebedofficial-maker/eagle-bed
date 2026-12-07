@@ -1,0 +1,16 @@
+# Machine-readable skill definition for agent frameworks.
+# Schema documented in docs/skill-authoring-guide.md
+schema_version: 1
+name: vehicle-troubleshooting
+title: "Vehicle Troubleshooting"
+summary: >-
+  Symptom-first differential diagnosis for noises, vibrations, smells, leaks, warning lights, and drivability problems.
+claude_ai_description: "Symptom-first diagnosis for noises, vibrations, smells, leaks, warning lights and drivability problems. Use when something is wrong with a vehicle but there is no trouble code or known cause yet."
+audience: "All drivers, technicians wanting a structured second opinion"
+tags: [symptoms, noise, vibration, leaks, diagnosis]
+languages:
+  en: README.md
+  ja: README.ja.md
+  es: README.es.md
+related: [obd2-diagnostic-assistant, mechanic-assistant, motorcycle-mechanic, service-intake-assistant]
+safety_notes: "Verify all safety-critical specifications against factory documentation. See docs/safety-disclaimer.md."
