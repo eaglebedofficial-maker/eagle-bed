@@ -131,6 +131,9 @@ await step('Civic ABS scenario: full workflow with safeguards', async () => {
   const t = await resultText();
   for (const s of ['Safety', 'Diagnosis', 'Confidence', 'Evidence', 'Possible causes', 'Tests', 'Repair', 'Parts', 'Cost', 'Sources']) assert.match(t, new RegExp(s, 'i'), s);
   assert.match(t, /Price requires local parts\/labour verification/);
+  assert.match(t, /Most likely fix/); assert.match(t, /Choose this when/);
+  assert.equal(await page.locator('#resultBody .sol').count(), 3, 'three ranked solutions');
+  assert.match(t, /Manufacturer information/); assert.doesNotMatch(t, /invented bulletin/, 'unsourced bulletin removed');
   assert.match(t, /CAUTION|DO NOT DRIVE/, 'safety raised above the fixture SAFE for ABS');
   assert.match(t, /Capped from 92%/, "confidence governor");
   assert.doesNotMatch(t, /\bS99\b/, 'fabricated source removed');

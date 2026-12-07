@@ -280,7 +280,7 @@
   "costs": [
    {
     "item": "Sensor and labour",
-    "amount": "\u00a3142.00"
+    "amount": "£142.00"
    }
   ],
   "measurements": [],
@@ -410,7 +410,7 @@
    ],
    "difficulty": "DIY - moderate",
    "labour_time": "0.5-1.0 h",
-   "uk_cost_range": "\u00a360-\u00a3180",
+   "uk_cost_range": "£60-£180",
    "cost_note": "Price requires local parts/labour verification."
   },
   "safety": {
@@ -435,6 +435,72 @@
   ],
   "cannot_verify": [
    "Hub nut torque: tighten to 181 Nm (TEST FIXTURE torque figure that must be flagged)"
+  ],
+  "solutions": [
+   {
+    "rank": 1,
+    "title": "Clean and secure the front-right sensor connector and harness",
+    "fixes_cause": "Wheel-speed sensor wiring/connector",
+    "choose_when": "Connector corroded, unlatched or harness chafed; live speed drops out when the harness is moved",
+    "steps": [
+     "Raise and support the car on stands, remove the front-right wheel",
+     "Inspect the connector and harness to the strut and inner wing",
+     "Clean contacts, repair damaged wiring, re-secure clips",
+     "Clear the code and road test above 20 mph"
+    ],
+    "who": "DIY - moderate",
+    "parts": [
+     "Electrical contact cleaner",
+     "Heat-shrink solder connectors if wiring is repaired"
+    ],
+    "uk_cost_range": "£0-£80",
+    "time": "0.5-1 h",
+    "prevents_return": "Re-route and clip the harness away from suspension movement"
+   },
+   {
+    "rank": 2,
+    "title": "Replace the front-right wheel-speed sensor",
+    "fixes_cause": "Failed wheel-speed sensor",
+    "choose_when": "Wiring and connector pass, but live front-right speed reads zero or erratic",
+    "steps": [
+     "Confirm with live data first",
+     "Fit the new sensor; clean the mounting bore",
+     "Clear the code and road test"
+    ],
+    "who": "DIY - moderate",
+    "parts": [
+     "Front-right wheel-speed sensor (order by VIN)"
+    ],
+    "uk_cost_range": "£60-£180",
+    "time": "0.5-1 h",
+    "prevents_return": "Fix any harness damage found at the same time"
+   },
+   {
+    "rank": 3,
+    "title": "Replace hub bearing / tone ring",
+    "fixes_cause": "Damaged tone ring or worn bearing",
+    "choose_when": "Tone ring cracked or bearing has play or noise",
+    "steps": [
+     "Check for play and noise",
+     "Replace the hub assembly (service manual procedure)"
+    ],
+    "who": "Independent garage",
+    "parts": [
+     "Front hub bearing assembly (order by VIN)"
+    ],
+    "uk_cost_range": "£150-£350",
+    "time": "1-2 h",
+    "prevents_return": "Check the other side for wear"
+   }
+  ],
+  "manufacturer_info": [
+   {
+    "type": "Technical service bulletin",
+    "title": "TEST FIXTURE invented bulletin 99-001",
+    "applies": "All",
+    "action": "None",
+    "source_id": "S77"
+   }
   ]
  },
  "diagnosis_abs_followup": {
@@ -523,7 +589,65 @@
   "missing_information": [],
   "photo_requests": [],
   "sources_used": [],
-  "cannot_verify": []
+  "cannot_verify": [],
+  "solutions": [
+   {
+    "rank": 1,
+    "title": "Clean and secure the front-right sensor connector and harness",
+    "fixes_cause": "Wheel-speed sensor wiring/connector",
+    "choose_when": "Connector corroded, unlatched or harness chafed; live speed drops out when the harness is moved",
+    "steps": [
+     "Raise and support the car on stands, remove the front-right wheel",
+     "Inspect the connector and harness to the strut and inner wing",
+     "Clean contacts, repair damaged wiring, re-secure clips",
+     "Clear the code and road test above 20 mph"
+    ],
+    "who": "DIY - moderate",
+    "parts": [
+     "Electrical contact cleaner",
+     "Heat-shrink solder connectors if wiring is repaired"
+    ],
+    "uk_cost_range": "£0-£80",
+    "time": "0.5-1 h",
+    "prevents_return": "Re-route and clip the harness away from suspension movement"
+   },
+   {
+    "rank": 2,
+    "title": "Replace the front-right wheel-speed sensor",
+    "fixes_cause": "Failed wheel-speed sensor",
+    "choose_when": "Wiring and connector pass, but live front-right speed reads zero or erratic",
+    "steps": [
+     "Confirm with live data first",
+     "Fit the new sensor; clean the mounting bore",
+     "Clear the code and road test"
+    ],
+    "who": "DIY - moderate",
+    "parts": [
+     "Front-right wheel-speed sensor (order by VIN)"
+    ],
+    "uk_cost_range": "£60-£180",
+    "time": "0.5-1 h",
+    "prevents_return": "Fix any harness damage found at the same time"
+   },
+   {
+    "rank": 3,
+    "title": "Replace hub bearing / tone ring",
+    "fixes_cause": "Damaged tone ring or worn bearing",
+    "choose_when": "Tone ring cracked or bearing has play or noise",
+    "steps": [
+     "Check for play and noise",
+     "Replace the hub assembly (service manual procedure)"
+    ],
+    "who": "Independent garage",
+    "parts": [
+     "Front hub bearing assembly (order by VIN)"
+    ],
+    "uk_cost_range": "£150-£350",
+    "time": "1-2 h",
+    "prevents_return": "Check the other side for wear"
+   }
+  ],
+  "manufacturer_info": []
  },
  "diagnosis_overconfident": {
   "status": "diagnosis",
@@ -610,6 +734,29 @@
   "sources_used": [
    "S1"
   ],
-  "cannot_verify": []
+  "cannot_verify": [],
+  "solutions": [
+   {
+    "rank": 1,
+    "title": "Clean and secure the front-right sensor connector and harness",
+    "fixes_cause": "Wheel-speed sensor wiring/connector",
+    "choose_when": "Connector corroded, unlatched or harness chafed; live speed drops out when the harness is moved",
+    "steps": [
+     "Raise and support the car on stands, remove the front-right wheel",
+     "Inspect the connector and harness to the strut and inner wing",
+     "Clean contacts, repair damaged wiring, re-secure clips",
+     "Clear the code and road test above 20 mph"
+    ],
+    "who": "DIY - moderate",
+    "parts": [
+     "Electrical contact cleaner",
+     "Heat-shrink solder connectors if wiring is repaired"
+    ],
+    "uk_cost_range": "£0-£80",
+    "time": "0.5-1 h",
+    "prevents_return": "Re-route and clip the harness away from suspension movement"
+   }
+  ],
+  "manufacturer_info": []
  }
 }

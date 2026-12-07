@@ -63,6 +63,15 @@ export const DIAGNOSIS_SCHEMA = obj({
     difficulty: en('DIY - easy', 'DIY - moderate', 'Advanced DIY', 'Professional only', 'Unknown'),
     labour_time: str, uk_cost_range: str, cost_note: str,
   }),
+  solutions: arr(obj({
+    rank: int, title: str, fixes_cause: str, choose_when: str, steps: strs,
+    who: en('DIY - easy', 'DIY - moderate', 'Advanced DIY', 'Independent garage', 'Main dealer / specialist', 'Unknown'),
+    parts: strs, uk_cost_range: str, time: str, prevents_return: str,
+  })),
+  manufacturer_info: arr(obj({
+    type: en('Recall', 'Technical service bulletin', 'Software update', 'Warranty extension', 'Service procedure', 'Known issue'),
+    title: str, applies: str, action: str, source_id: str,
+  })),
   safety: obj({ level: en('SAFE', 'CAUTION', 'DO NOT DRIVE', 'EMERGENCY'), reason: str, precautions: strs }),
   urgency: str,
   confidence: obj({ percent: int, level: en('HIGH', 'MEDIUM', 'LOW'), reasons: strs, limiting_factors: strs }),

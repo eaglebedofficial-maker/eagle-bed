@@ -260,3 +260,15 @@ test('confidence is capped at 80% until a test or measurement confirms the cause
   assert.equal(E.hasMeasurement({ symptoms: 'sensor reads 0.4 V at idle', history: [] }), true);
   assert.equal(E.hasMeasurement({ symptoms: 'light on after pothole', history: [] }), false);
 });
+
+test('solutions are ranked and manufacturer items without a consulted source are removed', async () => {
+  const c = E.newCase();
+  Object.assign(c.profile, { make: 'Honda', model: 'Civic', year: '2018', market: 'UK' });
+  c.symptoms = 'ABS and VSA lights on after a pothole';
+  c.manualDtcs = ['C0035'];
+  const r = await E.run(c, { ai: replayAI() });
+  assert.ok(r.solutions.length >= 2);
+  assert.equal(r.solutions[0].rank, 1);
+  assert.deepEqual(r.manufacturer_info, []);
+  assert.ok(r.flags.some((f) => /manufacturer item/.test(f)));
+});

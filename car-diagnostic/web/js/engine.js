@@ -375,8 +375,14 @@ export async function run(c, { ai, onStage = () => {}, onUpdate = () => {}, foll
   const flags = auditText(ai1, inputText);
   if (dropped.length) flags.push(`Removed ${dropped.length} citation(s) that did not match a consulted source.`);
   const showPercents = objective > 0 && (ai1.causes || []).some((x) => Number.isFinite(x.percent));
+  // Manufacturer information must trace to a consulted source that could hold it (not a skill or the DTC lists).
+  const mfrOK = new Set(reg.list.filter((s) => !['skill', 'database'].includes(s.kind)).map((s) => s.id));
+  const mfr = (ai1.manufacturer_info || []).filter((m) => mfrOK.has(m.source_id));
+  const mfrDropped = (ai1.manufacturer_info || []).length - mfr.length;
+  if (mfrDropped) flags.push(`Removed ${mfrDropped} manufacturer item(s) (recall, bulletin or update) that did not come from a consulted source.`);
+  const solutions = [...(ai1.solutions || [])].sort((a, b) => (a.rank || 99) - (b.rank || 99));
   const result = {
-    ...base, ...ai1,
+    ...base, ...ai1, solutions, manufacturer_info: mfr,
     status: ai1.status,
     conflicts: [...new Set([...conflicts, ...(ai1.conflicts || [])])],
     safety, confidence: conf, showPercents, flags,

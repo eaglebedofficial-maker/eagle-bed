@@ -327,8 +327,21 @@ import { esc, fmtBytes, loadData, todayISO } from './util.js';
   }
   const sec = (title, lamp, body) => `<section class="rsec"><h3><i class="lamp ${lamp}"></i>${esc(title)}</h3>${body}</section>`;
 
+  function hero(r) {
+    const s = r.safety, cf = r.confidence, top = (r.solutions || [])[0];
+    const gated = r.status === 'needs_more_evidence' && !r.likely_issue;
+    return `<div class="hero ${lvlClass(s.level)}">
+      <div class="hero-top"><span class="sbadge">${esc(s.level)}</span>${r.urgency ? `<span class="muted small">${esc(r.urgency)}</span>` : ''}</div>
+      <p class="hero-issue">${esc(gated ? 'More evidence needed before a diagnosis' : r.likely_issue || 'No diagnosis yet')}</p>
+      <div class="hero-row">
+        <div class="hero-g">${gated ? '<span class="nr">Not rated</span>' : gauge(cf.percent, cf.level)}<span class="muted small">Confidence</span></div>
+        ${top ? `<div class="hero-fix"><span class="muted small">Best first fix</span><strong>${esc(top.title)}</strong><span class="small">${esc(top.who)} · ${esc(top.uk_cost_range || 'cost not estimated')}</span></div>`
+          : `<div class="hero-fix"><span class="muted small">Next step</span><strong>${esc(gated ? 'Add the evidence listed below' : 'Run the tests below')}</strong></div>`}
+      </div></div>`;
+  }
+
   function renderResult(r) {
-    const h = [];
+    const h = [hero(r)];
     const s = r.safety;
     h.push(sec('Safety', s.level === 'SAFE' ? 'ok' : s.level === 'CAUTION' ? 'warn' : 'bad', `<div class="safety ${lvlClass(s.level)}"><span class="big">${esc(s.level)}</span><span class="muted small">${s.raisedBySafetyEngine ? `Raised from ${esc(s.aiLevel)} by the safety rules` : ''}</span><p>${esc(s.reason)}</p>${s.precautions?.length ? `<ul>${s.precautions.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}${r.urgency ? `<p><strong>Urgency:</strong> ${esc(r.urgency)}</p>` : ''}</div>`));
 
@@ -348,7 +361,7 @@ import { esc, fmtBytes, loadData, todayISO } from './util.js';
     if (r.status === 'needs_more_evidence' && !r.likely_issue) {
       const v = r.vehicle || {};
       h.push(sec('Confidence', 'bad', `<p><strong>Not rated.</strong> A confidence figure would be invented until there is evidence to weigh.</p><p class="small"><span class="tag-s ${sClass(v.status)}">${esc(v.status || 'UNKNOWN')}</span> Vehicle: ${esc([v.year, v.make, v.model].filter(Boolean).join(' ') || 'not identified')}</p>`));
-    } else h.push(sec('Confidence', cf.level === 'HIGH' ? 'ok' : cf.level === 'MEDIUM' ? 'warn' : 'bad', `<div class="gauge">${gauge(cf.percent, cf.level)}<div><strong>Level: ${esc(cf.level)}</strong>
+    } else h.push(sec('Confidence', cf.level === 'HIGH' ? 'ok' : cf.level === 'MEDIUM' ? 'warn' : 'bad', `<div class="gauge"><span class="pct c-${esc(cf.level)}">${esc(cf.percent)}%</span><div><strong>Level: ${esc(cf.level)}</strong>
       ${cf.reasons.length ? `<ul>${cf.reasons.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
       ${cf.limiting.length ? `<p class="small muted">Limited by: ${cf.limiting.map(esc).join('; ')}</p>` : ''}
       ${cf.capped ? `<p class="cap">Capped from ${esc(cf.aiPercent)}%: ${cf.caps.map((x) => esc(x.reason)).join('; ')}.</p>` : ''}</div></div>`));
@@ -381,11 +394,33 @@ import { esc, fmtBytes, loadData, todayISO } from './util.js';
         ${r.confirmation_criteria?.length ? `<p class="small"><strong>Confirmed when:</strong> ${r.confirmation_criteria.map(esc).join('; ')}</p>` : ''}`));
     }
 
-    if (r.repair?.recommended) {
+    if (r.solutions?.length) {
+      h.push(sec('Solutions', 'ok', `<p class="muted small">Ranked from the fix most likely to cure it. Only do a fix once its "choose this when" test is met: that is how you avoid paying for parts that were not needed.</p>
+        ${r.solutions.map((x, i) => `<article class="sol${i === 0 ? ' first' : ''}">
+          <header><span class="n">${i + 1}</span><div><strong>${esc(x.title)}</strong>${i === 0 ? '<span class="best">Most likely fix</span>' : ''}<span class="muted small">Fixes: ${esc(x.fixes_cause)}</span></div></header>
+          <div class="sol-meta"><span>${esc(x.who)}</span><span>${esc(x.uk_cost_range || 'cost not estimated')}</span>${x.time ? `<span>${esc(x.time)}</span>` : ''}</div>
+          <p class="when"><b>Choose this when</b> ${esc(x.choose_when)}</p>
+          ${x.steps?.length ? `<ol>${x.steps.map((t) => `<li>${esc(t)}</li>`).join('')}</ol>` : ''}
+          ${x.parts?.length ? `<p class="small"><b>Parts:</b> ${x.parts.map(esc).join(', ')}</p>` : ''}
+          ${x.prevents_return ? `<p class="small muted"><b>Stops it coming back:</b> ${esc(x.prevents_return)}</p>` : ''}
+        </article>`).join('')}`));
+    } else if (r.repair?.recommended) {
       h.push(sec('Repair', 'ok', `<p>${esc(r.repair.recommended)}</p><dl class="kvs"><dt>Difficulty</dt><dd>${esc(r.repair.difficulty)}</dd><dt>Labour time</dt><dd>${esc(r.repair.labour_time || 'not estimated')}</dd></dl>`));
-      if (r.repair.parts?.length) h.push(sec('Parts', 'warn', `<ul class="facts">${r.repair.parts.map((p) => `<li>${esc(p.part)}${p.note ? ` <span class="muted">${esc(p.note)}</span>` : ''}</li>`).join('')}</ul><p class="muted small">Order parts by VIN; confirm part numbers with a Honda or parts-supplier lookup.</p>`));
-      h.push(sec('Cost (UK)', 'warn', `<p><strong>${esc(r.repair.uk_cost_range || 'No estimate')}</strong></p><p class="muted small">Price requires local parts/labour verification. ${esc(r.repair.cost_note && !/requires local/i.test(r.repair.cost_note) ? r.repair.cost_note : '')}</p>`));
     }
+    if (r.likely_issue) {
+      const mi = r.manufacturer_info || [];
+      const srcTitle = (id) => (r.sources || []).find((x) => x.id === id)?.title || id;
+      h.push(sec('Manufacturer information', mi.length ? 'warn' : 'ok', `${mi.length ? mi.map((m) => `<div class="mfr"><span class="kind official">${esc(m.type)}</span><strong>${esc(m.title)}</strong><p class="small">${esc(m.applies)}${m.action ? ` · Action: ${esc(m.action)}` : ''}</p><p class="muted small">Source ${esc(m.source_id)}: ${esc(srcTitle(m.source_id))}</p></div>`).join('')
+        : '<p>No recall, technical bulletin or software update for this fault was found in the sources consulted. That does not prove none exists.</p>'}
+        <div class="official"><strong class="small">Check the official manufacturer records</strong><ul class="small">
+          <li>UK recalls: <a href="https://www.gov.uk/check-vehicle-recall" target="_blank" rel="noopener">GOV.UK vehicle recall check</a></li>
+          <li>US recalls: <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">NHTSA recall lookup</a> by VIN</li>
+          <li>Technical bulletins and software updates: ask a ${esc(r.vehicle?.make || 'main')} dealer to check against your VIN (free for open recalls).</li>
+          <li>Manufacturer repair procedures and specifications: independent garages can buy access to each maker's official repair information (RMI) portal.</li>
+        </ul></div>`));
+    }
+    if (r.repair?.parts?.length) h.push(sec('Parts', 'warn', `<ul class="facts">${r.repair.parts.map((p) => `<li>${esc(p.part)}${p.note ? ` <span class="muted">${esc(p.note)}</span>` : ''}</li>`).join('')}</ul><p class="muted small">Order parts by VIN and confirm part numbers with the dealer or a parts supplier.</p>`));
+    if (r.repair?.recommended || r.solutions?.length) h.push(sec('Cost (UK)', 'warn', `<p><strong>${esc(r.repair?.uk_cost_range || r.solutions?.[0]?.uk_cost_range || 'No estimate')}</strong>${r.repair?.labour_time ? ` <span class="muted small">· labour ${esc(r.repair.labour_time)}</span>` : ''}</p><p class="muted small">Price requires local parts/labour verification. ${esc(r.repair?.cost_note && !/requires local/i.test(r.repair.cost_note) ? r.repair.cost_note : '')}</p>`));
 
     if (r.flags?.length || r.cannot_verify?.length) h.push(sec('Verification notes', 'warn', [...(r.flags || []), ...(r.cannot_verify || []).map((x) => `Cannot verify: ${x}`)].map((x) => `<p class="flag">${esc(x)}</p>`).join('')));
 
