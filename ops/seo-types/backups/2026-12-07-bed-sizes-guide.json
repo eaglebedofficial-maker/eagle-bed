@@ -1,0 +1,12 @@
+{
+  "backedUpAt": "2026-12-07T11:30Z",
+  "resource": "page",
+  "id": "gid://shopify/Page/720549118283",
+  "handle": "bed-sizes-guide",
+  "url": "https://www.eaglebed.co.uk/pages/bed-sizes-guide",
+  "seo": {
+    "title_tag": {"metafieldId": "gid://shopify/Metafield/201058239578443", "type": "single_line_text_field", "value": "UK Bed Sizes Guide: Dimensions in cm and Feet | Eagle Bed", "updatedAt": "2026-10-20T11:26:33Z"},
+    "description_tag": {"metafieldId": "gid://shopify/Metafield/201058239611211", "type": "multi_line_text_field", "value": "Standard UK bed sizes from Single to Super King, with mattress dimensions in cm and feet, room-size tips and which sizes Eagle Bed makes in Dewsbury.", "updatedAt": "2026-10-20T11:26:33Z"}
+  },
+  "rollback": "metafieldsSet ownerId gid://shopify/Page/720549118283 namespace global key description_tag type multi_line_text_field value = description_tag.value above"
+}

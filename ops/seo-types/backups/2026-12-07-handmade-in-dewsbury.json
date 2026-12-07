@@ -1,0 +1,12 @@
+{
+  "backedUpAt": "2026-12-07T11:30Z",
+  "resource": "page",
+  "id": "gid://shopify/Page/720561439051",
+  "handle": "handmade-in-dewsbury",
+  "url": "https://www.eaglebed.co.uk/pages/handmade-in-dewsbury",
+  "seo": {
+    "title_tag": {"metafieldId": "gid://shopify/Metafield/199961418301771", "type": "single_line_text_field", "value": "Handmade Beds in Dewsbury, West Yorkshire | Eagle Bed", "updatedAt": "2026-09-30T23:25:17Z"},
+    "description_tag": {"metafieldId": "gid://shopify/Metafield/199961418334539", "type": "single_line_text_field", "value": "See how Eagle Bed frames are built by hand in our Dewsbury workshop, then delivered by our own team. Beds from £220.99. Free delivery across Great Britain.", "updatedAt": "2026-10-20T13:36:38Z"}
+  },
+  "rollback": "metafieldsSet ownerId gid://shopify/Page/720561439051 namespace global keys title_tag/description_tag (types as above) with the values above"
+}
