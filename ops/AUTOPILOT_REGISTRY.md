@@ -15,6 +15,10 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - 27 Oct–4 Nov: HQ v16–v18 (agents, switches, photo Video Maker with phone photos); social posts planned to 21 Nov.
 
 ## PREPARED (waiting for owner yes)
+- 7 Dec: PUBLISH live theme 214278144331 so the Black Friday bar fix shows (committed, needs theme_publish).
+- 7 Dec: review push (0 reviews on site vs rivals 300-6,000): owner sends Judge.me review request to all 37 past customers + auto request 7 days after delivery.
+- 7 Dec: product cards and default variant show Double (4ft6) price instead of Single.
+- 7 Dec: WhatsApp chat button + first-order email signup popup.
 - Single Beds (3ft) collection like king/double (new live URL).
 - Colour as a real Shopify variant option (same price).
 - Facebook page text fix.
@@ -41,6 +45,7 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - 15 Dec: Feb collection/guide prep (R23).
 - 20 Jan 2027: optional Valentine's refresh on /collections/headboards and /collections/upholstered-beds.
 - DONE 2 Dec: /collections/small-double-beds SEO title + meta to target 'small double bed size' / 'size of small double bed' (58+18 impr/wk, pos 17 and 12.7, 0 clicks): lead with '4ft, 120 x 190 cm'. Back up first, facts only. Measure 16 Dec.
+- 21 Dec: measure 7 Dec negative keyword list (competitor-name spend should be ~£0; PMax conv vs 10 Nov-7 Dec baseline £895/3 conv).
 - 9 Dec: SEO title+meta (facts only, back up first) for (a) /products/side-lift-ottoman-gas-lift-storage-bed to lead with 'Side Lift Ottoman Bed' (2,400/mo, competitors #6/#12); (b) /collections/storage-beds-with-drawers to lead with 'Divan Beds with Drawers' (1,300/mo); (c) /collections/divan-ottoman-beds to lead with 'Ottoman Divan Base' (390/mo). Measure 6 Jan.
 - 4 Jan 2027 (first Monday): monthly market-share review, same 15 terms.
 - 8 Dec: measure ottoman guide title/meta change (baseline 27 Oct-23 Nov: 7 clicks, 1,487 impr, CTR 0.47%, pos 7.1).

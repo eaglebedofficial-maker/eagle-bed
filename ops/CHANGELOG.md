@@ -41,3 +41,10 @@
 | ottoman-bed.co.uk | 7 (gas lift ottoman bed #6, side lift ottoman bed #12, small double ottoman bed #33, ottoman bed king size #33, ottoman bed double #38) | 1 | ~109 |
 | divanbasedirect.co.uk | 7 (divan bed with drawers #5, side lift ottoman bed #6, ottoman divan base #6, divan bed #22, gas lift ottoman bed #23) | 3 | ~134 |
 Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift Ottoman Storage Base product), divan bed with drawers (1,300/mo; /collections/storage-beds-with-drawers), ottoman divan base (390/mo; /collections/divan-ottoman-beds). Index data, confidence 0.7.
+
+## 2026-12-07 growth diagnosis (owner asked for a deep sales review; 3 orders w/c 30 Nov)
+- Order sources 9 Sep-3 Dec (Shopify customer journey): PMax 10 orders £4,281; ChatGPT 3 £1,531; free Shopping listings 3 £942; direct 6; WhatsApp 1; unknown 14. Ads reported 12 conv in the same window, so Ads tracking roughly matches; PMax has just stopped selling (1 PMax order since 14 Nov).
+- Ads 10 Nov-7 Dec £895, 3 conv; only brand terms ('eagle bed(s)') converted. £97 on other shops' names, £229 on 838 generic terms, 0 sales.
+- DONE: Google Ads account-level negative keyword list 'Eagle Bed account negatives - other shops (7 Dec 2026)', shared set 12377110743, 44 phrase negatives (ops/growth/google-ads-negatives-2026-12-07.txt), linked to account (customerNegativeCriteria/2511367165582). 4 Zapier tasks (HQ usage updated). Measure 21 Dec.
+- DONE (saved, waiting for publish): live theme 214278144331 sections/header-group.json announcement_sale 'BLACK FRIDAY: 10% OFF' -> 'Pay later with Klarna, Clearpay or PayPal · Free fabric swatches' (sale ended 30 Nov, prices restored). Backup ops/backups/2026-12-07_theme_announcement_sale.txt.
+- HQ memory/growth-2026-12-07 written with the findings for the agents.

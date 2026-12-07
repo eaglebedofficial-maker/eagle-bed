@@ -1,6 +1,6 @@
-# Account-level negative keywords for Google Ads 1980382450 (applies to PMax)
-# Source: 28-day search terms 10 Nov-7 Dec 2026, £96.62 spent on other shops' names, 0 sales.
-# Phrase match unless noted.
+# Account-level negative keyword list 'Eagle Bed account negatives - other shops (7 Dec 2026)'
+# Shared set customers/1980382450/sharedSets/12377110743, phrase match. Source: 28-day search terms 10 Nov-7 Dec 2026 (£96.62 on other shops' names, 0 sales).
+# To undo: Google Ads > Tools > Shared library > Negative keyword lists, or remove the account-level list link.
 "hale and hale"
 "hale & hale"
 "restium"
@@ -43,7 +43,5 @@
 "bargain kings"
 "crown mark"
 "amazon"
-"reviews"
 "trustpilot"
-"ltd"
 "discount code"

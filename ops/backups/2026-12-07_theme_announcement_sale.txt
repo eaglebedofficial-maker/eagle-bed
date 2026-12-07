@@ -1,0 +1,2 @@
+# Live theme 214278144331 sections/header-group.json, block announcement_sale, before 7 Dec 2026 change
+"text": "BLACK FRIDAY: 10% OFF", "link": ""
