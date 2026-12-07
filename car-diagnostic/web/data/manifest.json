@@ -1,0 +1,10 @@
+{
+ "built_from": {
+  "DTC_DATABASE": "/root/dtc-database/data/dtc_codes.db",
+  "VEHICLE_DB": "/root/vehicle-db",
+  "OPENDBC": "/root/opendbc",
+  "SKILLS": "/home/user/eagle-bed/.claude/skills",
+  "CARUSE_PACKS": ""
+ },
+ "dtc_codes": 12128
+}

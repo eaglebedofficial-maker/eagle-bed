@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Car Diagnostic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-photo" viewBox="0 0 24 24"><path d="M4 7h3l2-2h6l2 2h3v12H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z M14 3v4h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 10v4M10 10h2v4h-2M15 10h2.5M15 12h2M15 14h2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-engine" viewBox="0 0 24 24"><path d="M4 10h2V8h4V6h4v2h3l2 2h2v6h-2l-2 2H8l-2-2H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="top band">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 64 40" aria-hidden="true">
+      <path d="M6 34a26 26 0 0 1 52 0" fill="none" stroke="var(--line2)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M6 34a26 26 0 0 1 36-24" fill="none" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M32 34L46 14" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="34" r="4" fill="var(--ink)"/>
+    </svg>
+    <div>
+      <h1>AI CAR DIAGNOSTIC</h1>
+      <p class="tag">Upload a fault. Describe the symptoms. Get an evidence-based diagnosis.</p>
+    </div>
+  </div>
+  <div class="chips" aria-live="polite">
+    <span class="chip" id="engineChip"><i class="lamp"></i><span>Connecting…</span></span>
+    <span class="chip" id="dataChip"><i class="lamp ok"></i><span>Loading data…</span></span>
+  </div>
+</header>
+
+<main class="grid">
+  <!-- LEFT: vehicle profile -->
+  <aside class="col col-left" aria-labelledby="h-profile">
+    <details class="panel" id="profilePanel" open>
+      <summary><h2 id="h-profile">Vehicle profile</h2><span class="muted small" id="profileSummary">Not set</span></summary>
+      <form id="profileForm" class="form" autocomplete="off">
+        <div class="row2">
+          <label>Make<input name="make" list="makes" placeholder="e.g. Honda"></label>
+          <label>Model<input name="model" placeholder="e.g. Civic"></label>
+        </div>
+        <div class="row2">
+          <label>Year<input name="year" inputmode="numeric" maxlength="4" placeholder="2018"></label>
+          <label>Trim<input name="trim" placeholder="e.g. SR"></label>
+        </div>
+        <label>Engine<input name="engine" placeholder="e.g. 1.0 VTEC Turbo"></label>
+        <div class="row2">
+          <label>Displacement<input name="displacement" placeholder="988 cc"></label>
+          <label>Engine code <span class="opt">if known</span><input name="engineCode" placeholder="e.g. P10A2"></label>
+        </div>
+        <div class="row2">
+          <label>Fuel<select name="fuel"><option value="">-</option><option>Petrol</option><option>Diesel</option><option>Hybrid</option><option>Plug-in hybrid</option><option>Electric</option><option>LPG</option><option>Other</option></select></label>
+          <label>Transmission<select name="transmission"><option value="">-</option><option>Manual</option><option>Automatic</option><option>CVT</option><option>Dual-clutch</option><option>Other</option></select></label>
+        </div>
+        <div class="row2">
+          <label>Drive<select name="drive"><option value="">-</option><option>FWD</option><option>RWD</option><option>AWD</option><option>4WD</option></select></label>
+          <label>Mileage<input name="mileage" placeholder="61,200 miles"></label>
+        </div>
+        <label>Country / market<input name="market" list="markets" placeholder="United Kingdom"></label>
+        <label>VIN <span class="opt">optional, only the first 11 characters are kept</span>
+          <span class="inline"><input name="vin" id="vinInput" maxlength="20" spellcheck="false" placeholder="17 characters"><button type="button" class="btn sm" id="vinBtn">Decode</button></span>
+        </label>
+        <div id="vinOut" class="sub" hidden></div>
+        <label>Registration <span class="opt">optional, never sent anywhere</span><input name="registration" placeholder="Never required"></label>
+        <label>Known modifications<textarea name="modifications" rows="2"></textarea></label>
+        <label>Previous repairs<textarea name="previousRepairs" rows="2"></textarea></label>
+        <label>Service history<textarea name="serviceHistory" rows="2"></textarea></label>
+        <button type="button" class="btn ghost sm" id="clearProfile">Clear profile</button>
+      </form>
+    </details>
+
+    <section class="panel" id="hondaPanel" hidden aria-labelledby="h-honda">
+      <h2 id="h-honda">Honda data</h2>
+      <div id="hondaOut"></div>
+    </section>
+
+    <section class="panel" id="obdPanel" hidden aria-labelledby="h-obd">
+      <h2 id="h-obd">Live OBD (read-only)</h2>
+      <p class="muted small">car-use reads codes, freeze frame, readiness and live data. It never clears codes, codes modules or controls the car.</p>
+      <label>Source<select id="obdSource"><option value="">Connected adapter (car-use config)</option></select></label>
+      <button type="button" class="btn sm" id="obdBtn">Read vehicle</button>
+      <div id="obdOut" class="sub"></div>
+    </section>
+  </aside>
+
+  <!-- CENTRE: workspace -->
+  <section class="col col-mid" aria-labelledby="h-work">
+    <div class="panel work" id="dropzone">
+      <h2 id="h-work" class="sr">Diagnostic workspace</h2>
+      <label class="sr" for="symptoms">Symptoms</label>
+      <textarea id="symptoms" rows="6" placeholder="Describe what is happening with your vehicle…  When does it happen? Cold or hot? At what speed? Any warning lights, noises, smells or codes?"></textarea>
+      <div id="voiceLive" class="voice-live" hidden></div>
+      <div class="toolbar">
+        <button type="button" class="btn tool" id="addPhoto"><svg><use href="#i-photo"/></svg>Add Photo</button>
+        <button type="button" class="btn tool" id="addFile"><svg><use href="#i-file"/></svg>Add File</button>
+        <button type="button" class="btn tool" id="voiceBtn" hidden aria-pressed="false"><svg><use href="#i-mic"/></svg><span>Voice</span></button>
+        <button type="button" class="btn tool" id="addDtc" aria-expanded="false"><svg><use href="#i-code"/></svg>Add DTC</button>
+        <button type="button" class="btn run" id="runBtn">RUN DIAGNOSIS</button>
+      </div>
+      <form id="dtcForm" class="dtc-form" hidden>
+        <input id="dtcInput" placeholder="e.g. P0301, C0035" spellcheck="false" aria-label="Trouble codes">
+        <button class="btn sm">Add</button>
+        <span class="muted small" id="dtcHint">Codes from photos, documents and OBD are added automatically.</span>
+      </form>
+      <div id="dtcChips" class="dtc-chips"></div>
+      <input type="file" id="photoInput" accept="image/jpeg,image/png,image/webp,image/gif,.heic,.heif" multiple hidden>
+      <input type="file" id="fileInput" accept=".pdf,.txt,.csv,.tsv,.json,.log,.md,.xml,.msl,.ini,image/*,application/pdf,text/*" multiple hidden>
+      <div class="drop" id="dropHint">
+        <strong>Drop photos, PDFs, scan reports or logs here</strong>
+        <span>Dashboard, engine bay, connectors, fuse box, scanner screens, invoices, service records · paste screenshots with Ctrl+V</span>
+      </div>
+      <div id="attachments" class="attachments"></div>
+    </div>
+
+    <div class="panel" id="progressPanel" hidden>
+      <h2>Analysis</h2>
+      <ol id="stages" class="stages"></ol>
+      <p id="runError" class="error" hidden></p>
+    </div>
+
+    <div class="panel" id="chatPanel" hidden>
+      <h2>Ask another question</h2>
+      <div id="thread" class="thread"></div>
+      <form id="askForm" class="ask">
+        <input id="askInput" placeholder="e.g. I already replaced the sensor" aria-label="Follow-up question">
+        <button class="btn">Ask</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- RIGHT: results -->
+  <aside class="col col-right" aria-labelledby="h-res">
+    <div class="panel results" id="results">
+      <h2 id="h-res">Diagnostic result</h2>
+      <div id="resultBody">
+        <div class="empty">
+          <svg viewBox="0 0 120 70" aria-hidden="true"><path d="M10 62a50 50 0 0 1 100 0" fill="none" stroke="var(--line2)" stroke-width="8" stroke-linecap="round"/><path d="M60 62L60 22" stroke="var(--mute)" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="62" r="5" fill="var(--mute)"/></svg>
+          <p>Results appear here: safety level first, then the diagnosis, the confidence and the evidence behind it.</p>
+          <ul class="muted small">
+            <li>Evidence first: nothing is presented as confirmed without proof.</li>
+            <li>Codes are checked against 12,000+ database entries with their source.</li>
+            <li>If the evidence is thin, it asks for what it needs instead of guessing.</li>
+          </ul>
+        </div>
+      </div>
+      <button type="button" class="btn run wide" id="reportBtn" hidden>GENERATE DIAGNOSTIC REPORT</button>
+    </div>
+  </aside>
+</main>
+
+<dialog id="reportDlg" aria-labelledby="rep-title">
+  <div class="dlg-bar">
+    <strong id="rep-title">Diagnostic report</strong>
+    <span class="dlg-actions">
+      <button type="button" class="btn sm" id="pdfBtn">Download PDF</button>
+      <button type="button" class="btn sm ghost" id="printBtn">Print</button>
+      <button type="button" class="btn sm ghost" id="copyBtn">Copy text</button>
+      <button type="button" class="btn sm ghost icon" id="closeDlg" aria-label="Close"><svg><use href="#i-x"/></svg></button>
+    </span>
+  </div>
+  <p id="dlgMsg" class="muted small" hidden></p>
+  <article id="reportBody" class="report"></article>
+</dialog>
+
+<datalist id="makes"><option>Honda</option><option>Acura</option><option>Toyota</option><option>Lexus</option><option>Ford</option><option>Vauxhall</option><option>Volkswagen</option><option>Audi</option><option>BMW</option><option>Mercedes-Benz</option><option>Nissan</option><option>Hyundai</option><option>Kia</option><option>Mazda</option><option>Peugeot</option><option>Citroen</option><option>Renault</option><option>Skoda</option><option>SEAT</option><option>Volvo</option><option>Tesla</option><option>MG</option><option>Mini</option><option>Land Rover</option><option>Jaguar</option><option>Subaru</option><option>Suzuki</option><option>Fiat</option><option>Chevrolet</option></datalist>
+<datalist id="markets"><option>United Kingdom</option><option>Ireland</option><option>EU</option><option>USA</option><option>Canada</option><option>Australia</option><option>Japan</option><option>India</option></datalist>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,308 @@
+{
+ "source": "october-dev/car-use maker packs; tags: verified/common/unverified",
+ "makers": [
+  {
+   "make": "BMW",
+   "aliases": [
+    "mini"
+   ],
+   "wmi": [
+    "WBA",
+    "WBS",
+    "WBY",
+    "WMW",
+    "5UX",
+    "5YM",
+    "4US"
+   ],
+   "facts": [
+    {
+     "section": "Talking to the car",
+     "text": "Generic OBD-II emissions data works through any adapter.",
+     "tag": "common"
+    },
+    {
+     "section": "Talking to the car",
+     "text": "Dealer tool: ISTA. From the F-series on (around 2008 and later), deep diagnostics use Ethernet over the OBD port (DoIP, with an \"ENET\" cable), not CAN. car-use does not support Ethernet diagnostics yet.",
+     "tag": "common"
+    },
+    {
+     "section": "Talking to the car",
+     "text": "Enthusiast coding tools (BimmerCode and others) change settings. car-use never codes cars.",
+     "tag": "common"
+    }
+   ]
+  },
+  {
+   "make": "Ford",
+   "aliases": [
+    "lincoln"
+   ],
+   "wmi": [
+    "1FA",
+    "1FB",
+    "1FC",
+    "1FD",
+    "1FM",
+    "1FT",
+    "1LN",
+    "2FA",
+    "2FM",
+    "3FA",
+    "3FM",
+    "MAJ"
+   ],
+   "facts": [
+    {
+     "section": "Talking to the car",
+     "text": "Generic OBD-II on US models from 1996; CAN on all US models from 2008.",
+     "tag": "common"
+    },
+    {
+     "section": "Talking to the car",
+     "text": "Dealer tools: IDS, replaced by FDRS. Enthusiasts use FORScan (https://forscan.org, Windows), which reads Ford-specific modules.",
+     "tag": "common"
+    },
+    {
+     "section": "Talking to the car",
+     "text": "Many Fords have two CAN buses on the OBD port: high-speed (HS-CAN, engine) and medium-speed (MS-CAN, body). A plain ELM327 only sees HS-CAN. Reaching MS-CAN needs an adapter with an HS/MS switch, or an OBDLink.",
+     "tag": "common"
+    },
+    {
+     "section": "Known patterns",
+     "text": "Clone ELM327 adapters are a frequent cause of \"can't connect\" on Fords when an app needs MS-CAN. Run `car-use dongle-doctor` first.",
+     "tag": "common"
+    }
+   ]
+  },
+  {
+   "make": "Honda",
+   "aliases": [
+    "acura",
+    "honda cars india"
+   ],
+   "wmi": [
+    "1HG",
+    "2HG",
+    "5FN",
+    "5J6",
+    "JHM",
+    "19X",
+    "SHH",
+    "MAK"
+   ],
+   "facts": [
+    {
+     "section": "Talking to the car",
+     "text": "Generic OBD-II on US models from 1996; CAN on all US models from 2008.",
+     "tag": "common"
+    },
+    {
+     "section": "Talking to the car",
+     "text": "Dealer tool: HDS (Honda Diagnostic System, now i-HDS).",
+     "tag": "common"
+    },
+    {
+     "section": "Talking to the car",
+     "text": "Honda shows service due through its own Maintenance Minder; generic OBD does not report it.",
+     "tag": "common"
+    },
+    {
+     "section": "Known patterns",
+     "text": "K24 engines (around 2008-2012 Accord and CR-V) are known for a rattle for a second or two on cold start from the VTC actuator. It usually sets no code; a person has to hear it.",
+     "tag": "common"
+    }
+   ]
+  },
+  {
+   "make": "Hyundai",
+   "aliases": [
+    "kia",
+    "genesis",
+    "hyundai motor india",
+    "kia india"
+   ],
+   "wmi": [
+    "KMH",
+    "KM8",
+    "5NP",
+    "5NM",
+    "5XY",
+    "KNA",
+    "KND",
+    "KNM",
+    "3KP",
+    "MAL",
+    "MZB"
+   ],
+   "facts": [
+    {
+     "section": "Talking to the car",
+     "text": "Generic OBD-II on US models from 1996; CAN on all US models from 2008.",
+     "tag": "common"
+    },
+    {
+     "section": "Talking to the car",
+     "text": "Dealer tool: GDS (Global Diagnostic System).",
+     "tag": "common"
+    },
+    {
+     "section": "Talking to the car",
+     "text": "India: Hyundai Motor India (VIN prefix MAL) and Kia India (MZB). BS-VI models (from April 2020) support OBD-II.",
+     "tag": "common"
+    },
+    {
+     "section": "Known patterns",
+     "text": "Theta II engines (2.0 L and 2.4 L, roughly 2011-2019 Sonata, Optima, Santa Fe, Sportage and others) were the subject of large US recalls for connecting-rod bearing failure. Hyundai and Kia added a knock-sensor detection software update. A knocking noise or oil-pressure warning on these: stop driving and check recall status with the dealer by VIN.",
+     "tag": "common"
+    }
+   ]
+  },
+  {
+   "make": "Maruti Suzuki",
+   "aliases": [
+    "maruti",
+    "suzuki"
+   ],
+   "wmi": [
+    "MA3",
+    "MBH"
+   ],
+   "facts": [
+    {
+     "section": "Talking to the car",
+     "text": "India's largest car maker. BS-VI cars (sold from April 2020) support OBD-II over CAN for engine data.",
+     "tag": "common"
+    },
+    {
+     "section": "Talking to the car",
+     "text": "Older BS-IV cars vary: some answer generic OBD-II, some only partly, some only through Suzuki's own tool. Try `car-use doctor`; if the adapter connects but the car doesn't answer, say so plainly rather than guessing.",
+     "tag": "unverified"
+    },
+    {
+     "section": "Talking to the car",
+     "text": "Many Maruti petrol cars also come in factory CNG versions. Generic OBD does not show which fuel the engine is running on at the moment.",
+     "tag": "unverified"
+    }
+   ]
+  },
+  {
+   "make": "Tesla",
+   "aliases": [],
+   "wmi": [
+    "5YJ",
+    "7SA",
+    "LRW",
+    "XP7",
+    "7G2"
+   ],
+   "facts": [
+    {
+     "section": "Talking to the car",
+     "text": "Teslas are electric, so there are no engine emissions to report, and a generic OBD-II adapter shows little or nothing. That is normal, not a fault.",
+     "tag": "common"
+    },
+    {
+     "section": "Talking to the car",
+     "text": "Tesla's own service tool is Toolbox.",
+     "tag": "common"
+    }
+   ]
+  },
+  {
+   "make": "Toyota",
+   "aliases": [
+    "lexus",
+    "toyota kirloskar"
+   ],
+   "wmi": [
+    "4T1",
+    "4T3",
+    "4T4",
+    "2T1",
+    "2T3",
+    "5TD",
+    "5TF",
+    "5YF",
+    "JTD",
+    "JTE",
+    "JTH",
+    "JTJ",
+    "JTK",
+    "JTM",
+    "JTN",
+    "MBJ"
+   ],
+   "facts": [
+    {
+     "section": "Talking to the car",
+     "text": "Generic OBD-II on US models from 1996; CAN (ISO 15765, protocol 6) on all US models from 2008, when CAN became mandatory for OBD-II in the US.",
+     "tag": "common"
+    },
+    {
+     "section": "Talking to the car",
+     "text": "Dealer tool: Techstream, used with a J2534 pass-through cable. Maker-specific data (hybrid battery, ABS, airbag) needs Toyota's own requests, which car-use does not ship yet.",
+     "tag": "common"
+    },
+    {
+     "section": "Talking to the car",
+     "text": "India: Toyota Kirloskar Motor, VIN prefix MBJ. Indian models with BS-VI (from April 2020) support OBD-II.",
+     "tag": "common"
+    },
+    {
+     "section": "Known patterns",
+     "text": "2AZ-FE (2.4 L, around 2007-2009 Camry/RAV4/Corolla-family) can burn oil, which over time damages the catalytic converter. A P0420 on one of these: ask about oil top-ups before blaming the converter alone.",
+     "tag": "common"
+    },
+    {
+     "section": "Known patterns",
+     "text": "Hybrids (Prius and others): many systems only report through Toyota-specific data, so generic OBD shows less than you'd expect. Missing data is normal, not a fault.",
+     "tag": "common"
+    }
+   ]
+  },
+  {
+   "make": "Volkswagen",
+   "aliases": [
+    "vw",
+    "audi",
+    "skoda",
+    "seat",
+    "cupra",
+    "porsche"
+   ],
+   "wmi": [
+    "WVW",
+    "WVG",
+    "WV1",
+    "WV2",
+    "WAU",
+    "WA1",
+    "TMB",
+    "VSS",
+    "WP0",
+    "WP1",
+    "3VW",
+    "1VW",
+    "MEX"
+   ],
+   "facts": [
+    {
+     "section": "Talking to the car",
+     "text": "Generic OBD-II on US models from 1996; CAN on all US models from 2008. EU petrol cars from 2001, diesels from 2004.",
+     "tag": "common"
+    },
+    {
+     "section": "Talking to the car",
+     "text": "Dealer tool: ODIS. Enthusiasts use VCDS (Ross-Tech, https://www.ross-tech.com) or OBDeleven for maker-specific modules and coding. car-use does not code, and refuses coding requests.",
+     "tag": "common"
+    },
+    {
+     "section": "Talking to the car",
+     "text": "Newer cars (around 2020 and later, MQB-evo and up) put a security gateway in front of most modules. Generic emissions data still works; deeper access needs an online login with the maker.",
+     "tag": "common"
+    }
+   ]
+  }
+ ]
+}

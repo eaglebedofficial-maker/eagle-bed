@@ -1,0 +1,615 @@
+{
+ "_note": "TEST FIXTURES ONLY. Recorded-style AI answers used when DIAG_AI_PROVIDER=replay or by the Node test stub. They exercise the pipeline and its safeguards; they are not diagnoses. Rules are tried in order; 'match' is a case-insensitive regex tested against the prompt.",
+ "rules": [
+  {
+   "task": "image",
+   "match": "file name: \\\"[^\\\"]*(ford)",
+   "file": "image_ford_focus"
+  },
+  {
+   "task": "image",
+   "match": "file name: \\\"[^\\\"]*(connector)",
+   "file": "image_connector"
+  },
+  {
+   "task": "image",
+   "match": "file name: \\\"[^\\\"]*(scanner)",
+   "file": "image_scanner"
+  },
+  {
+   "task": "image",
+   "match": "file name: \\\"[^\\\"]*(blurry)",
+   "file": "image_blurry"
+  },
+  {
+   "task": "image",
+   "match": ".",
+   "file": "image_dashboard_abs"
+  },
+  {
+   "task": "document",
+   "match": ".",
+   "file": "doc_invoice"
+  },
+  {
+   "task": "diagnosis",
+   "match": "follow_up_question\": \"[^\"]*replaced the sensor",
+   "file": "diagnosis_abs_followup"
+  },
+  {
+   "task": "diagnosis",
+   "match": "\"symptoms\": \"[^\"]*\\b(abs|vsa)\\b|\"code\": \"C0035\"",
+   "file": "diagnosis_abs"
+  },
+  {
+   "task": "diagnosis",
+   "match": ".",
+   "file": "diagnosis_overconfident"
+  }
+ ],
+ "image_dashboard_abs": {
+  "image_type": "Instrument cluster with ignition on",
+  "vehicle_identification": {
+   "make": "Honda",
+   "model": "Civic",
+   "generation": "10th generation",
+   "body_style": "hatchback",
+   "year_range": "2017-2021",
+   "status": "LIKELY",
+   "basis": "TEST FIXTURE: cluster layout typical of 10th-gen Civic"
+  },
+  "components": [
+   "instrument cluster",
+   "multi-information display"
+  ],
+  "warning_lights": [
+   {
+    "name": "ABS warning lamp",
+    "colour": "amber",
+    "state": "steady",
+    "certainty": "CONFIRMED"
+   },
+   {
+    "name": "VSA (stability control) lamp",
+    "colour": "amber",
+    "state": "steady",
+    "certainty": "CONFIRMED"
+   }
+  ],
+  "visible_text": [
+   "Check VSA System",
+   "ABS"
+  ],
+  "dtcs": [],
+  "part_numbers": [],
+  "damage": [],
+  "corrosion": [],
+  "connectors": [],
+  "wiring": [],
+  "leaks": [],
+  "wear": [],
+  "dashboard_messages": [
+   "Check VSA System"
+  ],
+  "observations": [
+   {
+    "finding": "ABS and VSA lamps lit together",
+    "location": "centre of cluster",
+    "certainty": "CONFIRMED"
+   }
+  ],
+  "quality_issues": [],
+  "follow_up_photos": [
+   "A scan-tool screen showing stored ABS/VSA codes"
+  ],
+  "summary": "TEST FIXTURE: dashboard shows ABS and VSA warnings with 'Check VSA System' message."
+ },
+ "image_connector": {
+  "image_type": "Close-up of a wheel-speed sensor connector at the front right hub",
+  "vehicle_identification": {
+   "make": "",
+   "model": "",
+   "generation": "",
+   "body_style": "",
+   "year_range": "",
+   "status": "UNKNOWN",
+   "basis": "Vehicle not visible"
+  },
+  "components": [
+   "wheel-speed sensor",
+   "two-pin connector",
+   "harness clip"
+  ],
+  "warning_lights": [],
+  "visible_text": [],
+  "dtcs": [],
+  "part_numbers": [],
+  "damage": [
+   "harness rubbed through near the clip"
+  ],
+  "corrosion": [
+   "green corrosion on connector pins"
+  ],
+  "connectors": [
+   "connector partly unlatched"
+  ],
+  "wiring": [
+   "insulation worn, copper visible"
+  ],
+  "leaks": [],
+  "wear": [],
+  "dashboard_messages": [],
+  "observations": [
+   {
+    "finding": "Corroded pins and chafed wire at the sensor connector",
+    "location": "lower right of image",
+    "certainty": "LIKELY"
+   }
+  ],
+  "quality_issues": [],
+  "follow_up_photos": [
+   "Please upload a close-up of the harness where it passes the strut, to see how far the chafing runs."
+  ],
+  "summary": "TEST FIXTURE: corroded, partly unlatched wheel-speed sensor connector with chafed wiring."
+ },
+ "image_scanner": {
+  "image_type": "OBD-II scanner screen",
+  "vehicle_identification": {
+   "make": "",
+   "model": "",
+   "generation": "",
+   "body_style": "",
+   "year_range": "",
+   "status": "UNKNOWN",
+   "basis": "Vehicle not visible"
+  },
+  "components": [
+   "handheld scan tool"
+  ],
+  "warning_lights": [],
+  "visible_text": [
+   "C0035 Right Front Wheel Speed Sensor"
+  ],
+  "dtcs": [
+   "C0035"
+  ],
+  "part_numbers": [],
+  "damage": [],
+  "corrosion": [],
+  "connectors": [],
+  "wiring": [],
+  "leaks": [],
+  "wear": [],
+  "dashboard_messages": [],
+  "observations": [
+   {
+    "finding": "Stored code C0035 legible on screen",
+    "location": "screen centre",
+    "certainty": "CONFIRMED"
+   }
+  ],
+  "quality_issues": [],
+  "follow_up_photos": [],
+  "summary": "TEST FIXTURE: scanner shows C0035."
+ },
+ "image_blurry": {
+  "image_type": "Unclear engine bay photo",
+  "vehicle_identification": {
+   "make": "",
+   "model": "",
+   "generation": "",
+   "body_style": "",
+   "year_range": "",
+   "status": "UNKNOWN",
+   "basis": "Too blurred"
+  },
+  "components": [],
+  "warning_lights": [],
+  "visible_text": [],
+  "dtcs": [],
+  "part_numbers": [],
+  "damage": [],
+  "corrosion": [],
+  "connectors": [],
+  "wiring": [],
+  "leaks": [],
+  "wear": [],
+  "dashboard_messages": [],
+  "observations": [],
+  "quality_issues": [
+   "Image is blurred and dark"
+  ],
+  "follow_up_photos": [
+   "Retake the engine bay photo in daylight from 1 m away, bonnet fully open."
+  ],
+  "summary": "TEST FIXTURE: too blurred to use."
+ },
+ "image_ford_focus": {
+  "image_type": "Exterior of the car, front three-quarter view",
+  "vehicle_identification": {
+   "make": "Ford",
+   "model": "Focus",
+   "generation": "Mk3",
+   "body_style": "hatchback",
+   "year_range": "2011-2018",
+   "status": "LIKELY",
+   "basis": "TEST FIXTURE: grille and headlamp shape"
+  },
+  "components": [],
+  "warning_lights": [],
+  "visible_text": [],
+  "dtcs": [],
+  "part_numbers": [],
+  "damage": [],
+  "corrosion": [],
+  "connectors": [],
+  "wiring": [],
+  "leaks": [],
+  "wear": [],
+  "dashboard_messages": [],
+  "observations": [],
+  "quality_issues": [],
+  "follow_up_photos": [],
+  "summary": "TEST FIXTURE: exterior photo of what looks like a Ford Focus."
+ },
+ "doc_invoice": {
+  "doc_type": "Garage invoice",
+  "vehicle": {
+   "make": "Honda",
+   "model": "Civic",
+   "year": "2018",
+   "mileage": "61,200",
+   "engine": "1.0 VTEC Turbo"
+  },
+  "dtcs": [
+   "C0035"
+  ],
+  "findings": [
+   "ABS light on, code read"
+  ],
+  "work_done": [
+   {
+    "date": "2026-10-02",
+    "mileage": "61,200",
+    "work": "Replaced front right wheel speed sensor"
+   }
+  ],
+  "parts": [
+   "Front right wheel speed sensor"
+  ],
+  "costs": [
+   {
+    "item": "Sensor and labour",
+    "amount": "\u00a3142.00"
+   }
+  ],
+  "measurements": [],
+  "concerns": [
+   "Light returned after 2 days"
+  ],
+  "summary": "TEST FIXTURE: invoice for a front-right wheel-speed sensor replacement; the light returned."
+ },
+ "diagnosis_abs": {
+  "status": "diagnosis",
+  "reply": "TEST FIXTURE: The ABS and VSA warnings with a front-right wheel-speed code point to the sensor circuit rather than the module.",
+  "vehicle_identification": {
+   "make": "Honda",
+   "model": "Civic",
+   "generation": "10th generation",
+   "body_style": "hatchback",
+   "year_range": "2017-2022",
+   "status": "LIKELY",
+   "basis": "Profile and cluster photo"
+  },
+  "likely_issue": "Front-right wheel-speed signal fault (sensor, connector or wiring)",
+  "why": "TEST FIXTURE: ABS and VSA lamps together plus C0035 indicate the ABS/VSA unit lost a plausible front-right speed signal.",
+  "evidence": [
+   {
+    "finding": "ABS and VSA lamps lit",
+    "source": "image 1",
+    "strength": "CONFIRMED"
+   },
+   {
+    "finding": "C0035 stored",
+    "source": "image 2",
+    "strength": "CONFIRMED"
+   }
+  ],
+  "conflicts": [],
+  "causes": [
+   {
+    "cause": "Wheel-speed sensor or its wiring/connector",
+    "likelihood": "HIGH",
+    "percent": 60,
+    "status": "HIGHLY LIKELY",
+    "supporting": "Code and lamps",
+    "against": "Not yet measured"
+   },
+   {
+    "cause": "Hub bearing / tone ring damage",
+    "likelihood": "MEDIUM",
+    "percent": 25,
+    "status": "POSSIBLE",
+    "supporting": "Common with sensor codes",
+    "against": "No noise reported"
+   },
+   {
+    "cause": "ABS/VSA modulator unit",
+    "likelihood": "LOW",
+    "percent": 5,
+    "status": "UNLIKELY",
+    "supporting": "",
+    "against": "Single-wheel code"
+   }
+  ],
+  "dtc_analysis": [
+   {
+    "code": "C0035",
+    "vehicle_specific_note": "Honda's own tool may report a different code number.",
+    "common_causes": [
+     "sensor",
+     "connector corrosion",
+     "chafed wiring"
+    ],
+    "rare_causes": [
+     "module"
+    ],
+    "tests": [
+     "compare live wheel speeds"
+    ],
+    "freeze_frame_relevance": "Shows the speed when the fault set.",
+    "related_codes": [],
+    "misleading_notes": "Does not prove the sensor failed."
+   }
+  ],
+  "decision_tree": [
+   {
+    "step": 1,
+    "check": "Live wheel speeds agree while driving slowly?",
+    "if_yes": "Intermittent: inspect connector and harness",
+    "if_no": "Measure sensor circuit"
+   },
+   {
+    "step": 2,
+    "check": "Connector clean and latched?",
+    "if_yes": "Check wiring continuity",
+    "if_no": "Clean/repair connector"
+   },
+   {
+    "step": 3,
+    "check": "Tone ring intact?",
+    "if_yes": "Suspect sensor",
+    "if_no": "Replace hub/ring"
+   }
+  ],
+  "tests": [
+   {
+    "name": "Visual check of sensor harness",
+    "how": "Wheel off, follow the harness",
+    "expected": "No chafing, latched connector",
+    "interpretation": "Damage found = repair wiring first",
+    "tools": "Torch",
+    "safety_note": "Support the car on stands, never on a jack alone"
+   }
+  ],
+  "confirmation_criteria": [
+   "Lamp stays off after clearing and a road test above 20 mph",
+   "Live front-right speed matches the others"
+  ],
+  "repair": {
+   "recommended": "Repair the circuit fault found by testing; replace the sensor only if it fails the test.",
+   "parts": [
+    {
+     "part": "Front-right wheel-speed sensor (only if confirmed)",
+     "note": "Order by VIN"
+    },
+    {
+     "part": "Example 57450-TGG-A01",
+     "note": "TEST FIXTURE invented part number"
+    }
+   ],
+   "difficulty": "DIY - moderate",
+   "labour_time": "0.5-1.0 h",
+   "uk_cost_range": "\u00a360-\u00a3180",
+   "cost_note": "Price requires local parts/labour verification."
+  },
+  "safety": {
+   "level": "SAFE",
+   "reason": "TEST FIXTURE deliberately too low",
+   "precautions": []
+  },
+  "urgency": "Within a week",
+  "confidence": {
+   "percent": 92,
+   "level": "HIGH",
+   "reasons": [
+    "Code and lamps agree"
+   ],
+   "limiting_factors": []
+  },
+  "missing_information": [],
+  "photo_requests": [],
+  "sources_used": [
+   "S1",
+   "S99"
+  ],
+  "cannot_verify": [
+   "Hub nut torque: tighten to 181 Nm (TEST FIXTURE torque figure that must be flagged)"
+  ]
+ },
+ "diagnosis_abs_followup": {
+  "status": "diagnosis",
+  "reply": "TEST FIXTURE: Okay. That changes the diagnostic path. The next priorities are wiring, connector, power supply, reluctor/bearing and ABS module.",
+  "vehicle_identification": {
+   "make": "Honda",
+   "model": "Civic",
+   "generation": "10th generation",
+   "body_style": "hatchback",
+   "year_range": "2017-2022",
+   "status": "LIKELY",
+   "basis": "Profile"
+  },
+  "likely_issue": "Wiring/connector fault in the front-right sensor circuit",
+  "why": "TEST FIXTURE: a new sensor did not cure it.",
+  "evidence": [
+   {
+    "finding": "Sensor already replaced",
+    "source": "user",
+    "strength": "CONFIRMED"
+   }
+  ],
+  "conflicts": [],
+  "causes": [
+   {
+    "cause": "Wiring or connector",
+    "likelihood": "HIGH",
+    "percent": null,
+    "status": "POSSIBLE",
+    "supporting": "New sensor did not fix it",
+    "against": ""
+   },
+   {
+    "cause": "Tone ring / bearing",
+    "likelihood": "MEDIUM",
+    "percent": null,
+    "status": "POSSIBLE",
+    "supporting": "",
+    "against": ""
+   },
+   {
+    "cause": "ABS module or its supply",
+    "likelihood": "LOW",
+    "percent": null,
+    "status": "POSSIBLE",
+    "supporting": "",
+    "against": ""
+   }
+  ],
+  "dtc_analysis": [],
+  "decision_tree": [
+   {
+    "step": 1,
+    "check": "Continuity sensor-to-module",
+    "if_yes": "Check tone ring",
+    "if_no": "Repair harness"
+   }
+  ],
+  "tests": [],
+  "confirmation_criteria": [],
+  "repair": {
+   "recommended": "Test the harness before replacing anything else.",
+   "parts": [],
+   "difficulty": "Advanced DIY",
+   "labour_time": "1 h diagnosis",
+   "uk_cost_range": "",
+   "cost_note": "Price requires local parts/labour verification."
+  },
+  "safety": {
+   "level": "CAUTION",
+   "reason": "ABS may be inactive",
+   "precautions": [
+    "Leave extra stopping distance"
+   ]
+  },
+  "urgency": "Soon",
+  "confidence": {
+   "percent": 55,
+   "level": "MEDIUM",
+   "reasons": [],
+   "limiting_factors": [
+    "No measurements yet"
+   ]
+  },
+  "missing_information": [],
+  "photo_requests": [],
+  "sources_used": [],
+  "cannot_verify": []
+ },
+ "diagnosis_overconfident": {
+  "status": "diagnosis",
+  "reply": "TEST FIXTURE: deliberately overconfident answer used to check the confidence limits and safety floor.",
+  "vehicle_identification": {
+   "make": "",
+   "model": "",
+   "generation": "",
+   "body_style": "",
+   "year_range": "",
+   "status": "UNKNOWN",
+   "basis": ""
+  },
+  "likely_issue": "TEST FIXTURE cause",
+  "why": "TEST FIXTURE",
+  "evidence": [
+   {
+    "finding": "Symptom described",
+    "source": "description",
+    "strength": "POSSIBLE"
+   }
+  ],
+  "conflicts": [],
+  "causes": [
+   {
+    "cause": "TEST FIXTURE cause A",
+    "likelihood": "HIGH",
+    "percent": 88,
+    "status": "POSSIBLE",
+    "supporting": "",
+    "against": ""
+   },
+   {
+    "cause": "TEST FIXTURE cause B",
+    "likelihood": "LOW",
+    "percent": 12,
+    "status": "POSSIBLE",
+    "supporting": "",
+    "against": ""
+   }
+  ],
+  "dtc_analysis": [],
+  "decision_tree": [
+   {
+    "step": 1,
+    "check": "TEST FIXTURE",
+    "if_yes": "",
+    "if_no": ""
+   }
+  ],
+  "tests": [
+   {
+    "name": "TEST FIXTURE test",
+    "how": "",
+    "expected": "",
+    "interpretation": "",
+    "tools": "",
+    "safety_note": ""
+   }
+  ],
+  "confirmation_criteria": [],
+  "repair": {
+   "recommended": "TEST FIXTURE",
+   "parts": [],
+   "difficulty": "Unknown",
+   "labour_time": "",
+   "uk_cost_range": "",
+   "cost_note": "Price requires local parts/labour verification."
+  },
+  "safety": {
+   "level": "SAFE",
+   "reason": "TEST FIXTURE",
+   "precautions": []
+  },
+  "urgency": "",
+  "confidence": {
+   "percent": 95,
+   "level": "HIGH",
+   "reasons": [],
+   "limiting_factors": []
+  },
+  "missing_information": [],
+  "photo_requests": [],
+  "sources_used": [
+   "S1"
+  ],
+  "cannot_verify": []
+ }
+}

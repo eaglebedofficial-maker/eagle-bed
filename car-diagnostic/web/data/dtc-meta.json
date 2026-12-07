@@ -1,0 +1,125 @@
+{
+ "codes": 12128,
+ "by_letter": {
+  "P": 8188,
+  "B": 1447,
+  "C": 966,
+  "U": 1527
+ },
+ "makes": [
+  "ACURA",
+  "AUDI",
+  "BMW",
+  "BUICK",
+  "CADILLAC",
+  "CHEVROLET",
+  "CHRYSLER",
+  "DODGE",
+  "FORD",
+  "GEO",
+  "GM",
+  "GMC",
+  "HONDA",
+  "INFINITI",
+  "JAGUAR",
+  "JEEP",
+  "KIA",
+  "LEXUS",
+  "LINCOLN",
+  "MAZDA",
+  "MERCEDES-BENZ",
+  "MERCURY",
+  "MITSUBISHI",
+  "NISSAN",
+  "OLDSMOBILE",
+  "PLYMOUTH",
+  "PONTIAC",
+  "SATURN",
+  "SUBARU",
+  "SUZUKI",
+  "TOYOTA",
+  "UNATTRIBUTED",
+  "VOLKSWAGEN"
+ ],
+ "sister_brands": {
+  "HONDA": [
+   "ACURA"
+  ],
+  "ACURA": [
+   "HONDA"
+  ],
+  "TOYOTA": [
+   "LEXUS"
+  ],
+  "LEXUS": [
+   "TOYOTA"
+  ],
+  "NISSAN": [
+   "INFINITI"
+  ],
+  "INFINITI": [
+   "NISSAN"
+  ],
+  "FORD": [
+   "LINCOLN",
+   "MERCURY"
+  ],
+  "LINCOLN": [
+   "FORD",
+   "MERCURY"
+  ],
+  "MERCURY": [
+   "FORD",
+   "LINCOLN"
+  ],
+  "CHEVROLET": [
+   "GM",
+   "GMC",
+   "BUICK",
+   "CADILLAC",
+   "PONTIAC",
+   "OLDSMOBILE",
+   "SATURN"
+  ],
+  "GM": [
+   "CHEVROLET",
+   "GMC",
+   "BUICK",
+   "CADILLAC",
+   "PONTIAC",
+   "OLDSMOBILE",
+   "SATURN"
+  ],
+  "VOLKSWAGEN": [
+   "AUDI"
+  ],
+  "AUDI": [
+   "VOLKSWAGEN"
+  ],
+  "CHRYSLER": [
+   "DODGE",
+   "JEEP",
+   "PLYMOUTH"
+  ],
+  "DODGE": [
+   "CHRYSLER",
+   "JEEP",
+   "PLYMOUTH"
+  ],
+  "JEEP": [
+   "CHRYSLER",
+   "DODGE"
+  ],
+  "KIA": [
+   "HYUNDAI"
+  ],
+  "HYUNDAI": [
+   "KIA"
+  ]
+ },
+ "sources": {
+  "dtc-database": "github.com/Wal33D/dtc-database (MIT). Collection method undocumented upstream.",
+  "vehicle-db": "github.com/driveforgelabs/vehicle-db (MIT). Rows tagged 'upstream' were imported from dtc-database."
+ },
+ "caveat": "Descriptions come from community-maintained databases, not OEM service information. Manufacturer-specific meanings must be confirmed against the maker's service data."
+}
