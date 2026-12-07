@@ -32,3 +32,12 @@
 
 ## 2026-12-03 (daily autopilot)
 - /blogs/news/how-do-ottoman-beds-work (Article 1003914953035): added a 4th "Related guides" item linking to /blogs/news/new-year-bedroom-upgrade-ottoman-bed; nothing else changed. Backup: ops/backups/2026-12-03_article_how-do-ottoman-beds-work_body.html.
+
+## 2026-12-07 monthly search market-share review (OpenRush index, UK, 15 money terms)
+| Site | Terms ranked (of 15) | Top 10 | Est. organic visits/mo |
+|---|---|---|---|
+| eaglebed.co.uk | 2 (gas lift ottoman bed #26, wingback bed #28) | 0 | ~3 |
+| plushfurniture.co.uk | 2 (ottoman divan base #20, wingback bed #36) | 0 | ~2 |
+| ottoman-bed.co.uk | 7 (gas lift ottoman bed #6, side lift ottoman bed #12, small double ottoman bed #33, ottoman bed king size #33, ottoman bed double #38) | 1 | ~109 |
+| divanbasedirect.co.uk | 7 (divan bed with drawers #5, side lift ottoman bed #6, ottoman divan base #6, divan bed #22, gas lift ottoman bed #23) | 3 | ~134 |
+Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift Ottoman Storage Base product), divan bed with drawers (1,300/mo; /collections/storage-beds-with-drawers), ottoman divan base (390/mo; /collections/divan-ottoman-beds). Index data, confidence 0.7.

@@ -41,6 +41,8 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - 15 Dec: Feb collection/guide prep (R23).
 - 20 Jan 2027: optional Valentine's refresh on /collections/headboards and /collections/upholstered-beds.
 - DONE 2 Dec: /collections/small-double-beds SEO title + meta to target 'small double bed size' / 'size of small double bed' (58+18 impr/wk, pos 17 and 12.7, 0 clicks): lead with '4ft, 120 x 190 cm'. Back up first, facts only. Measure 16 Dec.
+- 9 Dec: SEO title+meta (facts only, back up first) for (a) /products/side-lift-ottoman-gas-lift-storage-bed to lead with 'Side Lift Ottoman Bed' (2,400/mo, competitors #6/#12); (b) /collections/storage-beds-with-drawers to lead with 'Divan Beds with Drawers' (1,300/mo); (c) /collections/divan-ottoman-beds to lead with 'Ottoman Divan Base' (390/mo). Measure 6 Jan.
+- 4 Jan 2027 (first Monday): monthly market-share review, same 15 terms.
 - 8 Dec: measure ottoman guide title/meta change (baseline 27 Oct-23 Nov: 7 clicks, 1,487 impr, CTR 0.47%, pos 7.1).
 - 1 Mar 2027: Easter line on /collections/small-double-beds only with a real offer.
 - 1 Jul / 1 Aug 2027: student bed volumes; student/first-home paragraph on /collections/small-double-beds and /pages/single-beds-3ft-uk.
