@@ -59,3 +59,12 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
 - Small Double was kept on purpose: it is the best-selling size (Side Lift Small Double sold 6 times since Aug).
 - Budget not changed (£25/day). Backup and how to undo it: ops/backups/2026-12-07_pmax_listing_groups.txt
 - Review on 21 Dec together with the negative keywords.
+
+## 7 Dec 2026: basket and price fix built on a COPY of the live theme (not live yet)
+- Copy: "Eagle Bed – basket & Double price (DRAFT 7 Dec)" gid://shopify/OnlineStoreTheme/214723232075 (live theme untouched).
+- snippets/eb3d-card.liquid: product cards lead with the Standard Double price (labelled "Double"), with "All sizes from £x" below.
+  Falls back to the old lowest-price display for products without a Double size.
+- sections/eb3d-cart.liquid: new "Estimated delivery" row (3–5 working days, weekends and GB bank holidays skipped,
+  e.g. "Fri 11 – Mon 14 Dec") in the order summary and the mobile checkout bar. Free returns and Klarna/Clearpay
+  lines were already in the basket.
+- Waiting for the owner to check and say "publish".

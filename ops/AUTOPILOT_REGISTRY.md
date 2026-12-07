@@ -51,3 +51,6 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - 8 Dec: measure ottoman guide title/meta change (baseline 27 Oct-23 Nov: 7 clicks, 1,487 impr, CTR 0.47%, pos 7.1).
 - 1 Mar 2027: Easter line on /collections/small-double-beds only with a real offer.
 - 1 Jul / 1 Aug 2027: student bed volumes; student/first-home paragraph on /collections/small-double-beds and /pages/single-beds-3ft-uk.
+- PREPARED 7 Dec: theme copy "Eagle Bed – basket & Double price (DRAFT 7 Dec)" (214723232075). Cards show the Double price,
+  and the basket shows an estimated delivery window. Preview: https://0whctf-mu.myshopify.com/collections/all?preview_theme_id=214723232075
+  Owner must check it and say "publish" (publishing the copy replaces the live theme, so publish soon or re-copy any later live edits).
