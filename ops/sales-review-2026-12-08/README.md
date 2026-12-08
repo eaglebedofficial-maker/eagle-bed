@@ -62,3 +62,22 @@ Changes
 - New smart collections (published to the Online Store): /collections/single-beds (lowest price first), /collections/boucle-beds, /collections/kids-wingback-beds, each with unique copy and an FAQ-free intro using BRIEF facts only.
 - Main menu: Beds now also lists Single Beds, Double Beds and Bouclé Beds; Kids Beds lists All Kids Beds and Kids Wingback Beds. Backup in ops/backups/main-menu-2026-12-08.json.
 - Gemini API key in the environment is rejected (API_KEY_INVALID), so the daily video agent cannot make videos until the owner adds a working key.
+
+## Fourth round: ROAS vs Sleep&Bed (8 Dec, owner: "S&B 6.8, we are 1.7")
+
+Last 30 days (8 Nov to 7 Dec), Google Ads, read-only for Sleep&Bed:
+
+| | Spend | Sales value | ROAS | Clicks | Conversions | Conv. rate |
+|---|---|---|---|---|---|---|
+| Eagle (PMax, 1 asset group) | £954 | £2,276 | 2.4 | 1,449 | 4 | 0.28% |
+| Sleep&Bed (2 PMax + brand Search) | £1,282 | £8,683 | 6.8 | 2,570 | 20 | 0.78% |
+
+Both count sales with one purchase action, so the comparison is fair. The gap is conversion rate (S&B turns ~3x more clicks into orders), and S&B splits spend: PMax by category (ottoman / divan / rest), a "Focus" PMax on double & king, and £3/day brand Search (ROAS ~23).
+
+Change made (Eagle 1980382450 only): excluded 70 variant item IDs of 3 products that took ad money for 90 days and do not sell:
+- Line Bumper Ottoman Divan (15524049420619, 5 variants): ~£170 ad spend in 90 days, 0 sales in 365 days.
+- Line Ambassador (15524048830795, 60 variants): ~£140 ad spend, 1 sale in 365 days.
+- Stone Premium (15524051091787, 5 variants): ~£70 ad spend, 0 sales in 365 days.
+Filters 6746837045~15685337375 and ~15686591452 to ~15686591656. The products are still on the website.
+
+Funnel (Shopify, 30 days, search visitors): 1,147 sessions, 128 add to cart, 24 reached checkout, 2 orders. Most loss is cart to checkout. The abandoned-checkout automation status still cannot be read by API; the owner must check Marketing > Automations (see ops/email/flows/SETUP.md).
