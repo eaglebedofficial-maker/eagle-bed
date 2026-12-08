@@ -54,3 +54,11 @@ Changes
 - Google review requests sent to 7 buyers (#1038, #1039, #1041, #1042, #1043, #1046, #1047). Skipped: open owner issues (#1044, #1048, #1051, #1054), trade #1045, and orders too recent to be delivered.
 - CEO sprint routine now runs daily (10:23). Owner orders written to HQ memory/business (newest wins).
 - Social post routine: Christmas line + single "from" price until 25 Dec; Black Friday text removed.
+
+## Third round, 8 Dec (owner: "focus on all products, make every product show on Google")
+
+- PMax listing groups: the "everything else" node changed from EXCLUDED to INCLUDED, so every product in the Merchant feed is now eligible. Only the Grand Extra-Tall Panel Bed's 5 variants stay excluded (about £131 in 30 days, 0 ad sales). Google showed no feed disapprovals: every NOT_ELIGIBLE item said only "No campaigns advertising this product".
+- Product SEO check: all 143 active products already have an SEO title, an SEO description and alt text on every image (589 images checked). Nothing missing.
+- New smart collections (published to the Online Store): /collections/single-beds (lowest price first), /collections/boucle-beds, /collections/kids-wingback-beds, each with unique copy and an FAQ-free intro using BRIEF facts only.
+- Main menu: Beds now also lists Single Beds, Double Beds and Bouclé Beds; Kids Beds lists All Kids Beds and Kids Wingback Beds. Backup in ops/backups/main-menu-2026-12-08.json.
+- Gemini API key in the environment is rejected (API_KEY_INVALID), so the daily video agent cannot make videos until the owner adds a working key.
