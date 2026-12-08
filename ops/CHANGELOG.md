@@ -47,3 +47,7 @@
 - 21 published News articles: descriptive collection anchors and 3 related-guide links each (backups in ops/backups/2026-11-29_articles/).
 - how-to-choose-upholstered-bed-uk now links /pages/uk-bed-buying-guide (it previously linked the redirected 2026 guide).
 - Anchor fix: 'upholstered velvet beds' changed to 'upholstered beds' (3 articles); 'children's mattresses' changed to 'mattresses' (kids guide).
+
+## 2026-12-01 to 12-08: Black Friday clean-up (t01, t02)
+- Scheduled check on 1 Dec: the eb-seasonal Black Friday paragraph was already gone from /collections/ottoman-beds and /collections/small-double-beds.
+- Prices: the sale was ended in the store (most variants updated around 00:07-00:29 UTC on 1 Dec; the rest by 8 Dec), not by Claude. Checked 8 Dec: 0 of 1,295 variants have a compare-at price, and the prices equal the pre-sale compare-at values. No price writes were made by Claude.
