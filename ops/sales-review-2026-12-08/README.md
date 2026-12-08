@@ -29,3 +29,11 @@ Human funnel 30d: 1,946 sessions -> 225 add to cart -> 53 checkout -> 10 orders.
 
 ## Not changed (owner decision)
 - Prices. Matching Sleep&Bed needs cost data (still parked).
+
+## Follow-up (owner decision: keep prices, push value)
+
+- Prices unchanged.
+- PMax asset group 6746837045 already carried the value points: "Made in Dewsbury", "5-Year Frame Warranty", "Free Delivery Across GB", "14-Day Free Returns", plus matching descriptions.
+- Added promotion asset 446786053184 to PMax campaign 24218981435: 10% off "Handmade Beds", code CHRISTMAS26, Christmas, 8–25 Dec 2026. It ends automatically.
+- Replaced duplicate headline "Upholstered beds by hand" (438246568901) with "10% Off With Code CHRISTMAS26" (446786051852).
+- Reminder scheduled for 26 Dec to swap the headline back.
