@@ -37,3 +37,20 @@ Human funnel 30d: 1,946 sessions -> 225 add to cart -> 53 checkout -> 10 orders.
 - Added promotion asset 446786053184 to PMax campaign 24218981435: 10% off "Handmade Beds", code CHRISTMAS26, Christmas, 8–25 Dec 2026. It ends automatically.
 - Replaced duplicate headline "Upholstered beds by hand" (438246568901) with "10% Off With Code CHRISTMAS26" (446786051852).
 - Reminder scheduled for 26 Dec to swap the headline back.
+
+## Second round, 8 Dec (owner message: single prices, Christmas banner, £40, reviews, daily agents)
+
+Findings
+- Google Ads: the PMax listing groups only advertised about 9 products. Proven ad sellers were excluded ("No campaigns advertising this product"): Ottoman Gas Lift Divan Base single, Side Lift base single, Line Kids Velvet Bed, Mirror Strip Sunrise Bed, Cloud Teddy single.
+- Homepage cards already showed the cheapest (single) price, but with no "From" or size label, so it read like a full price.
+- Shopify "Best sellers" collection did not contain the 5 real top sellers by units (last 365 days).
+- A CHRISTMAS26 promotion asset already existed (446768816233, added 7 Dec), so today's duplicate (446786053184) was unlinked.
+
+Changes
+- PMax 24218981435: added 14 listing-group units (all variants of Line Kids Velvet, Mini Line Wingback Kids, Mirror Strip Sunrise; singles of Ottoman Gas Lift base, Side Lift base, Cloud Teddy).
+- Budget 15854162607: £30 → £40/day (owner limit). The 26 Dec January-sale routine also sets £40; the 1 Feb routine sets £30.
+- Best sellers collection 697411010891: added Side Lift base, Ottoman Gas Lift base, Line Kids Velvet, Royal Chesterfield, Mirror Strip Sunrise; top 8 ordered by units sold.
+- Live theme 214278144331 (saved, NOT yet published, needs the owner's yes): cards show "From £X" + "Price for Single (3FT)"; homepage hero line "Christmas sale: 10% off with code CHRISTMAS26".
+- Google review requests sent to 7 buyers (#1038, #1039, #1041, #1042, #1043, #1046, #1047). Skipped: open owner issues (#1044, #1048, #1051, #1054), trade #1045, and orders too recent to be delivered.
+- CEO sprint routine now runs daily (10:23). Owner orders written to HQ memory/business (newest wins).
+- Social post routine: Christmas line + single "from" price until 25 Dec; Black Friday text removed.
