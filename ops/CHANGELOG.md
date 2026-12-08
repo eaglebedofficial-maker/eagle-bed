@@ -41,3 +41,6 @@
 | ottoman-bed.co.uk | 7 (gas lift ottoman bed #6, side lift ottoman bed #12, small double ottoman bed #33, ottoman bed king size #33, ottoman bed double #38) | 1 | ~109 |
 | divanbasedirect.co.uk | 7 (divan bed with drawers #5, side lift ottoman bed #6, ottoman divan base #6, divan bed #22, gas lift ottoman bed #23) | 3 | ~134 |
 Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift Ottoman Storage Base product), divan bed with drawers (1,300/mo; /collections/storage-beds-with-drawers), ottoman divan base (390/mo; /collections/divan-ottoman-beds). Index data, confidence 0.7.
+
+## 2026-12-08
+- Measured ottoman guide SEO title/meta change (24 Nov): 24-30 Nov 3 clicks/560 impr, 1-7 Dec 0/444 (pos 7.9). No CTR gain yet vs 0.47% baseline; re-measure 22 Dec.
