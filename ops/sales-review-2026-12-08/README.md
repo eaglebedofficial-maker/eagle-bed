@@ -81,3 +81,8 @@ Change made (Eagle 1980382450 only): excluded 70 variant item IDs of 3 products 
 Filters 6746837045~15685337375 and ~15686591452 to ~15686591656. The products are still on the website.
 
 Funnel (Shopify, 30 days, search visitors): 1,147 sessions, 128 add to cart, 24 reached checkout, 2 orders. Most loss is cart to checkout. The abandoned-checkout automation status still cannot be read by API; the owner must check Marketing > Automations (see ops/email/flows/SETUP.md).
+
+## Temu (8 Dec, owner: list all store products on Temu, old listings can be removed)
+
+Temu is a Shopify sales channel (publication 354646688075). Before: 128 products on the Temu channel, 145 on the Online Store. Published the 17 website products that were missing (Grey Button-Tufted Platform Storage, Aurora Fan Panel, Aurora Luxury Vertical Panel, Windsor Chesterfield, Regal Luxe, Regal Goldline, Royal Chesterfield, Hampton Panel, Aurora Vertical Panel, Regal Haven, Amber Sunrise, Regal Panel, Prism Geometric, Aurora Line Tufted, Elegant Panel, Fluted Velvet, Grand Extra-Tall). After: 145 on Temu = every product on the website.
+Not done from here: deleting and re-creating listings inside Temu Seller Center. Shopify's API cannot see the Temu side (listing status, approvals, compliance checks); the owner does that in Shopify admin > Temu app. 42 active products that are NOT on the website were not sent to Temu.
