@@ -50,7 +50,7 @@ Changes
 - PMax 24218981435: added 14 listing-group units (all variants of Line Kids Velvet, Mini Line Wingback Kids, Mirror Strip Sunrise; singles of Ottoman Gas Lift base, Side Lift base, Cloud Teddy).
 - Budget 15854162607: £30 → £40/day (owner limit). The 26 Dec January-sale routine also sets £40; the 1 Feb routine sets £30.
 - Best sellers collection 697411010891: added Side Lift base, Ottoman Gas Lift base, Line Kids Velvet, Royal Chesterfield, Mirror Strip Sunrise; top 8 ordered by units sold.
-- Live theme 214278144331 (saved, NOT yet published, needs the owner's yes): cards show "From £X" + "Price for Single (3FT)"; homepage hero line "Christmas sale: 10% off with code CHRISTMAS26".
+- Live theme 214278144331 (published 8 Dec after the owner said yes): cards show "From £X" + "Price for Single (3FT)"; homepage hero line "Christmas sale: 10% off with code CHRISTMAS26".
 - Google review requests sent to 7 buyers (#1038, #1039, #1041, #1042, #1043, #1046, #1047). Skipped: open owner issues (#1044, #1048, #1051, #1054), trade #1045, and orders too recent to be delivered.
 - CEO sprint routine now runs daily (10:23). Owner orders written to HQ memory/business (newest wins).
 - Social post routine: Christmas line + single "from" price until 25 Dec; Black Friday text removed.
