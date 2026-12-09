@@ -44,3 +44,9 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
 
 ## 2026-12-08
 - Measured ottoman guide SEO title/meta change (24 Nov): 24-30 Nov 3 clicks/560 impr, 1-7 Dec 0/444 (pos 7.9). No CTR gain yet vs 0.47% baseline; re-measure 22 Dec.
+
+## 2026-12-09 (daily autopilot)
+- SEO title + meta for 3 gap pages (from 7 Dec market-share review); facts only, price from live (£249.99). Backup: ops/backups/2026-12-09_gap_pages_seo.json.
+  - /products/side-lift-ottoman-gas-lift-storage-bed -> "Side Lift Ottoman Bed Base | Gas Lift Storage | Eagle Bed" (target: side lift ottoman bed, 2,400/mo)
+  - /collections/storage-beds-with-drawers -> "Divan Beds with Drawers UK | Storage Beds | Eagle Bed" (target: divan bed with drawers, 1,300/mo)
+  - /collections/divan-ottoman-beds -> "Ottoman Divan Base UK | Gas Lift Divan Beds | Eagle Bed" (target: ottoman divan base, 390/mo)
