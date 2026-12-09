@@ -86,3 +86,9 @@ Funnel (Shopify, 30 days, search visitors): 1,147 sessions, 128 add to cart, 24 
 
 Temu is a Shopify sales channel (publication 354646688075). Before: 128 products on the Temu channel, 145 on the Online Store. Published the 17 website products that were missing (Grey Button-Tufted Platform Storage, Aurora Fan Panel, Aurora Luxury Vertical Panel, Windsor Chesterfield, Regal Luxe, Regal Goldline, Royal Chesterfield, Hampton Panel, Aurora Vertical Panel, Regal Haven, Amber Sunrise, Regal Panel, Prism Geometric, Aurora Line Tufted, Elegant Panel, Fluted Velvet, Grand Extra-Tall). After: 145 on Temu = every product on the website.
 Not done from here: deleting and re-creating listings inside Temu Seller Center. Shopify's API cannot see the Temu side (listing status, approvals, compliance checks); the owner does that in Shopify admin > Temu app. 42 active products that are NOT on the website were not sent to Temu.
+
+## Correction (9 Dec 00:05): Grand Extra-Tall back in the ads
+
+Orders #1055 (£836.96) and #1056 (£629.97) on 8 Dec were both Grand Extra-Tall King, and both first arrived from Google PMax (utm google/cpc, pmax_all_products). Google Ads had shown this bed as "£131, 0 sales", but that was wrong: Google's own tracking misses some sales. Removed the 5 UNIT_EXCLUDED nodes (6746837045~15675078264/67/70/73/76), so it is advertised again.
+Lesson for the agents: before excluding a product, check Shopify orders with first-visit utm google/cpc, not only Google Ads conversions. The other 3 exclusions stand (Shopify shows 0, 1 and 0 sales in 365 days from any source).
+Shopify-confirmed Google-ad orders 8 Nov to 8 Dec: #1040, #1042, #1046, #1055, #1056 = £3,113.09 for about £1,000 spend (~3.1x).
