@@ -34,7 +34,8 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - DONE 24 Nov (moved from 17 Nov): re-measure 19–20 Oct changes vs baselines; measure guest-bedroom-bed-guide-uk ('guest bedroom', 'best bed for guest room').
 - DONE 24 Nov: ottoman guide /blogs/news/how-do-ottoman-beds-work has 352 impressions at position 6.6 but 1 click (CTR 0.3%) — rewrite its SEO title + meta description only (facts only, back up first, log in CHANGELOG); measure on 8 Dec.
 - DONE 26 Nov: Search Console review of ottoman size collections (29 Oct-25 Nov): small-double-ottoman-beds 393 impr, 0 clicks, pos 46.2; king-size-ottoman-beds 3 impr, pos 13.3. Some traction but weak, so double + single ottoman collections moved to PREPARED (new published pages need owner yes). Re-check 10 Dec.
-- 10 Dec: re-check small-double/king-size ottoman collection impressions and position.
+- DONE 10 Dec: ottoman size collections 12 Nov-9 Dec: small-double 652 impr / 2 clicks pos 40.9; double 21 impr pos 39; king 1 impr; single none yet. Re-check 7 Jan.
+- 7 Jan 2027: re-check small-double/double/single/king ottoman collections in GSC.
 - DONE 1 Dec: Black Friday paragraphs removed from ottoman-beds + small-double-beds; sale prices already restored by owner. New-year article publishes 1 Dec 09:00 UTC.
 - DONE 2 Dec: new-year article verified live; link added from /collections/ottoman-beds.
 - DONE 3 Dec: add one link to the new-year article in the 'Related guides' list of /blogs/news/how-do-ottoman-beds-work (back up body first).
@@ -42,6 +43,7 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - 20 Jan 2027: optional Valentine's refresh on /collections/headboards and /collections/upholstered-beds.
 - DONE 2 Dec: /collections/small-double-beds SEO title + meta to target 'small double bed size' / 'size of small double bed' (58+18 impr/wk, pos 17 and 12.7, 0 clicks): lead with '4ft, 120 x 190 cm'. Back up first, facts only. Measure 16 Dec.
 - DONE 9 Dec: SEO title+meta (facts only, back up first) for (a) /products/side-lift-ottoman-gas-lift-storage-bed to lead with 'Side Lift Ottoman Bed' (2,400/mo, competitors #6/#12); (b) /collections/storage-beds-with-drawers to lead with 'Divan Beds with Drawers' (1,300/mo); (c) /collections/divan-ottoman-beds to lead with 'Ottoman Divan Base' (390/mo). Measure 6 Jan.
+- 26 Dec: check no HQ posts after 25 Dec mention CHRISTMAS26 / Christmas sale.
 - 4 Jan 2027 (first Monday): monthly market-share review, same 15 terms.
 - DONE 8 Dec: ottoman guide title/meta measure - after change 24 Nov-7 Dec 3 clicks / 1,004 impr (CTR 0.30%, pos ~8) vs baseline CTR 0.47%: no gain yet, too early.
 - 22 Dec: re-measure ottoman guide with 28 days (24 Nov-21 Dec); if CTR still < 0.5%, try a question-style title ('Gas Lift Bed Meaning: How Ottoman Beds Work').

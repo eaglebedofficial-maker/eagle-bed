@@ -33,3 +33,6 @@ Store: Eagle Bed, www.eaglebed.co.uk (Shopify 0whctf-mu). HQ: https://claude.ai/
 
 ## Black Friday 2026 (seen 24 Nov)
 Prices cut 10% with compare-at prices on 23 Nov (owner/HQ, not autopilot). Posts say: 10% off every bed and mattress until Monday 30 November, no code needed. Prices must go back after 30 Nov - owner's job; remind on 1 Dec.
+
+## Christmas sale 2026 (seen 10 Dec)
+Discount code CHRISTMAS26: 10% off, active 7 Dec - 25 Dec 23:59 UTC, title says 'owner approved 7 Dec 2026'. HQ posts say 'CHRISTMAS SALE: 10% off with code CHRISTMAS26 until 25 December' - verified true. After 25 Dec, check no posts still mention it.
