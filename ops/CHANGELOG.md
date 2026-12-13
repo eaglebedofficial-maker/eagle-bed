@@ -1,4 +1,8 @@
 # Eagle Bed change log (rebuilt 4 Nov 2026; earlier log lost with the scratchpad — see git history and HQ memory notes)
+## 2026-12-13 (owner-ordered Google Ads review)
+- Added 19 phrase negatives to PMax campaign 24218981435 on the owner's instruction: topnotch furnishers, comfy deluxe, everestbeds, everest beds, audreamy, william taylor, atlanta beds, hale & hale, slumbre, al sultan, ayzlan, darsons, bay beds, wolsey, midas beds, dusk beds, moorcroft, pscl, trustpilot. Undo: remove in Google Ads campaign negative keywords.
+- No budget/bid/product changes. Plan + owner to-do: docs/03-google-ads-rescue-plan.md.
+
 ## 4 Nov 2026
 - FB/IG: posted 4 Nov 18:00 Vegas Luxury Bed (IG carousel id 18119848231975266; FB post 466446689880866_122226457142559693).
 - HQ posts 1–4 Nov (11) marked status "skipped" (social post task did not run) so they are not posted late in a burst.
