@@ -8,6 +8,10 @@
 - Installed 27 skills from pm-claude-skills (ecommerce, growth, social) in .claude/skills.
 - 10 more competitor phrase negatives added to PMax (from the Ads Guardian test run): dfs, 1 click beds, majestic bedrooms, elitebed, sosoftbeds, so soft beds, macba, bedroomking, johnstone, crafted beds. Unclear names (monaco, pristine, barron, obs, pascal, clyde, adora, elephant) left for the owner.
 - Checked #1055/#1056: different customers, both paid, no refunds.
+- PMax restructure on the owner's instruction: new asset groups 6784824641 'Ottoman & Divan Storage Beds' (product type ottoman bed + divan bed, URL /collections/ottoman-beds) and 6784824674 'Tall Headboard, Wingback & Chesterfield Beds' (custom label wingback + chesterfield + 5 Grand Extra-Tall items, URL /collections/wingback-beds). They reuse existing images/videos/descriptions and add new headlines + 14 search themes each. Asset Group 1 kept as catch-all. Undo: pause the new asset groups.
+- 6 callouts added to the campaign (Handmade in Dewsbury, Free GB Delivery, 5-Year Frame Warranty, 14-Day Free Returns, Klarna & Clearpay, Choose Your Colour).
+- Reminder scheduled for 26 Dec 08:13 UK to remove the CHRISTMAS26 headline + promotion.
+- docs/04-paid-acquisition-plan.md written (targets: ROAS 5x near-term, scale/kill rules).
 
 ## 4 Nov 2026
 - FB/IG: posted 4 Nov 18:00 Vegas Luxury Bed (IG carousel id 18119848231975266; FB post 466446689880866_122226457142559693).
