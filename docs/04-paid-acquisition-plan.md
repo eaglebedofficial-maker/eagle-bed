@@ -68,3 +68,11 @@ Also on the campaign:
 1. **Confirm your gross margin** (roughly what % of the price is left after materials, labour and delivery). That sets the real break-even point.
 2. Unclear search names, which may be competitors or bed styles: monaco, pristine, barron, obs, pascal, clyde, adora, elephant.
 3. The 9 feed items with brand "sleepbeds" / "sleepandbeds": should they be in Google Shopping at all?
+
+## UPDATE 13 Dec (later): owner says profit is about 8%
+- At £565 AOV, 8% profit is about £45 per order. **Break-even ROAS = 12.5x** (if the 8% is before ad spend).
+- Last 14 days: ad sales £1,466.93 → about £117 profit against £456.98 spend, so **about £340 lost**.
+- **CHRISTMAS26 (10% off) is larger than the 8% margin**, so discounted orders likely lose money before ads.
+- Action taken: Asset Group 1 (catch-all) PAUSED, so spend goes only to the Ottoman/Divan and Tall Headboard/Wingback/Chesterfield groups.
+- The targets in section 1 (5x) are NOT profitable at 8%. The real fix is margin: higher prices on the ad-advertised products, no blanket discounts, add-ons (mattress, headboard upgrade) to lift order value, and more organic/email sales that carry no ad cost.
+- Decision for the owner: (a) is the 8% before or after ad spend? (b) cut the budget from £40/day to £20–25/day until true ROAS is above break-even?
