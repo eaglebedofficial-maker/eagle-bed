@@ -50,3 +50,9 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
   - /products/side-lift-ottoman-gas-lift-storage-bed -> "Side Lift Ottoman Bed Base | Gas Lift Storage | Eagle Bed" (target: side lift ottoman bed, 2,400/mo)
   - /collections/storage-beds-with-drawers -> "Divan Beds with Drawers UK | Storage Beds | Eagle Bed" (target: divan bed with drawers, 1,300/mo)
   - /collections/divan-ottoman-beds -> "Ottoman Divan Base UK | Gas Lift Divan Beds | Eagle Bed" (target: ottoman divan base, 390/mo)
+
+## 2026-12-13 (owner-requested full review, evening)
+- Read-only review of Shopify orders/sessions (90 days), Meta ad accounts, the live mobile product page, basket and checkout hand-off. No store, theme, price, ad or schedule changes made.
+- Checked live on a phone-sized browser: Grand Extra-Tall product page loads (~2.3s), required options validate, add to basket works, basket shows the right total (£469.98 for King + metal ottoman) and "Checkout securely".
+- Findings: 16 orders / £8,499 in the last 30 days (last order #1057 on 9 Dec). UK sessions ~50 a day. PMax traffic: 920 UK sessions -> 105 baskets -> 20 checkouts. Unpaid traffic: 571 sessions -> 9 completed checkouts. No product has a review (Judge.me rating_count empty on all checked). Meta ads: no spend in 90 days. OpenRush credits used up again; Supermetrics trial expired 8 Sep.
+- Added skill .claude/skills/eagle-bed-sales-writer (SKILL.md + examples.md): one place for the shop's facts, banned claims and formats for video scripts, Meta/Google ad copy, captions, saved-basket call script, review request and AI image/video prompts.
