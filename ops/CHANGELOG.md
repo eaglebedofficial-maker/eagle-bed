@@ -56,3 +56,4 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
 - Product page (sections/eb3d-product.liquid, live theme 214278144331 "Eagle Bed – alt text fix 2 Dec 2026"): added a "Your total" box above Add to basket (bed price + chosen option charges) and the same total in the sticky bar; new section setting total_label. SAVED, NOT PUBLISHED - owner publishes. Before: the page only showed the base size price plus "additional charge of £X", so the real total first appeared in the basket.
 - Not changed: ads, budget, prices, checkout button. OpenRush (402) and Supermetrics data queries (trial expired) unavailable; the Supermetrics audit ran.
 - To check: #1055 (£836.96) and #1056 (£629.97) placed 43 seconds apart on 8 Dec, same bed, size, fabric and colour - possible duplicate order.
+- 13 Dec: owner said yes in chat; "Your total" product page change PUBLISHED to the live theme and checked on the live product page.
