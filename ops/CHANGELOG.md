@@ -6,6 +6,8 @@
 - HQ: first Ads Guardian report written to ArtifactData adsGuardian/2026-12-13. Daily read-only scheduled task 'Eagle Bed Ads Guardian (daily)' 10:47 UK writes adsGuardian/<date>.
 - Found: Merchant Center has a duplicate feed label GBP-GB-EN (same 145 products as GB); campaign uses GB, nothing lost. 70 items (Line Ambassador, Stone Premium, Line Bumper Ottoman) already excluded in PMax listing groups.
 - Installed 27 skills from pm-claude-skills (ecommerce, growth, social) in .claude/skills.
+- 10 more competitor phrase negatives added to PMax (from the Ads Guardian test run): dfs, 1 click beds, majestic bedrooms, elitebed, sosoftbeds, so soft beds, macba, bedroomking, johnstone, crafted beds. Unclear names (monaco, pristine, barron, obs, pascal, clyde, adora, elephant) left for the owner.
+- Checked #1055/#1056: different customers, both paid, no refunds.
 
 ## 4 Nov 2026
 - FB/IG: posted 4 Nov 18:00 Vegas Luxury Bed (IG carousel id 18119848231975266; FB post 466446689880866_122226457142559693).
