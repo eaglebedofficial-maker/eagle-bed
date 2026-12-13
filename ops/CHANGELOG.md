@@ -2,6 +2,10 @@
 ## 2026-12-13 (owner-ordered Google Ads review)
 - Added 19 phrase negatives to PMax campaign 24218981435 on the owner's instruction: topnotch furnishers, comfy deluxe, everestbeds, everest beds, audreamy, william taylor, atlanta beds, hale & hale, slumbre, al sultan, ayzlan, darsons, bay beds, wolsey, midas beds, dusk beds, moorcroft, pscl, trustpilot. Undo: remove in Google Ads campaign negative keywords.
 - No budget/bid/product changes. Plan + owner to-do: docs/03-google-ads-rescue-plan.md.
+- Ad schedule added to PMax 24218981435 on the owner's instruction: Mon-Sun 07:00-24:00 Europe/London (90 days: 00-07h spent £282.60 for 1 conv). Undo: remove the 7 ad schedule criteria in the campaign.
+- HQ: first Ads Guardian report written to ArtifactData adsGuardian/2026-12-13. Daily read-only scheduled task 'Eagle Bed Ads Guardian (daily)' 10:47 UK writes adsGuardian/<date>.
+- Found: Merchant Center has a duplicate feed label GBP-GB-EN (same 145 products as GB); campaign uses GB, nothing lost. 70 items (Line Ambassador, Stone Premium, Line Bumper Ottoman) already excluded in PMax listing groups.
+- Installed 27 skills from pm-claude-skills (ecommerce, growth, social) in .claude/skills.
 
 ## 4 Nov 2026
 - FB/IG: posted 4 Nov 18:00 Vegas Luxury Bed (IG carousel id 18119848231975266; FB post 466446689880866_122226457142559693).

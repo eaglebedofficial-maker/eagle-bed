@@ -83,3 +83,13 @@ ChatGPT's API had no credit, so the same brief went to Composio's built-in AI mo
 Its extra headlines (all ≤30 chars, allowed facts only): Grand Extra-Tall Panel Bed · Beds With Tall Headboards · Ottoman Storage Beds · Ottoman Bed Bases · Tall Headboard Bed Frames · Pay with PayPal or Card · CHRISTMAS26 Ends 25 Dec.
 
 Weekly KPIs: spend ≤ £40/day · verified purchases (Ads vs Shopify) · Shopify revenue from paid clicks · true ROAS (provisional reference 3.2×) · add-to-cart → checkout progression (68 / 5 per 14 days now) · mobile conversion rate.
+
+## 9. Deep dive, 90 days (14 Sep - 12 Dec) and changes made 13 Dec
+- Total spend about £2,719, 13 Google conversions, about £5,515 value (Google ROAS 2.0; the real figure is higher, see section 1).
+- **Winners:** Ottoman Gas Lift Divan Base (£151.78 spend, 3 sales, £1,533), Side Lift Ottoman Base (£173.38, 2, £540), Grand Extra-Tall Panel Bed (£176.36, 1 counted + 1 uncounted), Curved Wingback (£18.19, 1, £511), Line Kids Velvet (£64.08, 1, £506). Ottoman bases are the best value; give them their own asset group (section 4B).
+- **Waste:** 69% of product spend (£1,307.65 of £1,905.98) went on beds with 0 sales. Line Bumper Ottoman Divan (£216.93) and Line Ambassador (£188.73) are already excluded now.
+- **Time of day:** 00:00-07:00 spent £282.60 for 1 sale. **DONE:** ads now run 07:00-24:00 UK time.
+- **Day:** Saturday is best (4.9 conv). Wednesday spent £449.82 for 0. Watch it, but don't cut it yet (sample too small).
+- **Feed:** a duplicate feed label GBP-GB-EN holds the same 145 products. Remove it in Merchant Center to keep things clean. It causes no lost reach.
+- **Location:** UK, "presence" targeting (correct).
+- **Daily monitoring:** the "Ads Guardian" scheduled task runs at 10:47 UK every day, read-only, and writes to HQ → Google Ads Watch.
