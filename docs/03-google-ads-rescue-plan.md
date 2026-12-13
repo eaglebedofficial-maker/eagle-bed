@@ -69,3 +69,17 @@ ChatGPT isn't connected to this workspace (Composio has no OpenAI connection), s
 > You are a senior Google Ads PPC specialist for UK e-commerce furniture. My shop: Eagle Bed (eaglebed.co.uk), handmade upholstered beds and ottoman beds made in Dewsbury, UK. AOV ~£450–£600. Free GB delivery, 5-year frame warranty, 14-day returns, Klarna/Clearpay.
 > Last 14 days: one Performance Max campaign, Maximise conversions, £40/day budget, spend £456.98, 617 clicks, CPC £0.74, 35,228 impressions, search impression share 16.6%. Google reports 1 conversion (£629.97). Shopify had 9 orders (£5,089.56); 2 of them came from PMax clicks, and 6 have no source data. Network split: Search £408.70, YouTube £31.33, Display £11.50. Mobile £365 of the spend. One asset group, ad strength Average, final URL = homepage. Top spend products: Grand Extra-Tall Panel Bed (all sizes, ~£62, both sales), kids velvet beds (£19, 0 sales), Line Ambassador bed (£19, 0). Top search themes: ottoman bed with high headboard, ottoman bed base, bed with tall headboard, side lift ottoman bed, small double ottoman bed.
 > Give me: (1) the top 5 fixes ranked by expected revenue impact over the next 3 weeks (Christmas/January sale season), (2) the exact asset-group structure, (3) whether to change bid strategy now or wait, and why, (4) what to check in conversion tracking on Shopify. Be specific to these numbers. No generic advice.
+
+## 8. Second opinion (free AI expert review, 13 Dec)
+ChatGPT's API had no credit, so the same brief went to Composio's built-in AI model. It **agrees** with this plan on every main point:
+- Fix and check purchase tracking **before** touching bids (only one primary Purchase action, transaction IDs match Shopify).
+- Replace the homepage final URL with product pages, and check Final URL expansion.
+- Split into two asset groups: **Tall Headboard Beds** (lead: Grand Extra-Tall Panel Bed product page) and **Ottoman Storage Beds**.
+- **Keep Maximise conversions** for now. Review at 10+ verified purchases in a rolling 30 days. If £400 is spent with no verified purchase, check tracking, feed and pages first.
+- **Don't** relaunch Search or Standard Shopping at £40/day. **Don't** pause products just because Google shows 0 sales (attribution is incomplete).
+- Test the mobile buying path on a real phone (80% of spend is mobile).
+- Remove CHRISTMAS26 assets after 25 Dec.
+
+Its extra headlines (all ≤30 chars, allowed facts only): Grand Extra-Tall Panel Bed · Beds With Tall Headboards · Ottoman Storage Beds · Ottoman Bed Bases · Tall Headboard Bed Frames · Pay with PayPal or Card · CHRISTMAS26 Ends 25 Dec.
+
+Weekly KPIs: spend ≤ £40/day · verified purchases (Ads vs Shopify) · Shopify revenue from paid clicks · true ROAS (provisional reference 3.2×) · add-to-cart → checkout progression (68 / 5 per 14 days now) · mobile conversion rate.
