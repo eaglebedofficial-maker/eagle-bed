@@ -76,3 +76,8 @@ Also on the campaign:
 - Action taken: Asset Group 1 (catch-all) PAUSED, so spend goes only to the Ottoman/Divan and Tall Headboard/Wingback/Chesterfield groups.
 - The targets in section 1 (5x) are NOT profitable at 8%. The real fix is margin: higher prices on the ad-advertised products, no blanket discounts, add-ons (mattress, headboard upgrade) to lift order value, and more organic/email sales that carry no ad cost.
 - Decision for the owner: (a) is the 8% before or after ad spend? (b) cut the budget from £40/day to £20–25/day until true ROAS is above break-even?
+
+## OWNER ANSWERS 13 Dec
+- The 8% is net profit **after** ad spend, so the business is profitable overall. The "£340 lost" maths above does NOT apply. Gross margin before ads is higher (not given).
+- Keep £40/day. Keep CHRISTMAS26 until 25 Dec (removed from ads automatically 26 Dec).
+- The catch-all asset group stays paused (waste cut). The 5x target and the section 6 rules stand.

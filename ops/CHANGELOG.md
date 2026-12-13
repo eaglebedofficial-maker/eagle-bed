@@ -12,7 +12,7 @@
 - 6 callouts added to the campaign (Handmade in Dewsbury, Free GB Delivery, 5-Year Frame Warranty, 14-Day Free Returns, Klarna & Clearpay, Choose Your Colour).
 - Reminder scheduled for 26 Dec 08:13 UK to remove the CHRISTMAS26 headline + promotion.
 - docs/04-paid-acquisition-plan.md written (targets: ROAS 5x near-term, scale/kill rules).
-- Owner said profit is about 8%. Break-even ROAS = 12.5x; ads were losing about £340 per 14 days at 3.2x. PAUSED Asset Group 1 (catch-all, homepage, most zero-sale spend) so the budget goes only to the 2 proven groups. Undo: enable asset group 6746837045.
+- Owner said profit is about 8%. Break-even ROAS = 12.5x; ads were losing about £340 per 14 days at 3.2x. (Owner then clarified the 8% is AFTER ads, so no loss; budget kept at £40, CHRISTMAS26 kept.) PAUSED Asset Group 1 (catch-all, homepage, most zero-sale spend) so the budget goes only to the 2 proven groups. Undo: enable asset group 6746837045.
 
 ## 4 Nov 2026
 - FB/IG: posted 4 Nov 18:00 Vegas Luxury Bed (IG carousel id 18119848231975266; FB post 466446689880866_122226457142559693).
