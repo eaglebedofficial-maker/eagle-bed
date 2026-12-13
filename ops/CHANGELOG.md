@@ -50,3 +50,14 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
   - /products/side-lift-ottoman-gas-lift-storage-bed -> "Side Lift Ottoman Bed Base | Gas Lift Storage | Eagle Bed" (target: side lift ottoman bed, 2,400/mo)
   - /collections/storage-beds-with-drawers -> "Divan Beds with Drawers UK | Storage Beds | Eagle Bed" (target: divan bed with drawers, 1,300/mo)
   - /collections/divan-ottoman-beds -> "Ottoman Divan Base UK | Gas Lift Divan Beds | Eagle Bed" (target: ottoman divan base, 390/mo)
+
+## 2026-12-13 (owner request: why Google Ads is not paying back)
+- Diagnosis (Shopify + Google Ads audit, 14 Sep-12 Dec): Ads £2,719 spend, 13 conversions, £5,515 value = ROAS 2.0 (PMax all products; Search and Shopping paused). Shopify orders with a google/cpc visit 14 Oct-13 Dec: 12 orders, £5,748. UK funnel last 30 days: 1,598 sessions, 209 added to basket, 50 reached checkout, 11 orders (0.69%).
+- Product page (sections/eb3d-product.liquid, live theme 214278144331 "Eagle Bed – alt text fix 2 Dec 2026"): added a "Your total" box above Add to basket (bed price + chosen option charges) and the same total in the sticky bar; new section setting total_label. SAVED, NOT PUBLISHED - owner publishes. Before: the page only showed the base size price plus "additional charge of £X", so the real total first appeared in the basket.
+- Not changed: ads, budget, prices, checkout button. OpenRush (402) and Supermetrics data queries (trial expired) unavailable; the Supermetrics audit ran.
+- To check: #1055 (£836.96) and #1056 (£629.97) placed 43 seconds apart on 8 Dec, same bed, size, fabric and colour - possible duplicate order.
+- 13 Dec: owner said yes in chat; "Your total" product page change PUBLISHED to the live theme and checked on the live product page.
+- 13 Dec, mobile option picker (sections/eb3d-product.liquid, live theme 214278144331): second "Fabric Type" step now shows as "Fabric Colour" (display only; order properties unchanged; new setting colour_label); fabric zoom pop-up hidden on touch screens; option groups full width on phones (were 75%); delivery choices 44px tall (were 29px). Tested on the live page at iPhone size. SAVED, NOT PUBLISHED - waiting for owner's yes. The label itself should also be renamed in the Easify options app.
+- 13 Dec: owner said yes in chat; mobile option picker fixes PUBLISHED to the live theme and checked on the live product page.
+- 13 Dec, sticky bar (sections/eb3d-product.liquid, live theme 214278144331): the sticky Add to basket bar now slides away while the size buttons, option picker or main Add to basket button are on screen, and comes back in the description and below. Before, it covered the bottom row of swatches. Tested on the live page at iPhone size. SAVED, NOT PUBLISHED - waiting for owner's yes.
+- 13 Dec: owner said yes in chat; sticky bar fix PUBLISHED to the live theme and checked on the live product page.
