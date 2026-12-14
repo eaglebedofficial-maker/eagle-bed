@@ -1,0 +1,11 @@
+{
+  "savedAt": "2026-12-14T11:25Z",
+  "resource": "gid://shopify/Product/15524052795723",
+  "handle": "memory-orthopaedic-mattress-uk",
+  "url": "https://www.eaglebed.co.uk/products/memory-orthopaedic-mattress-uk",
+  "seo": {
+    "title": "Firm Memory Foam Mattress | Eagle Bed",
+    "description": "Firm Memory Foam Mattress with a firm support core and memory foam layer, from £142.99. Free delivery across Great Britain, 5-year guarantee."
+  },
+  "rollback": "productUpdate(product: {id, seo: {title, description}}) with the values above"
+}
