@@ -61,3 +61,4 @@
 - 2026-12-11 daily (supervisor=running): Thu 10 Dec 0 orders (last #1057 9 Dec, card). 10 Dec posts all posted. No due items. Christmas code live to 25 Dec. Cinema paused. No alert.
 - 2026-12-12 daily (supervisor=running): Fri 11 Dec 0 orders (last #1057 9 Dec, card; 2 quiet days). 11 Dec posts all posted. No due items (next 15 Dec Feb prep, weekly Mon 14). Cinema paused. No alert.
 - 2026-12-13 daily (supervisor=running): Sat 12 Dec 0 orders (last #1057 9 Dec, card; 3 quiet days). 12 Dec posts posted; captions to 19 Dec clean, no Christmas-delivery promises. No due items. Cinema paused. No alert.
+- 2026-12-14 daily (supervisor=running): 0 orders 10-13 Dec (last #1057 9 Dec, card; 4 days). 13 Dec posts posted. Ads 8-14 Dec £249.45, 0 conv; 3 more competitor terms added to PREPARED negatives. Weekly review at 08:52. Cinema paused.

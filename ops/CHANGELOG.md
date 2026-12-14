@@ -50,3 +50,6 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
   - /products/side-lift-ottoman-gas-lift-storage-bed -> "Side Lift Ottoman Bed Base | Gas Lift Storage | Eagle Bed" (target: side lift ottoman bed, 2,400/mo)
   - /collections/storage-beds-with-drawers -> "Divan Beds with Drawers UK | Storage Beds | Eagle Bed" (target: divan bed with drawers, 1,300/mo)
   - /collections/divan-ottoman-beds -> "Ottoman Divan Base UK | Gas Lift Divan Beds | Eagle Bed" (target: ottoman divan base, 390/mo)
+
+## 2026-12-14 (Monday ads review, read-only)
+- Ads 8-14 Dec PMax £249.45 (prev £164.51), 387 clicks, 0 conv. Search terms mostly relevant (ottoman/wingback/chesterfield sizes). New competitor-brand terms to add to the PREPARED negative list: bed club, a&q beds, chester and oakley (~£7).
