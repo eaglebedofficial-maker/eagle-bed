@@ -1,0 +1,9 @@
+{"note":"Main menu before 14 Dec 2026 change. To restore: remove the 5 added links (Small Double Beds, King Size Beds, Super King Beds under Beds; King Size Ottoman Beds, Small Double Ottoman Beds under Storage Beds).",
+"menu":{"id":"gid://shopify/Menu/325205197131","handle":"main-menu","title":"Main menu","items":[
+{"title":"Beds","url":"/collections/upholstered-beds","items":["Upholstered Beds","Single Beds","Double Beds","Divan Beds","Wingback Beds","Chesterfield Beds","Panel Beds","Bouclé Beds"]},
+{"title":"Storage Beds","url":"/collections/storage-beds","items":["Ottoman Beds","Divan Ottoman Beds","Storage Beds with Drawers"]},
+{"title":"Headboards","items":["All Headboards"]},
+{"title":"Mattresses","items":[]},
+{"title":"Kids Beds","items":["All Kids Beds","Kids Wingback Beds"]},
+{"title":"Contact","items":["Contact Us","Delivery Service"]},
+{"title":"Finance","items":[]}]}}
