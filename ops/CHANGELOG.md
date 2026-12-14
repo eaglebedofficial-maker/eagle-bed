@@ -71,3 +71,17 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
   - Orders: 31 Oct-14 Nov 11 of 13 used EAGLE10; 18 Nov-9 Dec 2 of 15 used a code.
   - Competitors (OpenRush): saved to HQ seo/competitors-2026-12-14; summary in worklog/shift-20261214T0430.
 - 05:00: owner approved bed-size pages. They already exist (king-size-beds, super-king-beds, double-beds, small-double-beds, single-beds and the ottoman size pages, text last updated 10 Dec), so none were created. What was missing was links to them: main menu now also has Small Double Beds, King Size Beds, Super King Beds (under Beds) and King Size Ottoman Beds, Small Double Ottoman Beds (under Storage Beds). Backup: ops/backups/2026-12-14_main_menu_before.json. No other item changed.
+
+### 2026-12-14 10:30 - unpaid basket follow-up (owner said "go ahead and just do it")
+- Owner gave permission in chat to contact customers about unpaid baskets.
+- WhatsApp could not be used: the WhatsApp Business account has no approved message template, and
+  WhatsApp only allows a business to start a chat with an approved template.
+- Sent one plain email each, from the shop Gmail, to the 4 real unpaid baskets since 17 Nov
+  (Birmingham 13 Dec, Cambridge 27 Nov, Chatham 27 Nov, Houghton le Spring 19 Nov; total £1,974.11).
+  Wording: basket link, Dewsbury workshop, free GB delivery 3-5 working days, 14-day returns,
+  5-year frame warranty, CHRISTMAS26 until 25 Dec, phone number, "only message we will send".
+- Not contacted: Wakefield basket (same customer placed order #1055 minutes earlier); 3 baskets that
+  are test/bot entries (made-up phone numbers 7123456789 / 7987654321, repeated throwaway address).
+- Correction: the earlier "7 unpaid baskets worth £2,705.58" counted those test entries and the
+  already-paid customer. Real figure: 4 baskets, £1,974.11.
+- Rule: one contact per basket. Do not email these four again.
