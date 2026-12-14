@@ -85,3 +85,12 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
 - Correction: the earlier "7 unpaid baskets worth £2,705.58" counted those test entries and the
   already-paid customer. Real figure: 4 baskets, £1,974.11.
 - Rule: one contact per basket. Do not email these four again.
+
+### 2026-12-14 11:00 - owner sign-up check + Google product feed check (read-only)
+- Clarity: no Clarity code on the live home page yet. WhatsApp: still no approved template. Judge.me: cannot be read from here.
+- Google product feed (via Google Ads API, shopping_product): no product is rejected by Google. Feed "GB": 811 variants,
+  259 advertised, 552 not ("No campaigns advertising this product"). A second feed "GBP-GB-EN" (763 variants) is not used by any campaign.
+- Cause: Asset Group 1 (paused 13 Dec) was the only group covering plain upholstered frames, headboards, mattresses and kids beds.
+  The two live groups cover product types "ottoman bed" / "divan bed", labels "wingback" / "chesterfield", plus 5 single items.
+  45 products advertised, 106 not (incl. Regal Goldline, Gold Silver Strip, Savoy Channel, Aurora, all headboards).
+- No ad change made. Asked the owner whether to add the missing products.
