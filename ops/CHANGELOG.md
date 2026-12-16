@@ -53,3 +53,7 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
 
 ## 2026-12-14 (Monday ads review, read-only)
 - Ads 8-14 Dec PMax £249.45 (prev £164.51), 387 clicks, 0 conv. Search terms mostly relevant (ottoman/wingback/chesterfield sizes). New competitor-brand terms to add to the PREPARED negative list: bed club, a&q beds, chester and oakley (~£7).
+
+## 2026-12-16
+- HQ post 2026-12-15_1800 (Florida Wingback Bed) marked skipped: owner task hit 'Zapier connector failed to connect (connection timeout)' at 17:41 UK, nothing posted. Zapier sign-in refused in this session too - owner must re-authorise Zapier in claude.ai connector settings.
+- Panel-beds SEO already targets 'Panel Beds UK'; no edit.

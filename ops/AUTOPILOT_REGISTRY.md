@@ -47,7 +47,7 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - 26 Dec: check no HQ posts after 25 Dec mention CHRISTMAS26 / Christmas sale.
 - 4 Jan 2027 (first Monday): monthly market-share review, same 15 terms.
 - DONE 8 Dec: ottoman guide title/meta measure - after change 24 Nov-7 Dec 3 clicks / 1,004 impr (CTR 0.30%, pos ~8) vs baseline CTR 0.47%: no gain yet, too early.
-- 16 Dec: if /collections/panel-beds exists, SEO title+meta to lead with 'Panel Beds UK' ('panel bed' 19 impr/wk at pos 14; Grand Extra-Tall Panel Bed sold 2 of 3 beds 7-13 Dec). Back up first. Measure 13 Jan.
+- DONE 16 Dec (no change needed - SEO title already 'Panel Beds UK | Upholstered Panel Bed Frames | Eagle Bed', 51 products): if /collections/panel-beds exists, SEO title+meta to lead with 'Panel Beds UK' ('panel bed' 19 impr/wk at pos 14; Grand Extra-Tall Panel Bed sold 2 of 3 beds 7-13 Dec). Back up first. Measure 13 Jan.
 - 22 Dec: re-measure ottoman guide with 28 days (24 Nov-21 Dec); if CTR still < 0.5%, try a question-style title ('Gas Lift Bed Meaning: How Ottoman Beds Work').
 - 1 Mar 2027: Easter line on /collections/small-double-beds only with a real offer.
 - 1 Jul / 1 Aug 2027: student bed volumes; student/first-home paragraph on /collections/small-double-beds and /pages/single-beds-3ft-uk.
