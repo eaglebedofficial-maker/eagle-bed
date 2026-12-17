@@ -57,3 +57,7 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
 ## 2026-12-16
 - HQ post 2026-12-15_1800 (Florida Wingback Bed) marked skipped: owner task hit 'Zapier connector failed to connect (connection timeout)' at 17:41 UK, nothing posted. Zapier sign-in refused in this session too - owner must re-authorise Zapier in claude.ai connector settings.
 - Panel-beds SEO already targets 'Panel Beds UK'; no edit.
+
+## 2026-12-17 daily
+- HQ posts 2026-12-16_0900/1300/1800 (status failed - Zapier disconnected) set to skipped (no backlog burst).
+- Zapier responding again from autopilot: 2026-12-17_0900 Royal Chesterfield Bed posted to Facebook (post 466446689880866_122231203130559693) and Instagram (media 18136794097689109); HQ status posted. Zapier usage 225/750.
