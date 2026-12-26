@@ -44,9 +44,9 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - 20 Jan 2027: optional Valentine's refresh on /collections/headboards and /collections/upholstered-beds.
 - DONE 2 Dec: /collections/small-double-beds SEO title + meta to target 'small double bed size' / 'size of small double bed' (58+18 impr/wk, pos 17 and 12.7, 0 clicks): lead with '4ft, 120 x 190 cm'. Back up first, facts only. Measure 16 Dec.
 - DONE 9 Dec: SEO title+meta (facts only, back up first) for (a) /products/side-lift-ottoman-gas-lift-storage-bed to lead with 'Side Lift Ottoman Bed' (2,400/mo, competitors #6/#12); (b) /collections/storage-beds-with-drawers to lead with 'Divan Beds with Drawers' (1,300/mo); (c) /collections/divan-ottoman-beds to lead with 'Ottoman Divan Base' (390/mo). Measure 6 Jan.
-- 26 Dec: check no HQ posts after 25 Dec mention CHRISTMAS26 / Christmas sale.
+- DONE 26 Dec: no HQ posts after 25 Dec mention CHRISTMAS26 / Christmas sale (checked to 1 Jan); code status EXPIRED (ended 25 Dec 23:59 UTC).
 - 22 Dec: OpenRush out of credits since 20 Dec (HTTP 402). Run the ottoman guide re-measure only once the owner confirms a top-up; otherwise move it to 29 Dec.
-- 26 Dec: Side Lift Ottoman Storage Base sold 3 of 7 orders 14-20 Dec (after the 9 Dec SEO title change) but has no HQ post 21-27 Dec. Make sure 2 HQ posts between 28 Dec and 3 Jan feature it (product images from Shopify, owner facts only, no prices unless from Shopify).
+- DONE 26 Dec (HQ posts 2026-12-28_1300 and 2026-12-31_0900 swapped to Side Lift base): Side Lift Ottoman Storage Base sold 3 of 7 orders 14-20 Dec (after the 9 Dec SEO title change) but has no HQ post 21-27 Dec. Make sure 2 HQ posts between 28 Dec and 3 Jan feature it (product images from Shopify, owner facts only, no prices unless from Shopify).
 - 4 Jan 2027 (first Monday): monthly market-share review, same 15 terms.
 - DONE 8 Dec: ottoman guide title/meta measure - after change 24 Nov-7 Dec 3 clicks / 1,004 impr (CTR 0.30%, pos ~8) vs baseline CTR 0.47%: no gain yet, too early.
 - DONE 16 Dec (no change needed - SEO title already 'Panel Beds UK | Upholstered Panel Bed Frames | Eagle Bed', 51 products): if /collections/panel-beds exists, SEO title+meta to lead with 'Panel Beds UK' ('panel bed' 19 impr/wk at pos 14; Grand Extra-Tall Panel Bed sold 2 of 3 beds 7-13 Dec). Back up first. Measure 13 Jan.

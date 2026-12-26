@@ -61,3 +61,7 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
 ## 2026-12-17 daily
 - HQ posts 2026-12-16_0900/1300/1800 (status failed - Zapier disconnected) set to skipped (no backlog burst).
 - Zapier responding again from autopilot: 2026-12-17_0900 Royal Chesterfield Bed posted to Facebook (post 466446689880866_122231203130559693) and Instagram (media 18136794097689109); HQ status posted. Zapier usage 225/750.
+
+## 2026-12-26 daily
+- CHRISTMAS26 confirmed EXPIRED (ended 2026-12-25 23:59 UTC); no HQ post 26 Dec - 1 Jan mentions it.
+- HQ posts swapped to Side Lift Ottoman Storage Base (3 of 7 orders 14-20 Dec): 2026-12-28_1300 (was Stone Premium Bed) and 2026-12-31_0900 (was Ottoman Gas Lift Divan Base). Images from Shopify product media, price "from £249.99" from Shopify, owner facts only. Old posts backed up: ops/backups/2026-12-26_hqpost_2026-12-28_1300.json, ops/backups/2026-12-26_hqpost_2026-12-31_0900.json.
