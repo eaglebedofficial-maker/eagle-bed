@@ -4,6 +4,7 @@
 - Shopify collections ottoman-beds and wingback-beds: eb-hook now "Handmade in Dewsbury. Free delivery across Great Britain in 3–5 working days. " (code sentence removed; trailing space fixes the "Dec.A gas" join in the theme excerpt). This also covers the 08:20 reminder trig_01WC75ejLdMRB9YVMXoxkQwH.
 - Checked: no CHRISTMAS26 on home/product/collection pages (live mobile check); Facebook page has no scheduled posts; latest Instagram post has no code.
 - HQ adsGuardian/2026-12-26 actions updated (v2).
+- Owner asked: collections ottoman-beds and wingback-beds eb-hook now "Handmade in Dewsbury. Free delivery across Great Britain in 3–5 working days. 10% off with code NEWYEAR27 until 31 Jan. " (code ACTIVE in Shopify until 31 Jan 23:59). Removal reminder set for 1 Feb 08:20 UK. Undo: delete the code sentence.
 ## 2026-12-24
 - Page visit-our-workshop: removed "Batley" from the nearby-towns sentence (BRIEF: never mention Batley). Was "...Huddersfield, Batley and the rest of Kirklees"; now "...Huddersfield and the rest of Kirklees". Undo: re-add.
 ## 2026-12-13 (owner-ordered: remove street address everywhere)
