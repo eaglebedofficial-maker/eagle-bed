@@ -92,3 +92,10 @@ Not done from here: deleting and re-creating listings inside Temu Seller Center.
 Orders #1055 (£836.96) and #1056 (£629.97) on 8 Dec were both Grand Extra-Tall King, and both first arrived from Google PMax (utm google/cpc, pmax_all_products). Google Ads had shown this bed as "£131, 0 sales", but that was wrong: Google's own tracking misses some sales. Removed the 5 UNIT_EXCLUDED nodes (6746837045~15675078264/67/70/73/76), so it is advertised again.
 Lesson for the agents: before excluding a product, check Shopify orders with first-visit utm google/cpc, not only Google Ads conversions. The other 3 exclusions stand (Shopify shows 0, 1 and 0 sales in 365 days from any source).
 Shopify-confirmed Google-ad orders 8 Nov to 8 Dec: #1040, #1042, #1046, #1055, #1056 = £3,113.09 for about £1,000 spend (~3.1x).
+
+## 26 Dec 2026: CHRISTMAS26 swap-back check
+- Checked PMax asset group 6746837045 in Eagle Google Ads 1980382450 (Eagle account only).
+- Headline 446786051852 "10% Off With Code CHRISTMAS26" was already REMOVED before this run, so nothing needed removing.
+- "Upholstered beds by hand" (438246568901) was not re-added: the group already has 15 enabled headlines, which is the PMax maximum.
+- Enabled headlines (15): Ottoman Storage Beds; Handmade Upholstered Beds; Wingback & Chesterfield Beds; Eagle Bed — Made By Hand; British Made Beds; Handcrafted in Yorkshire; Divan & Ottoman Beds; Luxury Upholstered Beds; Kids Beds Available; Shop Eagle Bed today; Free Delivery Across GB; 5-Year Frame Warranty; 14-Day Free Returns; Made in Dewsbury; Get a 5-year warranty.
+- Promotion asset 446786053184 ends on its own (25 Dec). No changes were made in Google Ads today.
