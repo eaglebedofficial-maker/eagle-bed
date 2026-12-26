@@ -1,4 +1,9 @@
 # Eagle Bed change log (rebuilt 4 Nov 2026; earlier log lost with the scratchpad — see git history and HQ memory notes)
+## 2026-12-26 (CHRISTMAS26 ended; owner decision of 13 Dec: keep until 25 Dec)
+- Google Ads 1980382450: REMOVED headline asset 446786051852 "10% Off With Code CHRISTMAS26" from asset groups 6746837045, 6784824641, 6784824674 (was still ENABLED). Both CHRISTMAS26 PROMOTION campaign_assets were already REMOVED. NEWYEAR27 promotion (asset 451452751894, 26 Dec-31 Jan) is ENABLED and matches an ACTIVE Shopify code (owner-approved per its title). Undo: re-link the asset as HEADLINE.
+- Shopify collections ottoman-beds and wingback-beds: eb-hook now "Handmade in Dewsbury. Free delivery across Great Britain in 3–5 working days. " (code sentence removed; trailing space fixes the "Dec.A gas" join in the theme excerpt). This also covers the 08:20 reminder trig_01WC75ejLdMRB9YVMXoxkQwH.
+- Checked: no CHRISTMAS26 on home/product/collection pages (live mobile check); Facebook page has no scheduled posts; latest Instagram post has no code.
+- HQ adsGuardian/2026-12-26 actions updated (v2).
 ## 2026-12-24
 - Page visit-our-workshop: removed "Batley" from the nearby-towns sentence (BRIEF: never mention Batley). Was "...Huddersfield, Batley and the rest of Kirklees"; now "...Huddersfield and the rest of Kirklees". Undo: re-add.
 ## 2026-12-13 (owner-ordered: remove street address everywhere)
