@@ -83,3 +83,10 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
 - Checked tracking: Google Ads "Google Shopping App Purchase" recorded every Shopify order that came from Google cpc in Nov (#1031, #1032, #1040, #1042, #1046). Tracking works.
 - Price check vs Sleep & Beds: ops/growth/price-parity-vs-sleepandbeds-2026-12-07.md (Eagle Bed about 30% higher on shared beds; not changed, owner decision).
 - OWNER RULE 7 Dec: "Don't change any of the price." No product price or compare-at changes, ever, unless the owner asks. The January sale changed from sale prices to the 10% code NEWYEAR27 (gid://shopify/DiscountCodeNode/2295300686155, 26 Dec 2026 – 31 Jan 2027, combines with shipping only). Both scheduled tasks were rewritten to swap only the bar, budget and promotion, never prices.
+
+## 26 Dec 2026 00:05: January sale started (scheduled, owner approved; NO price changes)
+- Code NEWYEAR27 (gid://shopify/DiscountCodeNode/2295300686155) confirmed ACTIVE: 10% off all, ends 31 Jan 23:59.
+- Live theme 214278144331 header-group.json: block announcement_xmas now reads "January sale: 10% off everything with code NEWYEAR27 · Ends 31 Jan" and links to /discount/NEWYEAR27. Committed and published.
+- NOTE: the live theme is 214278144331 ("alt text fix 2 Dec"), not 214723232075 (basket ETA + Double-price cards, published 7 Dec). Someone switched it back after 7 Dec. Left as it is; owner to decide.
+- Google Ads 1980382450: budget campaignBudgets/15854162607 £30 → £40/day. Removed the expired CHRISTMAS26 promotion link. Created promotion asset 451452751894 (NEWYEAR27, 10%, NEW_YEARS, 26 Dec – 31 Jan) and linked it to PMax 24218981435.
+- Prices untouched.
