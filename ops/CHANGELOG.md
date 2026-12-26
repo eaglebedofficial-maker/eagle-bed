@@ -91,3 +91,9 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
 - Google Ads 1980382450: budget campaignBudgets/15854162607 £30 → £40/day. Removed the expired CHRISTMAS26 promotion link. Created promotion asset 451452751894 (NEWYEAR27, 10%, NEW_YEARS, 26 Dec – 31 Jan) and linked it to PMax 24218981435.
 - Prices untouched.
 - Live theme templates/index.json: the homepage hero line "Christmas sale: 10% off with code CHRISTMAS26" (3 slides) now reads "January sale: 10% off with code NEWYEAR27". Published.
+
+## 26 Dec 2026: basket fix put back live (owner asked)
+- Live theme 214278144331: the two improved files from 214723232075 were copied in, not the whole theme. This kept today's NEWYEAR27 bar and hero and everything else changed since 7 Dec.
+  - sections/eb3d-cart.liquid: delivery estimate (3–5 working days as real dates) plus the mobile checkout bar. The live file was unchanged since 7 Dec, so it was replaced as is.
+  - snippets/eb3d-card.liquid: Double price plus "All sizes from £x". The live file had been edited since 7 Dec ("From" label and "Price for <size>"); that wording is kept for products with no Double size.
+- Committed and published; the shop page was checked on mobile. Rollback: theme version history before commit 3e0f530c.
