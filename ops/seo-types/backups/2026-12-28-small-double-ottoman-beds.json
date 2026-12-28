@@ -1,0 +1,13 @@
+{
+  "savedAt": "2026-12-28T11:30:00Z",
+  "resource": "collection",
+  "id": "gid://shopify/Collection/708786684235",
+  "handle": "small-double-ottoman-beds",
+  "field": "seo (global.title_tag / global.description_tag)",
+  "before": {
+    "seo.title": "Small Double Ottoman Beds 4ft | Gas Lift | Eagle Bed",
+    "seo.description": "Small double (4ft) ottoman beds with gas lift storage under the mattress, including side lift designs. Handmade to order in Dewsbury, free GB delivery.",
+    "metafieldsUpdatedAt": "2026-11-20T16:48:50Z"
+  },
+  "rollback": "collectionUpdate(input:{id:\"gid://shopify/Collection/708786684235\", seo:{description:<before seo.description>}})"
+}
