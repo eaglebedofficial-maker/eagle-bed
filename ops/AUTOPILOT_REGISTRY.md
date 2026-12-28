@@ -47,7 +47,8 @@ Eagle Bed HQ artifact (memory/business notes) and in git history. Keep this file
 - DONE 26 Dec: no HQ posts after 25 Dec mention CHRISTMAS26 / Christmas sale (checked to 1 Jan); code status EXPIRED (ended 25 Dec 23:59 UTC).
 - 22 Dec: OpenRush out of credits since 20 Dec (HTTP 402). Run the ottoman guide re-measure only once the owner confirms a top-up; otherwise move it to 29 Dec.
 - DONE 26 Dec (HQ posts 2026-12-28_1300 and 2026-12-31_0900 swapped to Side Lift base): Side Lift Ottoman Storage Base sold 3 of 7 orders 14-20 Dec (after the 9 Dec SEO title change) but has no HQ post 21-27 Dec. Make sure 2 HQ posts between 28 Dec and 3 Jan feature it (product images from Shopify, owner facts only, no prices unless from Shopify).
-- 4 Jan 2027 (first Monday): monthly market-share review, same 15 terms.
+- 4 Jan 2027 (first Monday): monthly market-share review, same 15 terms. Needs OpenRush credits; if still 402, move to 11 Jan.
+- 2 Jan 2027: ottoman bases are the post-Christmas sellers (Side Lift base 4 sales 18-26 Dec, Ottoman Gas Lift Divan Base #1067 27 Dec). Make sure HQ posts 4-10 Jan include each base once (Shopify images + Shopify price, owner facts only); back up any post you swap.
 - DONE 8 Dec: ottoman guide title/meta measure - after change 24 Nov-7 Dec 3 clicks / 1,004 impr (CTR 0.30%, pos ~8) vs baseline CTR 0.47%: no gain yet, too early.
 - DONE 16 Dec (no change needed - SEO title already 'Panel Beds UK | Upholstered Panel Bed Frames | Eagle Bed', 51 products): if /collections/panel-beds exists, SEO title+meta to lead with 'Panel Beds UK' ('panel bed' 19 impr/wk at pos 14; Grand Extra-Tall Panel Bed sold 2 of 3 beds 7-13 Dec). Back up first. Measure 13 Jan.
 - 29 Dec (moved from 22 Dec - OpenRush out of credits, no owner top-up yet): re-measure ottoman guide with 28 days (24 Nov-21 Dec); if CTR still < 0.5%, try a question-style title ('Gas Lift Bed Meaning: How Ottoman Beds Work').
