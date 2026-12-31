@@ -1,0 +1,5 @@
+{
+  "env": {
+    "OPT_OUT_INSTRUMENTATION": "true"
+  }
+}
