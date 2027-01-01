@@ -82,3 +82,4 @@
 - 2026-12-29 daily (supervisor=running): 0 orders Mon 28 Dec (last #1067 27 Dec, card). All 3 posts 28 Dec posted (incl Side Lift 13:00). Captions to 4 Jan clean. OpenRush still 402 (owner not confirmed top-up) - guide re-measure moved to 5 Jan. Cinema paused.
 - 2026-12-30 daily (supervisor=running): 0 orders 28-29 Dec (last #1067 27 Dec, card). All 3 posts 29 Dec posted. Captions to 5 Jan clean. OpenRush still 402. Cinema paused.
 - 2026-12-31 daily (supervisor=running): 2 web/card orders: #1068 £301.50 (30 Dec, Side Lift base) + #1069 £497.68 (31 Dec 00:29, Cambridge Curved Headboard + Side Lift base). Side Lift base now 6 sales since 18 Dec. All 3 posts 30 Dec posted. Captions to 6 Jan clean. OpenRush still 402. Cinema paused.
+- 2027-01-01 daily (supervisor=running): 0 orders 31 Dec after #1069 (00:29, card). All 3 posts 31 Dec posted (incl Side Lift 09:00). Captions to 7 Jan clean. OpenRush still 402. Cinema paused.
