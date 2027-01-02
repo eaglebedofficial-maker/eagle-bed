@@ -65,3 +65,6 @@ Gaps with a matching Eagle Bed page: side lift ottoman bed (2,400/mo; Side Lift 
 ## 2026-12-26 daily
 - CHRISTMAS26 confirmed EXPIRED (ended 2026-12-25 23:59 UTC); no HQ post 26 Dec - 1 Jan mentions it.
 - HQ posts swapped to Side Lift Ottoman Storage Base (3 of 7 orders 14-20 Dec): 2026-12-28_1300 (was Stone Premium Bed) and 2026-12-31_0900 (was Ottoman Gas Lift Divan Base). Images from Shopify product media, price "from £249.99" from Shopify, owner facts only. Old posts backed up: ops/backups/2026-12-26_hqpost_2026-12-28_1300.json, ops/backups/2026-12-26_hqpost_2026-12-31_0900.json.
+
+## 2027-01-02 daily
+- HQ post 2027-01-07_1300 swapped from Stone Premium Bed to Side Lift Ottoman Storage Base (6 orders 18-31 Dec). Shopify images, "from £249.99" from Shopify, owner facts only. Backup: ops/backups/2027-01-02_hqpost_2027-01-07_1300.json. Ottoman Gas Lift Divan Base already planned by HQ for 2 Jan 13:00.
